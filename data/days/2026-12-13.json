@@ -1,0 +1,80 @@
+{
+"date": "2026-12-13",
+"recentLessons": ["2026-12-02", "2026-12-09"],
+"cards": [
+["Le repos","Rest","Masculine. Same family as se reposer: « Je me suis reposé ce week-end ».","2026-12-09"],
+["Il y avait plusieurs cours avant le déjeuner","There were several lessons before lunch","Imparfait for a description of how things used to be: il y avait.","2026-12-09"],
+["On faisait du sport","We used to do sport","faire du sport; imparfait for a past habit.","2026-12-09"],
+["Avant de reprendre les cours","Before lessons started again","avant de + infinitive (no que needed when the subject is the same).","2026-12-09"],
+["Ils vont travailler plus dur","They're going to work harder","dur is an adverb here, so it never changes: elles vont travailler plus dur.","2026-12-09"],
+["Ils les ont trouvés dans une ferme quand ils avaient quatre semaines","They found them on a farm when they were four weeks old","trouvés agrees with les (the cats), which comes before avoir.","2026-12-02"],
+["Ils ont miaulé très fort","They miaowed really loudly","miauler takes avoir; fort is an adverb here (loudly).","2026-12-02"],
+["De midi et demi à treize heures trente","From 12:30 to 1:30 pm","midi is masculine, so midi et demi (no e); with heures it's et demie.","2026-12-02"],
+["Une toiture","A roof (the whole roof structure)","un toit = a roof in everyday speech; une toiture = the roofing as a whole.","2026-12-02"],
+["Un charpentier","A carpenter (who builds roof frames)","la charpente = the roof frame.","2026-12-02"],
+["Je vais aller au Vietnam","I'm going to go to Vietnam","After « je vais », use the infinitive aller, not the participle allé.","2026-01-13"],
+["Le bus roulait très lentement","The bus was going very slowly","Background description takes the imparfait: roulait.","2026-02-03"],
+["Je ne joue qu'avec mes parents","I only play with my parents","ne … que = only; keep the ne. Same structure in today's reading.","2026-03-10"],
+["Un poteau","A goalpost","toucher le poteau = to hit the post. In today's reading.","2026-04-21"],
+["Dévier un tir","To deflect a shot","The noun is une déviation, also in today's reading.","2026-04-21"],
+["Tu as hâte d'être au mariage ?","Are you looking forward to the wedding?","avoir hâte de = to look forward to; « hater » isn't a word.","2026-04-28"],
+["Je serai là-bas vers 18 heures","I'll be there around 6 pm","Future serai (I will be); serais = I would be.","2026-05-05"],
+["Pendant que je conduis, tu peux profiter du beau paysage","While I drive, you can enjoy the lovely scenery","profiter de = to enjoy, to make the most of; also in today's reading.","2026-07-07"],
+["Je ne m'inquiète pas pour l'instant","I'm not worried for now","s'inquiéter: je m'inquiète; also: pour le moment.","2026-07-31"],
+["Tout le monde donne un résumé de son travail","Everyone gives a summary of their work","tout le monde is singular, so son travail, not leur.","2026-10-28"]
+],
+"lecture": {
+"source": {
+  "headline": "Premier League. Arsenal renoue avec la victoire contre Bournemouth et creuse l'écart sur Manchester City",
+  "outlet": "Ouest-France",
+  "date": "2026-12-13",
+  "url": "https://www.ouest-france.fr/sport/football/angleterre/arsenal/premier-league-arsenal-renoue-avec-la-victoire-contre-bournemouth-et-creuse-lecart-sur-manchester-city-450cb022-f70f-11f1-a42a-9e0dd52ecb90"
+},
+"title": "Arsenal retrouve le sourire et prend le large",
+"topic": "football",
+"paragraphs": [
+"Après plusieurs semaines difficiles, Arsenal a enfin {retrouvé|retrouver} le goût de la victoire. Dimanche 13 décembre, lors de la 15e journée de Premier League, les Gunners ont battu Bournemouth 4-1 à l'Emirates Stadium. C'était leur premier {succès|succes} en championnat depuis cinq journées : avant ce match, ils avaient enchaîné quatre matchs nuls {consécutifs|consecutifs}.",
+"Pourtant, la première période n'a pas été facile. Les joueurs de Mikel Arteta ont {ouvert le score|score} sur penalty grâce à Kai Havertz (9e), mais Bournemouth dominait souvent au {milieu de terrain|milieu}. Les Cherries ont même touché le {poteau|poteau} sur une {déviation|deviation} d'Alex Scott, avant d'{égaliser|egaliser} d'une tête plongeante de James Hill à la 32e minute. À la mi-temps, le public londonien commençait à {s'inquiéter|inquieter}.",
+"En deuxième période, tout a changé. Le milieu de Bournemouth Tyler Adams, qui avait déjà provoqué le premier penalty, a {commis une faute|faute} dans la {surface de réparation|surface}. Le capitaine Martin Odegaard l'a transformé (52e). Cinq minutes plus tard, Bruno Guimarães a {profité|profiter} d'une erreur du gardien pour marquer le troisième but, qu'il a célébré avec rage, comme une réponse à ses critiques. Odegaard a ensuite {enfoncé le clou|clou} à la 75e minute. Il faut dire qu'Arsenal n'avait plus marqué trois buts en championnat depuis la première journée.",
+"Ce résultat est d'autant plus important que Manchester City, deuxième, n'a pas réussi à gagner {la veille|veille}. Dans un match fou, les Citizens ont été tenus en échec par Chelsea (3-3). Selon Le Figaro, City n'a gagné qu'un seul de ses huit derniers matchs. Liverpool, de son côté, a été freiné par Leeds (0-0). Arsenal compte {désormais|desormais} six points d'avance sur son {dauphin|dauphin}, et Brighton complète le podium.",
+"Et le calendrier pourrait encore aider les Londoniens : lors des quatre prochaines journées, ils affronteront des équipes mal classées, sans même quitter Londres. Si Arsenal continue {sur cette lancée|lancee}, il pourrait creuser l'écart avant les fêtes de fin d'année."
+],
+"vocab": {
+"retrouver": ["retrouver","verb; here il a retrouvé","to find again, to regain","retrouver le goût de la victoire = to taste victory again."],
+"succes": ["un succès","n.m.","a win; a success","In match reports, un succès often just means a victory."],
+"consecutifs": ["consécutif / consécutive","adjective","in a row, consecutive","quatre matchs nuls consécutifs = four draws in a row."],
+"score": ["ouvrir le score","expression; here ils ont ouvert","to open the scoring, to score first","Past participle of ouvrir is ouvert."],
+"milieu": ["le milieu de terrain","n.m.","midfield; also a midfielder (un milieu)","The pitch itself is le terrain."],
+"poteau": ["un poteau","n.m.","a post, a goalpost","From your 21 April lesson. The crossbar = la barre transversale."],
+"deviation": ["une déviation","n.f.","a deflection; also a (road) diversion","From your 21 April lesson: dévier un tir = to deflect a shot."],
+"egaliser": ["égaliser","verb","to equalise, to level the score","un but égalisateur = an equaliser."],
+"inquieter": ["s'inquiéter","reflexive verb","to worry, to get worried","From your 31 July lesson: « Je ne m'inquiète pas pour l'instant »."],
+"faute": ["commettre une faute","expression; here il a commis","to commit a foul","une faute = a foul; also a mistake (une faute d'orthographe)."],
+"surface": ["la surface de réparation","n.f.","the penalty area (the box)","From your 21 April lesson."],
+"profiter": ["profiter de","verb; here il a profité","to take advantage of; to enjoy","From your 7 July lesson: « tu peux profiter du beau paysage »."],
+"clou": ["enfoncer le clou","expression; here il a enfoncé","to seal it, to drive the point home","Literally to hammer the nail in; un clou = a nail."],
+"veille": ["la veille","n.f.","the day before, the eve","la veille de Noël = Christmas Eve. The day after = le lendemain."],
+"desormais": ["désormais","adverb","now, from now on","From your 21 April lesson. Synonym: dorénavant."],
+"dauphin": ["le dauphin","n.m.","the runner-up, the team in second place","Literally a dolphin; also the heir apparent."],
+"lancee": ["sur cette lancée","expression","with this momentum, keeping this up","une lancée = momentum; from lancer, to throw."]
+},
+"frEn": [
+["C'était leur premier succès en championnat depuis cinq journées : avant ce match, ils avaient enchaîné quatre matchs nuls consécutifs.","It was their first league win in five matchdays: before this game, they had drawn four in a row."],
+["Les Cherries ont même touché le poteau sur une déviation d'Alex Scott, avant d'égaliser d'une tête plongeante de James Hill à la 32e minute.","The Cherries even hit the post from an Alex Scott deflection, before equalising through a diving header from James Hill in the 32nd minute."],
+["À la mi-temps, le public londonien commençait à s'inquiéter.","At half-time, the London crowd was starting to get worried."],
+["Cinq minutes plus tard, Bruno Guimarães a profité d'une erreur du gardien pour marquer le troisième but, qu'il a célébré avec rage, comme une réponse à ses critiques.","Five minutes later, Bruno Guimarães took advantage of a goalkeeping error to score the third goal, which he celebrated furiously, as if answering his critics."],
+["Ce résultat est d'autant plus important que Manchester City, deuxième, n'a pas réussi à gagner la veille.","The result is all the more important because second-placed Manchester City failed to win the day before."],
+["Si Arsenal continue sur cette lancée, il pourrait creuser l'écart avant les fêtes de fin d'année.","If Arsenal keep this momentum going, they could pull further clear before the Christmas holidays."]
+],
+"enFr": [
+["We opened the scoring at home, but they equalised just before half-time.","On a ouvert le score à domicile, mais ils ont égalisé juste avant la mi-temps."],
+["The day before, their defender had committed a foul in the penalty area, and I was starting to worry.","La veille, leur défenseur avait commis une faute dans la surface de réparation, et je commençais à m'inquiéter."]
+],
+"grammar": [
+{"title":"Imparfait vs passé composé: the scene and the events","quote":"Bournemouth ==dominait== souvent au milieu de terrain. Les Cherries ==ont== même ==touché== le poteau · le public ==commençait== à s'inquiéter · En deuxième période, tout ==a changé==","body":"The imparfait paints the background, something ongoing or repeated (Bournemouth was dominating, the crowd was starting to worry). The passé composé moves the story on with single, completed events (they hit the post, everything changed). Same contrast as « Je sortais de la maison » on your 9 December cards."},
+{"title":"Agreement with a direct object placed before avoir","quote":"le troisième but, ==qu'il a célébré== avec rage · Odegaard ==l'a transformé==","body":"With avoir, the participle agrees only when the direct object comes before the verb: here que and l' stand for un but and un penalty (masculine singular), so no ending is added. With a feminine object you'd write la victoire qu'il a célébrée. It's the rule behind « Ils les ont trouvés » on today's cards."},
+{"title":"ne … que = only","quote":"City ==n'a gagné qu'un seul== de ses huit derniers matchs","body":"Ne goes before the verb (here the auxiliary), and que goes right before the thing being limited. It isn't a negative in meaning: City did win, but only once. In speech the ne often drops (« il a gagné qu'un match »), but keep it in writing, as in your 10 March card « Je ne joue qu'avec mes parents »."},
+{"title":"d'autant plus … que: “all the more … because”","quote":"Ce résultat est ==d'autant plus== important ==que== Manchester City […] n'a pas réussi à gagner la veille","body":"Use it to say that a second fact strengthens the first. The adjective or adverb sits between the two halves, and que introduces the reason with an ordinary indicative verb. The opposite is d'autant moins … que: « Je suis d'autant moins inquiet qu'il reste quatre matchs faciles »."}
+]
+}
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fiches du jour</title>
+<meta name="description" content="Daily French practice: flashcards from lesson notes, a football news reading, translation exercises and grammar notes, with an archive of every day.">
+<meta name="theme-color" content="#ffffff">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fiches">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="band"><div class="wrap">
+  <header class="head">
+    <h1><a href="#/" id="home">Fiches du jour</a></h1>
+    <div class="daynav" id="daynav">
+      <button class="dn" id="prevDay" aria-label="Previous day">‹</button>
+      <button class="date" id="dateBtn" title="All days"></button>
+      <button class="dn" id="nextDay" aria-label="Next day">›</button>
+    </div>
+  </header>
+  <nav class="tabs" role="tablist" id="tabs">
+    <a role="tab" data-v="fiches">Fiches</a>
+    <a role="tab" data-v="lecture">Lecture</a>
+    <a role="tab" data-v="jours">Jours</a>
+    <a role="tab" data-v="grammaire">Grammaire</a>
+    <a role="tab" data-v="deck">Deck</a>
+  </nav>
+  <div id="view" aria-live="polite"><p class="sub">Chargement…</p></div>
+</div></main>
+<div class="pop" id="pop" role="dialog" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
