@@ -36,5 +36,7 @@ The daily scheduled task adds a day file and pushes to `main`. See
 ## Deploy (GitHub Pages, free)
 
 1. Repo **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-2. Push to `main`. The workflow in `.github/workflows/pages.yml` checks the data
+2. If a deploy fails with "not allowed to deploy to github-pages", go to
+   **Settings → Environments → github-pages** and allow the `main` branch.
+3. Push to `main`. The workflow in `.github/workflows/pages.yml` checks the data
    and publishes the site to `https://<user>.github.io/fiches-du-jour/`.
