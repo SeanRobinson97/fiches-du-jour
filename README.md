@@ -1,5 +1,7 @@
 # Fiches du jour
 
+**Live:** https://seanrobinson97.github.io/fiches-du-jour/
+
 A small web app for daily French practice, built from weekly lesson notes.
 
 - **Fiches**: about 20 flashcards each day. Flip, swipe, shuffle, French or
