@@ -1,0 +1,79 @@
+{
+"date": "2026-12-14",
+"recentLessons": ["2026-12-02", "2026-12-09"],
+"cards": [
+["Dépenser","To spend (money)","For time, use passer: j'ai passé le week-end chez moi (not dépensé).","2026-12-09"],
+["Je me suis reposé ce week-end","I rested this weekend","Reflexive verbs take être in the passé composé: je me suis reposé (reposée for a woman).","2026-12-09"],
+["Dans les 10 dernières minutes du match, on a marqué à deux reprises","In the last 10 minutes of the match we scored twice","à deux reprises = twice, on two occasions. It's in today's reading.","2026-12-09"],
+["Je sortais de la maison","I was leaving the house","Imparfait for something in progress when another thing happened: je sortais quand il a appelé.","2026-12-09"],
+["À 8h30 du matin","At 8:30 in the morning","Say it as huit heures et demie or huit heures trente.","2026-12-09"],
+["Ils peuvent mieux se concentrer dans la journée","They can concentrate better during the day","mieux is the adverb (better at doing something); meilleur is the adjective.","2026-12-09"],
+["La semaine dernière, je n'ai pas fait grand-chose","Last week I didn't do much","ne … pas grand-chose = not much. Today's reading has il ne s'est pas passé grand-chose.","2026-12-02"],
+["C'était la première fois depuis le mariage qu'on se revoyait","It was the first time we'd seen each other since the wedding","se revoir = to see each other again (reciprocal).","2026-12-02"],
+["On les a adoptés quand ils avaient 8 semaines","We adopted them when they were 8 weeks old","adoptés agrees with les (the cats), which comes before avoir. Same rule in today's grammar notes.","2026-12-02"],
+["Il n'aime pas être porté","He doesn't like being picked up","After être, use the participle porté, not the infinitive. Same passive as « a été déviée » in today's reading.","2026-12-02"],
+["Un accoudoir","An armrest","Masculine, and no e at the end.","2026-12-02"],
+["Je n'ai jamais vu personne","I've never seen anyone","vu, not vue: no agreement with avoir unless a direct object comes before the verb.","2026-01-20"],
+["Je dirais qu'ils sont bons","I'd say they're good","Conditional dirais = would say; future dirai = will say.","2026-02-26"],
+["Il y a beaucoup trop de monde dans les magasins","The shops are far too crowded","beaucoup trop de = far too much / too many.","2026-03-17"],
+["On n'a pas encore réservé pour les prochaines vacances","We haven't booked the next holiday yet","Keep the n' after on: on n'a pas. vacances is always plural.","2026-04-14"],
+["La parade du gardien","The goalkeeper's save","In football une parade is a save. It's in today's reading.","2026-04-21"],
+["Pas très courant","Not very common","courant is the everyday word; commun exists but is less natural here.","2026-05-19"],
+["L'équipe va vous prêter un joueur","The team will lend you a player","prêter = to lend; un prêt = a loan, as in a loan signing.","2026-06-16"],
+["J'ai laissé mon vélo dehors sans cadenas","I left my bike outside without a lock","laissé is the participle; cadenas ends in s even in the singular.","2026-08-11"],
+["Le taux de fidélisation","Retention rate: % of season-ticket holders who renew","Your notes had this swapped with le taux de non-renouvellement.","2026-10-21"],
+["Ils ne m'ont pas retenu pour le poste","They didn't pick me for the job","retenir = to keep; here, to select. Past participle retenu.","2026-11-04"]
+],
+"lecture": {
+"source": {
+  "headline": "Un grand Amine Gouiri offre la victoire à l'OM sur la pelouse de l'OL dans un Olympico à suspense",
+  "outlet": "L'Équipe",
+  "date": "2026-12-13",
+  "url": "https://www.lequipe.fr/Football/Actualites/Un-grand-gouiri-offre-la-victoire-a-l-om-sur-la-pelouse-de-l-ol-dans-un-olympico-a-suspens/1750777"
+},
+"title": "Gouiri punit son ancien club, l'OM deuxième à Noël",
+"topic": "football",
+"paragraphs": [
+"Il y a trois mois, personne ne l'aurait imaginé. Après cinq journées de Ligue 1, l'Olympique de Marseille était {avant-dernier|avant-dernier} du classement. Pourtant, l'OM passera les fêtes à la deuxième place. Dimanche soir, au Groupama Stadium, les Marseillais ont battu Lyon 2-1 dans l'Olympico. C'est leur huitième victoire en neuf matchs, une {remontée|remontee} presque {dingue|dingue}.",
+"Lyon avait pourtant bien commencé : après moins d'une minute, Zachary Athekame avait déjà testé le gardien marseillais. Mais le héros de la soirée s'appelle Amine Gouiri. L'attaquant algérien a été formé à Lyon, et il ne fait aucun cadeau à son {club formateur|formateur}. À la 18e minute, un Lyonnais a raté une talonnade dans sa propre moitié de terrain, Pierre-Emile Höjbjerg a récupéré le ballon et Gouiri a marqué sur la première frappe de l'OM. Le {latéral|lateral} suisse Athekame, qui fêtait ses 22 ans, a égalisé d'une frappe à l'entrée de la surface. Puis, avant la pause, Gouiri a obtenu un penalty, {concédé|conceder} par l'Argentin Nicolas Tagliafico, et l'a {transformé|transformer} lui-même. Il a donc marqué {à deux reprises|reprise}.",
+"À la mi-temps, l'OL était {mené|mener} alors qu'il avait tiré quinze fois, contre trois pour Marseille. Le problème est connu : Lyon n'a pas de vrai {buteur|buteur} en ce moment, car ses attaquants sont {blessés|blesse}. Après la pause, il ne s'est pas passé {grand-chose|grand-chose} pendant vingt-cinq minutes. Ensuite, les Lyonnais ont accéléré. Une frappe de Keito Nakamura a été déviée par Nayef Aguerd, une autre a été arrêtée par Jeffrey de Lange, auteur d'une belle {parade|parade} en fin de match, et Kaïl Boudache a trouvé le poteau.",
+"Au total, Marseille a {subi|subir} 27 tirs et n'en a tenté que six. Les Lyonnais peuvent {nourrir des regrets|regret} : toutes les occasions qu'ils ont manquées leur ont coûté trois points. Avec ce {doublé|double}, Gouiri compte déjà onze buts en championnat. Pour Bruno Genesio, ancien entraîneur de Lyon, la soirée est parfaite : son équipe a trois points d'avance sur le Paris FC et quatre sur l'OL, même si elle reste à huit points du PSG."
+],
+"vocab": {
+"avant-dernier": ["avant-dernier / avant-dernière","adjective / noun","second to last, second-bottom","Also used for time: l'avant-dernier match de la saison."],
+"remontee": ["une remontée","n.f.","a comeback; a climb up the table","From remonter = to go back up."],
+"dingue": ["dingue","adjective, informal","crazy, mad, unbelievable","From your 21 April lesson: un truc de dingue."],
+"formateur": ["le club formateur","n.m.","the club where a player came through the academy","former un joueur = to train / develop a player; un centre de formation = an academy."],
+"lateral": ["un latéral","n.m.","a full-back","un latéral droit / gauche = a right / left back."],
+"reprise": ["à deux reprises","expression","twice, on two occasions","From your 9 December lesson: on a marqué à deux reprises."],
+"conceder": ["concéder","verb; here concédé (participle)","to concede (a goal, a penalty)","Like préférer: je concède, nous concédons."],
+"transformer": ["transformer","verb; here il l'a transformé","to convert (a penalty, a chance); also to transform","un penalty transformé = a converted penalty."],
+"mener": ["être mené","passive; here l'OL était mené","to be losing, to be behind","mener 1-0 = to lead 1-0; être mené 1-0 = to be 1-0 down."],
+"buteur": ["un buteur / une buteuse","n.m. / n.f.","a goalscorer, a striker","le meilleur buteur = the top scorer."],
+"blesse": ["blessé / blessée","adjective; here blessés","injured","une blessure = an injury; se blesser = to get injured."],
+"grand-chose": ["ne … pas grand-chose","expression","not much","From your 2 December lesson: je n'ai pas fait grand-chose."],
+"parade": ["une parade","n.f.","a save (by a goalkeeper)","From your 21 April lesson. A street parade is un défilé."],
+"subir": ["subir","verb; here a subi","to suffer, to face, to be on the receiving end of","From your 21 April lesson: on a subi un contre. Participle subi, no t."],
+"regret": ["nourrir des regrets","expression","to have regrets, to rue (missed chances)","un regret = a regret; regretter = to regret, to miss."],
+"double": ["un doublé","n.m.","two goals in a match, a brace","un triplé = a hat-trick."]
+},
+"frEn": [
+["Il y a trois mois, personne ne l'aurait imaginé.","Three months ago, nobody would have imagined it."],
+["L'attaquant algérien a été formé à Lyon, et il ne fait aucun cadeau à son club formateur.","The Algerian striker came through the academy at Lyon, and he shows his old club no mercy."],
+["Gouiri a obtenu un penalty, concédé par l'Argentin Nicolas Tagliafico, et l'a transformé lui-même.","Gouiri won a penalty, conceded by the Argentinian Nicolás Tagliafico, and converted it himself."],
+["À la mi-temps, l'OL était mené alors qu'il avait tiré quinze fois, contre trois pour Marseille.","At half-time Lyon were behind even though they'd had fifteen shots to Marseille's three."],
+["Après la pause, il ne s'est pas passé grand-chose pendant vingt-cinq minutes.","After the break, not much happened for twenty-five minutes."],
+["Les Lyonnais peuvent nourrir des regrets : toutes les occasions qu'ils ont manquées leur ont coûté trois points.","Lyon can rue their luck: all the chances they missed cost them three points."]
+],
+"enFr": [
+["We were losing at half-time, but we scored twice in the last ten minutes.","Nous étions menés à la mi-temps, mais nous avons marqué à deux reprises dans les dix dernières minutes."],
+["The goalkeeper made a great save, but the team conceded a penalty just before the break.","Le gardien a fait une belle parade, mais l'équipe a concédé un penalty juste avant la pause."]
+],
+"grammar": [
+{"title":"Futur simple: what will happen","quote":"Pourtant, l'OM ==passera== les fêtes à la deuxième place.","body":"News uses the futur simple for what is already certain: Marseille will spend Christmas second. For -er verbs the stem is the whole infinitive (passer-) plus the endings -ai, -as, -a, -ons, -ez, -ont. Don't mix it up with the conditional on today's card: je dirai (will say) vs je dirais (would say)."},
+{"title":"Plus-que-parfait: one step further back","quote":"Lyon ==avait== pourtant bien ==commencé== : après moins d'une minute, Zachary Athekame ==avait== déjà ==testé== le gardien marseillais.","body":"The story is told in the passé composé, so anything that happened before it goes in the plus-que-parfait: imparfait of avoir or être + past participle (avait commencé = had started). Think of it as « had » + participle in English."},
+{"title":"Passive with être: the participle agrees","quote":"Une frappe de Keito Nakamura ==a été déviée== par Nayef Aguerd, une autre ==a été arrêtée== par Jeffrey de Lange","body":"In the passive (être + participle, with par for who did it), the participle agrees with the subject like an adjective: une frappe, so déviée and arrêtée with an e. Also l'OL était mené. Same structure as your card « Il n'aime pas être porté »."},
+{"title":"Avoir + participle: agreement with a direct object placed before","quote":"toutes les occasions qu'==ils ont manquées== leur ont coûté trois points","body":"With avoir, the participle normally doesn't change, but it agrees with a direct object that comes before the verb. Here que stands for les occasions (feminine plural), so manquées. Compare il l'a transformé (le penalty, masculine, so no change) and your card « On les a adoptés »."}
+]
+}
+}
