@@ -1,0 +1,79 @@
+{
+"date": "2026-12-15",
+"recentLessons": ["2026-12-02", "2026-12-09"],
+"cards": [
+["Un tableau","A painting / a picture","le tableau d'affichage = the scoreboard; the league table is le classement.","2026-12-02"],
+["Quand ils étaient plus jeunes","When they were younger","Imparfait for a description of the past: ils étaient.","2026-12-02"],
+["Un panier pour les chats","A cat basket","In basketball, marquer un panier = to score a basket.","2026-12-02"],
+["Une cravate","A tie","Feminine: une belle cravate.","2026-12-02"],
+["Un toit","A roof","The everyday word; une toiture is the roofing as a whole.","2026-12-02"],
+["Le repos","Rest","Masculine. un jour de repos = a rest day, as clubs give players after a match.","2026-12-09"],
+["Il y avait plusieurs cours avant le déjeuner","There were several lessons before lunch","il y avait = there was / there were: imparfait of il y a.","2026-12-09"],
+["On faisait du sport","We used to do sport","Imparfait for a past habit; faire du sport, faire du vélo.","2026-12-09"],
+["Avant de reprendre les cours","Before lessons started again","avant de + infinitive; same pattern as sans + infinitive in today's grammar notes.","2026-12-09"],
+["Ils vont travailler plus dur","They're going to work harder","dur is an adverb here, so it never changes.","2026-12-09"],
+["La relégation","Relegation","être relégué = to be relegated; the opposite is être promu, as Hull were. In today's reading.","2026-11-04"],
+["Ils m'ont embauché","They hired me","embaucher = to hire; un entretien d'embauche = a job interview.","2026-11-04"],
+["Quand je suis entré sur le terrain","When I came onto the pitch","entrer takes être in the passé composé: je suis entré.","2026-10-28"],
+["Rentable","Profitable","la rentabilité = profitability.","2026-10-21"],
+["Je suis un peu enrhumé","I've got a bit of a cold","enrhumée for a woman; un rhume = a cold.","2026-10-14"],
+["Il faut qu'il ait du temps de jeu","He needs game time","il faut que + subjunctive: ait is the subjunctive of avoir.","2026-06-16"],
+["On a subi un contre","We conceded a counter-attack","subi, no t. un contre = une contre-attaque.","2026-04-21"],
+["Quand on joue à domicile","When we play at home","à domicile = at home; away = à l'extérieur. In today's reading.","2026-02-26"],
+["Un arbitre","A referee","Today's reading: l'arbitre a sifflé penalty (gave a penalty).","2026-03-03"],
+["Combien de produits on a vendus","How many products we sold","vendus agrees with combien de produits, which comes before avoir.","2026-01-27"],
+["Le stade est bouillant","The stadium is red-hot","From bouillir (to boil): de l'eau bouillante.","2026-05-05"]
+],
+"lecture": {
+"source": {
+  "headline": "Premier League. Tottenham retombe dans ses travers à Hull, promu et surprenant sixième",
+  "outlet": "Ouest-France",
+  "date": "2026-12-14",
+  "url": "https://www.ouest-france.fr/sport/football/angleterre/premier-league-tottenham-retombe-dans-ses-travers-a-hull-promu-et-surprenant-sixieme-d058a0e6-f809-11f1-a42a-9e0dd52ecb90"
+},
+"title": "Hull fait tomber Tottenham et grimpe à la sixième place",
+"topic": "football",
+"paragraphs": [
+"Personne ne les attendait si haut. {Promu|promu} en Premier League cet été, Hull City se retrouve à la sixième place du classement. Lundi soir, en {clôture|cloture} de la 15e journée, les Tigers ont battu Tottenham 2-0 {à domicile|domicile}, au MKM Stadium. Pour les Spurs de Roberto De Zerbi, c'est la première défaite depuis plus d'un mois.",
+"Le match a {basculé|basculer} très tôt. À la 10e minute, le gardien tchèque Antonín Kinský a marqué {contre son camp|camp}, une erreur qui a refroidi les visiteurs. Onze minutes plus tard, Mohammed Kudus a commis une {main|main} dans la surface de réparation. L'arbitre a {sifflé|siffler} penalty et Oli McBurnie l'a transformé {sans trembler|trembler}. Après vingt et une minutes, Hull menait donc 2-0 sans avoir eu besoin de forcer : ce sont les Londoniens eux-mêmes qui lui avaient offert les deux buts.",
+"En deuxième période, Tottenham a poussé pour revenir. Une frappe de James Maddison a été {repoussée|repousser} sur la ligne, puis le gardien grec Konstantinos Tzolakis a {sauvé|sauver} son équipe devant Dominic Solanke à la 71e minute. Il a encore réalisé un {arrêt|arret} en fin de match pour garder sa {cage inviolée|cage}. Juste avant le coup de sifflet final, la tension est montée d'un cran : quelques {bousculades|bousculade} autour de Pedro Porro ont provoqué une petite dispute entre les deux équipes.",
+"Pour Hull, la série continue. Les Tigers ont pris 13 points sur les 15 derniers possibles et restent {invaincus|invaincu} à domicile en championnat. Tottenham, au contraire, semble {retomber dans ses travers|travers}. Une victoire lui aurait permis de passer devant Hull, mais les Spurs restent coincés dans le {ventre mou|ventre} du classement. Si les joueurs de De Zerbi veulent viser l'Europe, ils devront arrêter de faire des cadeaux à leurs adversaires."
+],
+"vocab": {
+"promu": ["promu / promue","adjective; past participle of promouvoir","promoted (to a higher division)","The opposite of your 4 November card « La relégation ». un promu = a newly promoted team."],
+"cloture": ["la clôture","n.f.","the close, the end (of a round, a sale…)","en clôture de la journée = in the last match of the round. Also a fence."],
+"domicile": ["à domicile","expression","at home (for a match)","From your 26 February lesson: « Quand on joue à domicile ». Away = à l'extérieur."],
+"basculer": ["basculer","verb; here il a basculé","to tip, to swing one way","le match a basculé = the game turned."],
+"camp": ["marquer contre son camp","expression","to score an own goal","un but contre son camp = an own goal; le camp = your own side or half."],
+"main": ["une main","n.f.; here commettre une main","a handball","Literally a hand. il y a main = it's handball."],
+"siffler": ["siffler","verb; here il a sifflé","to whistle; to award (a foul, a penalty)","le coup de sifflet final = the final whistle; un sifflet = a whistle."],
+"trembler": ["sans trembler","expression","coolly, without flinching","trembler = to shake, to tremble."],
+"repousser": ["repousser","verb; here elle a été repoussée","to push back; to clear (the ball)","Also to postpone: le match est repoussé."],
+"sauver": ["sauver","verb; here il a sauvé","to save, to rescue","For a keeper's save the noun is une parade or un arrêt."],
+"arret": ["un arrêt","n.m.","a save; also a stop","From arrêter = to stop. un arrêt de bus = a bus stop."],
+"cage": ["garder sa cage inviolée","expression","to keep a clean sheet","la cage = the goal (literally the cage). Also: ne pas encaisser de but."],
+"bousculade": ["une bousculade","n.f.","pushing and shoving, a scuffle","bousculer = to jostle, to push."],
+"invaincu": ["invaincu / invaincue","adjective; here invaincus","unbeaten","une série d'invincibilité = an unbeaten run."],
+"travers": ["retomber dans ses travers","expression","to slip back into old bad habits","un travers = a flaw, a bad habit. retomber is from your 21 April lesson."],
+"ventre": ["le ventre mou","n.m.","mid-table (literally the soft belly)","être dans le ventre mou du classement = to be stuck mid-table."]
+},
+"frEn": [
+["Personne ne les attendait si haut.","Nobody expected them to be this high up."],
+["À la 10e minute, le gardien tchèque Antonín Kinský a marqué contre son camp, une erreur qui a refroidi les visiteurs.","In the 10th minute, the Czech goalkeeper Antonín Kinský scored an own goal, a mistake that knocked the wind out of the visitors."],
+["L'arbitre a sifflé penalty et Oli McBurnie l'a transformé sans trembler.","The referee gave a penalty and Oli McBurnie coolly converted it."],
+["Après vingt et une minutes, Hull menait donc 2-0 sans avoir eu besoin de forcer : ce sont les Londoniens eux-mêmes qui lui avaient offert les deux buts.","So after twenty-one minutes Hull were 2-0 up without having to force anything: the Londoners themselves had gifted them both goals."],
+["Il a encore réalisé un arrêt en fin de match pour garder sa cage inviolée.","He made another save late on to keep a clean sheet."],
+["Une victoire lui aurait permis de passer devant Hull, mais les Spurs restent coincés dans le ventre mou du classement.","A win would have taken them above Hull, but Spurs remain stuck in mid-table."]
+],
+"enFr": [
+["We're unbeaten at home, but we conceded an own goal in the tenth minute.","Nous sommes invaincus à domicile, mais nous avons encaissé un but contre notre camp à la dixième minute."],
+["The referee gave a penalty, but our goalkeeper made a great save.","L'arbitre a sifflé penalty, mais notre gardien a réalisé un très bel arrêt."]
+],
+"grammar": [
+{"title":"Conditionnel passé: what would have happened","quote":"Une victoire lui ==aurait permis== de passer devant Hull","body":"aurait permis = would have allowed: avoir or être in the conditional (aurait, serait) + past participle. It describes something that didn't happen. Compare the conditionnel présent on your 26 February card « Je dirais qu'ils sont bons » (I would say). lui is an indirect object here: permettre à quelqu'un de faire quelque chose."},
+{"title":"c'est / ce sont … qui: putting the stress on someone","quote":"==ce sont== les Londoniens eux-mêmes ==qui== lui avaient offert les deux buts","body":"To stress who did something, wrap it in c'est … qui (it was … who). With a plural noun, written French uses ce sont; in speech c'est is common. The verb after qui agrees with the noun: les Londoniens … avaient offert."},
+{"title":"sans + infinitive","quote":"Oli McBurnie l'a transformé ==sans trembler== · Hull menait donc 2-0 ==sans avoir eu== besoin de forcer","body":"After sans, French uses an infinitive where English uses -ing: sans trembler = without shaking. For something that would have come first, use the past infinitive (avoir or être + participle): sans avoir eu besoin = without having needed. Same pattern as avant de + infinitive on today's card « Avant de reprendre les cours »."},
+{"title":"si + présent, then the futur","quote":"==Si== les joueurs de De Zerbi ==veulent== viser l'Europe, ils ==devront== arrêter de faire des cadeaux","body":"For a real possibility, si takes the present and the main clause takes the future. Never put the future straight after si. devoir has an irregular future stem, devr-: je devrai, ils devront. Same structure as your 28 October card « Si je joue au foot, je ne serai jamais fatigué »."}
+]
+}
+}
