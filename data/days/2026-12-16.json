@@ -1,0 +1,78 @@
+{
+"date": "2026-12-16",
+"recentLessons": ["2026-12-02", "2026-12-09"],
+"cards": [
+["Dépenser","To spend (money)","For time, use passer: j'ai passé une heure à réviser.","2026-12-09"],
+["Je me suis reposé ce week-end","I rested this weekend","Reflexive verbs take être: je me suis reposé. Same rule as « s'est retrouvé » in today's grammar notes.","2026-12-09"],
+["Je sortais de la maison","I was leaving the house","Imparfait for something in progress when something else happened. Today's reading: Semenyo filait vers le but.","2026-12-09"],
+["À 8h30 du matin","At 8:30 in the morning","huit heures et demie or huit heures trente.","2026-12-09"],
+["Ils peuvent mieux se concentrer dans la journée","They can concentrate better during the day","mieux is the adverb (better at doing); meilleur is the adjective, as in « de meilleures décisions » below.","2026-12-09"],
+["Ils les ont trouvés dans une ferme quand ils avaient quatre semaines","They found them on a farm when they were four weeks old","trouvés agrees with les (the cats), which comes before avoir.","2026-12-02"],
+["Ils ont miaulé très fort","They miaowed really loudly","miauler takes avoir; fort is an adverb here, so it doesn't change.","2026-12-02"],
+["De midi et demi à treize heures trente","From 12:30 to 1:30 pm","midi is masculine, so midi et demi; with heures it's et demie.","2026-12-02"],
+["Un charpentier","A carpenter (who builds roof frames)","la charpente = the roof frame.","2026-12-02"],
+["Une toiture","A roof (the whole roof structure)","un toit is the everyday word for a roof.","2026-12-02"],
+["J'ai dû choisir entre le football et le rugby","I had to choose between football and rugby","dû (participle of devoir) keeps its circumflex; due and dus don't have one.","2026-01-20"],
+["L'équipe la plus vieille","The oldest team","Most adjectives go after the noun, so the superlative does too: l'équipe la plus vieille.","2026-01-27"],
+["Quand on est arrivés","When we arrived","With on meaning nous, the participle is usually plural: on est arrivés.","2026-02-03"],
+["Le père de ma copine les connaissait","My girlfriend's dad knew them","connaître for people and places; savoir for facts.","2026-02-10"],
+["Les matchs sont annulés","The matches are cancelled","Passive with être: annulés agrees with les matchs. Same pattern as « servi » and « restés » in today's grammar notes.","2026-02-26"],
+["Il s'est faufilé entre les adversaires","He slipped past his opponents","se faufiler = to squeeze or weave through; reflexive, so it takes être.","2026-04-21"],
+["J'ai contré ton tir","I blocked your shot","contrer = to block; un contre = a block, or a counter-attack.","2026-04-21"],
+["Débaucher","To poach (staff, players)","The opposite of embaucher (to hire).","2026-06-16"],
+["Le taux d'attrition","Churn rate: the share of customers lost over a period","attrition, not attribution.","2026-10-21"],
+["Ça va m'aider à prendre de meilleures décisions","It'll help me make better decisions","de, not des, before a plural adjective: de meilleures décisions.","2026-10-28"]
+],
+"lecture": {
+"source": {
+  "headline": "Coupe de la Ligue. Porté par Rayan Cherki, Manchester City passe sans problème en demie en corrigeant Bradford",
+  "outlet": "Ouest-France",
+  "date": "2026-12-15",
+  "url": "https://www.ouest-france.fr/sport/football/angleterre/manchester-city/coupe-de-la-ligue-porte-par-rayan-cherki-manchester-city-passe-sans-probleme-en-demie-en-corrigeant-bradford-5cc20d8c-f8d3-11f1-bc35-f5b0b2963f67"
+},
+"title": "Cherki régale, Manchester City file en demi-finales",
+"topic": "football",
+"paragraphs": [
+"Manchester City n'a pas tremblé. Mardi soir, à l'Etihad Stadium, le {tenant du titre|tenant} de la Coupe de la Ligue anglaise a écrasé Bradford City 5-0 en quart de finale. Pour le club de troisième division, qui n'avait plus atteint ce stade de la compétition depuis la saison 2012-2013, l'aventure s'arrête là. Enzo Maresca avait pourtant aligné une équipe très {remaniée|remanier}, avec plusieurs joueurs qui jouent peu en championnat.",
+"Le match a été {plié|plier} très vite. Dès la troisième minute, sur un corner de Rayan Cherki, Nico O'Reilly a ouvert le score. Quatre minutes plus tard, Bradford s'est retrouvé à dix : le défenseur Matthew Pennington a {fauché|faucher} Antoine Semenyo, qui {filait|filer} seul vers le but, et l'arbitre l'a {expulsé|expulser}. En {infériorité numérique|inferiorite}, les Bantams ont résisté une demi-heure, jusqu'au deuxième but de Rico Lewis, servi une nouvelle fois par Cherki.",
+"Au retour des vestiaires, City a frappé trois fois en six minutes. Le {remplaçant|remplacant} Rayan Aït-Nouri a d'abord repris un {coup franc|coup-franc} joué par Cherki. Le Français s'est ensuite offert un but magnifique, une frappe {enroulée|enrouler} du bord de la surface qui a fini sous la barre. Enfin, un tir de Semenyo a été dévié dans son propre but par un défenseur. Cherki, {décisif|decisif} sur presque toutes les actions, a été élu homme du match.",
+"Après la rencontre, l'entraîneur de Bradford, Michael Duff, a regretté le mauvais début de son équipe, qui a encaissé des buts sur {coups de pied arrêtés|cpa} au début des deux mi-temps. Il s'est quand même dit fier de ses joueurs, restés {soudés|souder} malgré le score. De son côté, Maresca a expliqué que tous les membres de son {effectif|effectif} méritaient du {temps de jeu|tempsdejeu}. Son équipe pense déjà à samedi : en championnat, City doit {se ressaisir|ressaisir} après une série de résultats décevants."
+],
+"vocab": {
+"tenant": ["le tenant du titre","n.m.","the holder, the defending champion","From tenir = to hold. Feminine: la tenante du titre."],
+"remanier": ["remanier","verb; here une équipe remaniée","to reshuffle, to make changes to (a line-up)","un remaniement = a reshuffle, also a government reshuffle."],
+"plier": ["plier un match","expression; here le match a été plié","to wrap up a game, to put it to bed","plier = to fold. C'est plié ! = it's in the bag."],
+"faucher": ["faucher","verb; here il a fauché","to bring down (a player); literally to mow or scythe","Informally also to nick, to pinch."],
+"filer": ["filer","verb; here il filait","to race, to dash","Informal: je file ! = I'm off!"],
+"expulser": ["expulser","verb; here l'arbitre l'a expulsé","to send off","une expulsion = a sending-off; un carton rouge = a red card."],
+"inferiorite": ["en infériorité numérique","expression","a man down, with fewer players","The opposite: en supériorité numérique."],
+"remplacant": ["un remplaçant / une remplaçante","n.m. / n.f.","a substitute","From remplacer = to replace. être sur le banc = to be on the bench."],
+"coup-franc": ["un coup franc","n.m.","a free kick","Plural: des coups francs."],
+"enrouler": ["une frappe enroulée","expression","a curling shot, a curler","enrouler = to wrap, to curl."],
+"decisif": ["décisif / décisive","adjective","decisive; for a player, involved in the goals","une passe décisive = an assist."],
+"cpa": ["un coup de pied arrêté","n.m.","a set piece","Often shortened to CPA in French football writing."],
+"souder": ["soudé / soudée","adjective; here restés soudés","close-knit, united","souder = to weld. une équipe soudée = a tight-knit team."],
+"effectif": ["l'effectif","n.m.","the squad","Also le groupe. le onze de départ = the starting XI."],
+"tempsdejeu": ["le temps de jeu","n.m.","playing time, game time","From your 16 June lesson: « Il faut qu'il ait du temps de jeu »."],
+"ressaisir": ["se ressaisir","reflexive verb","to pull yourself together, to bounce back","il faut qu'on se ressaisisse = we need to regroup (subjunctive)."]
+},
+"frEn": [
+["Pour le club de troisième division, qui n'avait plus atteint ce stade de la compétition depuis la saison 2012-2013, l'aventure s'arrête là.","For the third-tier club, who hadn't reached this stage of the competition since the 2012-13 season, the run ends here."],
+["Quatre minutes plus tard, Bradford s'est retrouvé à dix.","Four minutes later, Bradford were down to ten men."],
+["En infériorité numérique, les Bantams ont résisté une demi-heure, jusqu'au deuxième but de Rico Lewis, servi une nouvelle fois par Cherki.","A man down, the Bantams held out for half an hour, until Rico Lewis's second goal, set up once again by Cherki."],
+["Au retour des vestiaires, City a frappé trois fois en six minutes.","After the break, City struck three times in six minutes."],
+["Le Français s'est ensuite offert un but magnifique, une frappe enroulée du bord de la surface qui a fini sous la barre.","The Frenchman then treated himself to a superb goal, a curling shot from the edge of the box that went in under the bar."],
+["Il s'est quand même dit fier de ses joueurs, restés soudés malgré le score.","He still said he was proud of his players, who stuck together despite the scoreline."]
+],
+"enFr": [
+["The holders made a lot of changes, but they wrapped up the game very quickly.","Le tenant du titre a beaucoup remanié son équipe, mais il a plié le match très vite."],
+["A man down, we conceded two goals from set pieces.","En infériorité numérique, nous avons encaissé deux buts sur coups de pied arrêtés."]
+],
+"grammar": [
+{"title":"Reflexive verbs in the passé composé","quote":"Bradford ==s'est retrouvé== à dix · Le Français ==s'est== ensuite ==offert== un but magnifique","body":"Reflexive verbs always take être: s'est retrouvé, as in your card « Je me suis reposé ». The participle usually agrees with the subject (Bradford, masculine). But when the verb has a direct object after it (un but), se is only an indirect object, so there is no agreement: elle s'est offert un but, not offerte."},
+{"title":"Imparfait for the action in progress","quote":"Pennington ==a fauché== Antoine Semenyo, qui ==filait== seul vers le but","body":"The passé composé gives the event (he brought him down); the imparfait gives what was already going on at that moment (Semenyo was racing towards goal). It's the same contrast as your card « Je sortais de la maison » (I was leaving the house when…)."},
+{"title":"A past participle instead of qui + verb","quote":"Rico Lewis, ==servi== une nouvelle fois par Cherki · ses joueurs, ==restés soudés== malgré le score","body":"French news writing often drops qui a été / qui sont and keeps just the participle, which then agrees like an adjective: servi (Lewis), restés (les joueurs, masculine plural). Read it as « qui a été servi », « qui sont restés ». Compare your card « Les matchs sont annulés »."},
+{"title":"Reported speech: present becomes imparfait","quote":"Maresca ==a expliqué que== tous les membres de son effectif ==méritaient== du temps de jeu","body":"When the reporting verb is in the past (a expliqué, a dit), what was said in the present moves to the imparfait: Maresca said « ils méritent », reported as ils méritaient. English does the same: he explained that they deserved…"}
+]
+}
+}
