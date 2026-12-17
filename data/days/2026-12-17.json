@@ -1,0 +1,76 @@
+{
+"date": "2026-12-17",
+"recentLessons": ["2026-12-16"],
+"cards": [
+["Parce qu'il fait souvent très froid","Because it's often very cold","Weather uses faire: il fait froid, il fait beau.","2026-12-16"],
+["Une paire de gants","A pair of gloves","un gant = a glove. A goalkeeper wears des gants too.","2026-12-16"],
+["Un abonnement","A subscription; a season ticket","un abonné = a subscriber or season-ticket holder.","2026-12-16"],
+["On l'a acheté pour l'année","We bought it for the year","l' stands for the masculine thing (l'abonnement), so acheté doesn't change.","2026-12-16"],
+["Beaucoup de musique écossaise","A lot of Scottish music","beaucoup de, never beaucoup des.","2026-12-16"],
+["Je ne connais pas le nombre d'îles","I don't know how many islands there are","Also: je ne sais pas combien d'îles il y a (savoir for a fact).","2026-12-16"],
+["C'est compliqué de faire pousser des légumes","It's hard to grow vegetables","Your notes had cultiver et faire pousser; both mean to grow, so one is enough.","2026-12-16"],
+["Pour la personne qui vient de se marier","For the person who has just got married","venir de + infinitive = to have just done something.","2026-12-16"],
+["Les pubs sont toujours jolis","The pubs are always pretty","un pub is masculine, so jolis (your notes had jolie).","2026-12-16"],
+["Un navet","A turnip","Also slang for a terrible film: c'est un navet.","2026-12-16"],
+["La barre transversale","The crossbar","Often just la barre: sous la barre = just under the bar.","2026-04-21"],
+["La surface de réparation","The penalty area","Often shortened to la surface.","2026-04-21"],
+["Le gagnant a remporté cinq cent mille livres","The winner won £500,000","remporter = to win (a prize, a trophy). It's in today's reading.","2026-05-05"],
+["Le décalage horaire","Jet lag; the time difference","décaler = to shift.","2026-04-14"],
+["Il n'y aura pas de transport entre l'Écosse et l'Angleterre","There won't be any transport between Scotland and England","pas de, not pas du, after a negative.","2026-06-09"],
+["Le témoin de mariage","The best man; the wedding witness","un témoin = a witness. Pairs with today's card « qui vient de se marier ».","2026-07-31"],
+["C'est la première saison où nous n'achetons pas de nouveaux maillots","It's the first season we're not buying new shirts","où after a time word (la saison, le jour). Same où as in today's grammar notes.","2026-08-04"],
+["J'ai vu des gens se bagarrer","I saw some people fighting","After voir, French uses the infinitive where English uses -ing.","2026-09-30"],
+["On veut qu'ils viennent plusieurs fois au stade","We want them to come to the stadium several times","vouloir que + subjunctive: qu'ils viennent.","2026-10-14"],
+["Après 4 heures, il a atteint le sommet","After 4 hours he reached the summit","atteindre → participle atteint.","2026-11-04"]
+],
+"lecture": {
+"source": {
+  "headline": "Coupe intercontinentale : le PSG domine sans forcer les Mamelodi Sundowns et remporte le titre",
+  "outlet": "France 24",
+  "date": "2026-12-16",
+  "url": "https://www.france24.com/fr/sports/20261216-coupe-intercontinentale-le-psg-domine-sans-forcer-les-mamelodi-sundowns-et-remporte-le-titre"
+},
+"title": "Le PSG garde sa couronne mondiale",
+"topic": "football",
+"paragraphs": [
+"Un an après son titre contre Flamengo, le Paris Saint-Germain a de nouveau {remporté|remporter} la Coupe intercontinentale de la Fifa. Mercredi, à Al Rayyan, au Qatar, les champions d'Europe ont battu les Sud-Africains de Mamelodi Sundowns 2-0 en finale. Pour Luis Enrique, c'est déjà le quatorzième trophée avec le club parisien.",
+"Le scénario était {prévisible|previsible}. Les Sundowns, qui avaient éliminé Al Ahli puis Palmeiras aux {tirs au but|tab}, ont défendu très bas, avec cinq défenseurs. Le PSG a eu environ deux tiers de la {possession|possession}, mais il a eu du mal à trouver la {faille|faille}. En première période, les Parisiens n'ont {cadré|cadrer} qu'un seul tir. Heureusement pour eux, il a suffi.",
+"À la 44e minute, Senny Mayulu a joué un une-deux avec Nuno Mendes grâce à une {talonnade|talonnade}. Le latéral portugais a ensuite servi Ferran Torres, qui a poussé le ballon au fond des filets de près. Après la pause, le match est resté {à sens unique|sens-unique}. Puis, à la 87e minute, Quentin Ndjantou, {entré en jeu|entrer} trois minutes plus tôt, a {doublé la mise|doubler} et mis fin au suspense.",
+"Avec ce nouveau {sacre|sacre}, le PSG rejoint un club très {fermé|ferme}. Champion de France, champion d'Europe et champion du monde des clubs deux années de suite, il {suit les traces|traces} de l'AC Milan d'Arrigo Sacchi et du Real Madrid de Zinédine Zidane. Pour les Sundowns, la déception est grande, mais leur parcours jusqu'à la finale restera une belle {épopée|epopee}. Quant aux Parisiens, ils retrouveront bientôt la Ligue 1, où ils comptent huit points d'avance sur Marseille."
+],
+"vocab": {
+"remporter": ["remporter","verb; here il a remporté","to win (a trophy, a prize, a match)","From your 5 May lesson: « Le gagnant a remporté cinq cent mille livres »."],
+"previsible": ["prévisible","adjective","predictable","prévoir = to foresee; imprévisible = unpredictable."],
+"tab": ["les tirs au but","n.m. pl.","a penalty shoot-out","Often written TAB. aux tirs au but = on penalties."],
+"possession": ["la possession","n.f.","possession (of the ball)","avoir la possession = to have the ball."],
+"faille": ["trouver la faille","expression","to find a way through (a defence); literally to find the crack","une faille = a crack, a flaw."],
+"cadrer": ["cadrer un tir","verb; here ils ont cadré","to get a shot on target","un tir cadré = a shot on target; non cadré = off target."],
+"talonnade": ["une talonnade","n.f.","a backheel","From le talon = the heel."],
+"sens-unique": ["à sens unique","expression","one-sided; literally one-way (like a street)","une rue à sens unique = a one-way street."],
+"entrer": ["entrer en jeu","expression; here entré en jeu","to come on (as a substitute)","entrer takes être, as on your 28 October card « Quand je suis entré sur le terrain »."],
+"doubler": ["doubler la mise","expression; here il a doublé la mise","to make it 2-0; literally to double the stake","doubler = to double; also to overtake (a car)."],
+"sacre": ["un sacre","n.m.","a title win, a coronation","être sacré champion = to be crowned champion."],
+"ferme": ["un club très fermé","expression","a very exclusive club","fermé = closed."],
+"traces": ["suivre les traces de","expression; here il suit les traces","to follow in the footsteps of","une trace = a track, a mark."],
+"epopee": ["une épopée","n.f.","an epic, an epic run","Used a lot for cup runs: l'épopée de Bradford."]
+},
+"frEn": [
+["Un an après son titre contre Flamengo, le Paris Saint-Germain a de nouveau remporté la Coupe intercontinentale de la Fifa.","A year after their title win against Flamengo, Paris Saint-Germain have won the FIFA Intercontinental Cup again."],
+["Le PSG a eu environ deux tiers de la possession, mais il a eu du mal à trouver la faille.","PSG had about two-thirds of the possession, but they struggled to find a way through."],
+["En première période, les Parisiens n'ont cadré qu'un seul tir. Heureusement pour eux, il a suffi.","In the first half, Paris only had one shot on target. Luckily for them, it was enough."],
+["Puis, à la 87e minute, Quentin Ndjantou, entré en jeu trois minutes plus tôt, a doublé la mise et mis fin au suspense.","Then in the 87th minute, Quentin Ndjantou, who had come on three minutes earlier, made it 2-0 and ended the suspense."],
+["Avec ce nouveau sacre, le PSG rejoint un club très fermé.","With this new title, PSG join a very exclusive club."],
+["Pour les Sundowns, la déception est grande, mais leur parcours jusqu'à la finale restera une belle épopée.","For Sundowns the disappointment is huge, but their run to the final will be remembered as a great adventure."]
+],
+"enFr": [
+["They had most of the ball, but they only had one shot on target.","Ils ont eu la majeure partie du ballon, mais ils n'ont cadré qu'un seul tir."],
+["The substitute came on in the 84th minute and made it 2-0 three minutes later.","Le remplaçant est entré en jeu à la 84e minute et a doublé la mise trois minutes plus tard."]
+],
+"grammar": [
+{"title":"ne … que = only","quote":"les Parisiens ==n'ont== cadré ==qu'==un seul tir","body":"ne … que means only. It isn't a true negative: ne goes before the verb and que goes right before the thing it limits. In the passé composé, ne goes before avoir and que comes after the participle: ils n'ont cadré qu'un tir. You can also say seulement: ils ont cadré seulement un tir."},
+{"title":"avoir du mal à / c'est compliqué de + infinitive","quote":"il ==a eu du mal à trouver== la faille","body":"avoir du mal à + infinitive = to struggle to do something. Compare your new card « C'est compliqué de faire pousser des légumes »: c'est + adjective + de + infinitive (c'est difficile de, c'est facile de). The preposition is fixed: du mal à, compliqué de."},
+{"title":"où after a place or a time","quote":"ils retrouveront bientôt la Ligue 1, ==où== ils comptent huit points d'avance","body":"où links a clause to a place (la Ligue 1, où…) and also to a time, where English would use when or nothing: la saison où, le jour où. That's the où on your 4 August card « C'est la première saison où nous n'achetons pas de nouveaux maillots »."},
+{"title":"quant à: as for","quote":"==Quant aux== Parisiens, ils retrouveront bientôt la Ligue 1","body":"quant à = as for, used to switch to a new subject. à joins the article as usual: quant au club, quant aux Parisiens, quant à moi. The futur (retrouveront) is for what's planned next."}
+]
+}
+}
