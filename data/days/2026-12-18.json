@@ -1,0 +1,76 @@
+{
+"date": "2026-12-18",
+"recentLessons": ["2026-12-09", "2026-12-16"],
+"cards": [
+["Le XVIIe siècle","The 17th century","Written 17e (not 17ème); centuries are often in Roman numerals.","2026-12-16"],
+["Un abonnement","A subscription; a season ticket","s'abonner à = to subscribe to; un abonné = a season-ticket holder.","2026-12-16"],
+["Je ne connais pas le nombre d'îles","I don't know how many islands there are","Also: je ne sais pas combien d'îles il y a.","2026-12-16"],
+["Pour la personne qui vient de se marier","For the person who has just got married","venir de + infinitive = to have just done something.","2026-12-16"],
+["Les pubs sont toujours jolis","The pubs are always pretty","un pub is masculine, so jolis (your notes had jolie).","2026-12-16"],
+["Beaucoup de musique écossaise","A lot of Scottish music","Nationality adjectives take no capital in French: écossaise, anglaise.","2026-12-16"],
+["Dans les 10 dernières minutes du match, on a marqué à deux reprises","In the last 10 minutes of the match we scored twice","à deux reprises = twice, on two occasions.","2026-12-09"],
+["Le repos","Rest","Masculine. un jour de repos = a rest day.","2026-12-09"],
+["Avant de reprendre les cours","Before lessons started again","avant de + infinitive; same pattern as en + -ant in today's grammar notes.","2026-12-09"],
+["Ils vont travailler plus dur","They're going to work harder","dur is an adverb here, so it never changes.","2026-12-09"],
+["Une subvention","A grant; a subsidy","subventionner = to subsidise.","2026-03-03"],
+["Un surnom","A nickname","Today's reading calls Monaco le club de la Principauté, a kind of surnom.","2026-03-23"],
+["Les embouteillages","Traffic jams","Usually plural; also un bouchon.","2026-04-14"],
+["Je ne suis pas allé les voir sur place, je les ai vus à la télévision","I didn't go to see them in person, I watched them on TV","vus agrees with les, which comes before avoir.","2026-04-21"],
+["Il y a peut-être une raison mais je ne la connais pas","There may be a reason but I don't know what it is","la replaces une raison, so it's feminine.","2026-05-05"],
+["Les médias ne les défendent pas","The media don't defend them","les médias is plural, so défendent.","2026-05-26"],
+["Le temps est changeant","The weather is changeable","le temps = the weather or time, depending on context.","2026-06-09"],
+["Quand on est jeune, on n'a pas d'expérience","When you're young you have no experience","on = you / people in general. Keep the n': on n'a pas.","2026-06-16"],
+["Abandonner","To give up","abandonner un match = to forfeit a match.","2026-06-22"],
+["Ils ont pu se balader","They were able to go for a wander","pouvoir in the passé composé = managed to; se balader = to go for a stroll.","2026-08-11"]
+],
+"lecture": {
+"source": {
+  "headline": "Ligue Conférence. L'AS Monaco déroule face aux Lincoln Red Imps et achève la phase régulière à la première place",
+  "outlet": "Ouest-France",
+  "date": "2026-12-17",
+  "url": "https://www.ouest-france.fr/sport/football/ligue-conference/direct-as-monaco-lincoln-red-imps-suivez-le-match-de-la-6e-et-derniere-journee-de-ligue-conference-en-live-d214f81d-a515-4a0f-979c-91f16c9c0d41"
+},
+"title": "Six buteurs, aucun souci : Monaco termine en tête",
+"topic": "football",
+"paragraphs": [
+"Pas de surprise au stade Louis-II. Jeudi soir, pour la sixième et dernière journée de la phase de ligue de la Ligue Conférence, l'AS Monaco a {écrasé|ecraser} les Lincoln Red Imps 6-0. Grâce à cette large victoire, le club de la {Principauté|principaute} termine à la première place du classement et se qualifie directement pour les {huitièmes de finale|huitiemes}, qui se joueront en mars.",
+"Face au modeste club de Gibraltar, les Monégasques n'ont jamais {levé le pied|pied}. Edan Diop a ouvert le score dès la 10e minute. Folarin Balogun, servi par Jordan Teze, a doublé la mise à la 27e minute. Matthis Abline a ensuite marqué d'une belle {reprise de volée|volee} sur un {centre|centre} du jeune Ilies Belmokhtar, puis Mathys Detourbet a trouvé le chemin des filets au {premier poteau|poteau}. Juste avant la pause, Teze a marqué à son tour. À la mi-temps, le score était déjà de 5-0.",
+"En deuxième période, Monaco a {gaspillé|gaspiller} plusieurs occasions. Le gardien de Lincoln, Nauzet Santana, a {d'ailleurs|ailleurs} évité une défaite encore plus {lourde|lourd} avec quelques beaux arrêts, notamment face à Balogun et à Mika Biereth. Il a fallu attendre la 86e minute pour voir le sixième but, signé Idumbo Muzambo. Au total, six joueurs différents ont marqué, ce qui montre la {profondeur|profondeur} de l'effectif.",
+"Le {bilan|bilan} européen de Monaco est impeccable : cinq victoires et un match nul, soit 16 points en six matchs, sans aucune défaite. En terminant premier, l'ASM évite les {barrages|barrages} et aura l'avantage de {recevoir|recevoir} au match retour jusqu'en demi-finales. Pour Lincoln, qui finit avant-dernier avec trois points, l'aventure européenne s'arrête là."
+],
+"vocab": {
+"ecraser": ["écraser","verb; here a écrasé","to crush, to thrash","Also to run over, or to squash."],
+"principaute": ["la Principauté","n.f.","the Principality (Monaco)","Journalists use it to avoid repeating Monaco: le club de la Principauté, les Monégasques."],
+"huitiemes": ["les huitièmes de finale","n.m. pl.","the round of 16","Literally the eighth-finals. les quarts, les demies = quarters, semis."],
+"pied": ["lever le pied","expression; here ils n'ont jamais levé le pied","to ease off; literally to lift your foot (off the accelerator)","The opposite: appuyer sur l'accélérateur."],
+"volee": ["une reprise de volée","n.f.","a volley","de volée = on the volley. une reprise is also a restart or a second half."],
+"centre": ["un centre","n.m.","a cross","centrer = to cross the ball."],
+"poteau": ["le premier poteau","n.m.","the near post","le second poteau = the far post. From your 21 April lesson: un poteau."],
+"gaspiller": ["gaspiller","verb; here a gaspillé","to waste","le gaspillage = waste; gaspiller une occasion = to waste a chance."],
+"ailleurs": ["d'ailleurs","adverb","in fact, what's more; by the way","Not ailleurs on its own, which means elsewhere."],
+"lourd": ["lourd / lourde","adjective; here une défaite plus lourde","heavy; for a defeat, heavier, bigger","une lourde défaite = a heavy defeat."],
+"profondeur": ["la profondeur","n.f.","depth","la profondeur de l'effectif = squad depth. profond = deep."],
+"bilan": ["le bilan","n.m.","the record, the overall result","Also a balance sheet in accounting: le bilan comptable."],
+"barrages": ["les barrages","n.m. pl.","the play-offs","un barrage is also a dam or a roadblock."],
+"recevoir": ["recevoir","verb","to host, to play at home; also to receive","recevoir au match retour = to have the second leg at home."]
+},
+"frEn": [
+["Grâce à cette large victoire, le club de la Principauté termine à la première place du classement.","Thanks to this big win, the club from the Principality finishes top of the table."],
+["Face au modeste club de Gibraltar, les Monégasques n'ont jamais levé le pied.","Against the modest Gibraltar club, Monaco never eased off."],
+["Matthis Abline a ensuite marqué d'une belle reprise de volée sur un centre du jeune Ilies Belmokhtar.","Matthis Abline then scored with a fine volley from a cross by young Ilies Belmokhtar."],
+["Il a fallu attendre la 86e minute pour voir le sixième but, signé Idumbo Muzambo.","We had to wait until the 86th minute for the sixth goal, scored by Idumbo Muzambo."],
+["Au total, six joueurs différents ont marqué, ce qui montre la profondeur de l'effectif.","In all, six different players scored, which shows the depth of the squad."],
+["En terminant premier, l'ASM évite les barrages.","By finishing first, Monaco avoid the play-offs."]
+],
+"enFr": [
+["By finishing first, we avoid the play-offs and we'll have the second leg at home.","En terminant premiers, nous évitons les barrages et nous recevrons au match retour."],
+["We had to wait until half-time to see the first goal.","Il a fallu attendre la mi-temps pour voir le premier but."]
+],
+"grammar": [
+{"title":"en + -ant: by doing, while doing","quote":"==En terminant== premier, l'ASM évite les barrages","body":"en + present participle (the gérondif) = by or while doing something. Make it from the nous form of the present: nous terminons → terminant. It works like avant de + infinitive on today's card: both join two actions done by the same subject."},
+{"title":"ce qui: which, about a whole idea","quote":"six joueurs différents ont marqué, ==ce qui== montre la profondeur de l'effectif","body":"When which refers to the whole previous clause, not one noun, French says ce qui (subject) or ce que (object). Here it's the fact that six players scored that shows the depth, so ce qui. Plain qui would have to refer back to a single noun."},
+{"title":"falloir in other tenses","quote":"==Il a fallu== attendre la 86e minute","body":"falloir only exists with il: il faut (present), il a fallu (passé composé), il fallait (imparfait), il faudra (future). Followed by an infinitive, or by que + subjunctive as on your 16 June card « Il faut qu'il ait du temps de jeu »."},
+{"title":"se + verb as a passive","quote":"les huitièmes de finale, qui ==se joueront== en mars","body":"French often uses a reflexive verb where English uses the passive: se jouer = to be played. Other common ones: ça se mange (it can be eaten), ça se fait (it's done, it goes ahead), as in your 4 August note « Si ça se fait »."}
+]
+}
+}
