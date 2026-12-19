@@ -1,0 +1,76 @@
+{
+"date": "2026-12-19",
+"recentLessons": ["2026-12-09", "2026-12-16"],
+"cards": [
+["Parce qu'il fait souvent très froid","Because it's often very cold","Weather uses faire: il fait froid, il fait chaud.","2026-12-16"],
+["Des gants","Gloves","un gant = a glove; une paire de gants = a pair of gloves.","2026-12-16"],
+["C'est compliqué de faire pousser des légumes","It's hard to grow vegetables","c'est + adjective + de + infinitive. Your notes had cultiver et faire pousser; one is enough.","2026-12-16"],
+["On l'a acheté pour l'année","We bought it for the year","acheté stays masculine because l' is l'abonnement.","2026-12-16"],
+["Un navet","A turnip","Also slang for a terrible film: c'est un navet.","2026-12-16"],
+["Il y avait plusieurs cours avant le déjeuner","There were several lessons before lunch","il y avait = there was / there were.","2026-12-09"],
+["On faisait du sport","We used to do sport","Imparfait for a past habit.","2026-12-09"],
+["Je sortais de la maison","I was leaving the house","Imparfait for something in progress when something else happened.","2026-12-09"],
+["Dépenser","To spend (money)","For time, use passer: j'ai passé la soirée devant le match.","2026-12-09"],
+["À 8h30 du matin","At 8:30 in the morning","huit heures et demie or huit heures trente.","2026-12-09"],
+["Quelles sont vos heures d'ouverture ?","What are your opening hours?","quelles agrees with heures (feminine plural).","2026-03-03"],
+["Mon père et ses amis sont venus dans ma ville","My dad and his friends came to my town","venir takes être, so venus agrees with the plural subject.","2026-03-10"],
+["Une bêtise","Something silly; a stupid mistake","faire une bêtise = to do something stupid. Today's own goal was one.","2026-03-23"],
+["Pire","Worse","The adjective: c'est pire. The adverb is pis, but in everyday French you'll hear plus mal.","2026-04-14"],
+["Nous sommes revenus de chez mes beaux-parents le lendemain","We came back from my in-laws' the next day","de chez = from someone's place; le lendemain = the next day.","2026-04-28"],
+["Ramasser","To pick up","ramasser les déchets = to pick up litter; ramasse-balles = ball boy.","2026-05-19"],
+["Il n'y a pas d'ombre dans notre jardin","There's no shade in our garden","pas de, not pas de l', after a negative: d'ombre.","2026-05-26"],
+["Mes amis sont venus me rendre visite","My friends came to visit me","rendre visite à quelqu'un for people; visiter for places.","2026-06-09"],
+["Une salle des fêtes","A village hall; a function room","Often where amateur clubs hold their end-of-season party.","2026-07-07"],
+["Un joueur qui gère une équipe d'enfants","A player who runs a kids' team","gérer = to manage; un gérant = a manager (of a shop, a bar).","2026-08-04"]
+],
+"lecture": {
+"source": {
+  "headline": "Un csc improbable et un non-match : le FC Nantes piteusement éliminé en 32es de finale de la Coupe de France par Versailles (3-0)",
+  "outlet": "Ouest-France",
+  "date": "2026-12-18",
+  "url": "https://www.ouest-france.fr/sport/football/fc-nantes/un-csc-improbable-et-un-non-match-le-fc-nantes-piteusement-elimine-en-32es-de-finale-de-la-coupe-de-france-par-versailles-3-0-c843fbcc-fb23-11f1-ac39-07ca3283b1bc"
+},
+"title": "Coupe de France : Nantes humilié par Versailles",
+"topic": "football",
+"paragraphs": [
+"La Coupe de France aime les surprises, et elle en a offert une belle vendredi soir. Au stade Charléty, à Paris, le FC Versailles, {pensionnaire|pensionnaire} de Ligue 3, a éliminé le FC Nantes 3-0 en trente-deuxièmes de finale. Pour les Canaris, qui jouent en Ligue 2, c'est une {désillusion|desillusion} de plus dans une année très difficile.",
+"Les Versaillais ont {pris le match à leur compte|compte} dès le début. À la 11e minute, Cédric Odzoumo a ouvert le score, profitant d'une défense nantaise très {fébrile|febrile}. Nantes n'a presque rien proposé en première période et, juste avant la pause, Shelton Guillaume a {creusé l'écart|ecart}. À la mi-temps, les hommes de Grégory Poirier étaient déjà menés 2-0, et ils l'avaient {mérité|meriter}.",
+"Après la pause, les Nantais ont essayé de réagir. À la 54e minute, Mathieu Cafaro a {obligé|obliger} le gardien de Versailles à {se détendre|detendre} sur une frappe puissante. Mais dix minutes plus tard, la soirée a tourné au {cauchemar|cauchemar}. Le gardien nantais Maxime Dupé a envoyé le ballon dans son propre but de façon incroyable. Ce but contre son camp {improbable|improbable} restera comme l'image du match.",
+"Après la rencontre, Grégory Poirier n'a pas cherché d'{excuses|excuse}. L'entraîneur nantais a jugé la prestation de son équipe « inacceptable ». Nantes termine donc 2026 sur une {claque|claque}, et il y aura beaucoup de travail pour {reconstruire|reconstruire} l'équipe l'année prochaine. Versailles, au contraire, peut rêver : le club francilien sera dans le {chapeau|chapeau} pour les seizièmes de finale."
+],
+"vocab": {
+"pensionnaire": ["un pensionnaire de Ligue 3","expression","a club that plays in Ligue 3","Literally a boarder or resident. Journalists use it for the division a club belongs to."],
+"desillusion": ["une désillusion","n.f.","a big disappointment, a let-down","Stronger than une déception."],
+"compte": ["prendre le match à son compte","expression","to take control of the game","prendre quelque chose à son compte = to take charge of it."],
+"febrile": ["fébrile","adjective","shaky, nervous, jittery","Literally feverish: la fièvre = a fever."],
+"ecart": ["creuser l'écart","expression; here il a creusé l'écart","to extend the lead","un écart = a gap; creuser = to dig."],
+"meriter": ["mériter","verb; here ils l'avaient mérité","to deserve","une victoire méritée = a deserved win."],
+"obliger": ["obliger quelqu'un à","verb + à + infinitive","to force someone to do something","être obligé de = to have to: je suis obligé de partir."],
+"detendre": ["se détendre","reflexive verb","for a goalkeeper, to dive full stretch; also to relax","une détente = a dive, or relaxation."],
+"cauchemar": ["un cauchemar","n.m.","a nightmare","tourner au cauchemar = to turn into a nightmare."],
+"improbable": ["improbable","adjective","unlikely; here unbelievable, freakish","In sports writing it often means something you just can't believe happened."],
+"excuse": ["chercher des excuses","expression","to make excuses","une excuse = an excuse or an apology; s'excuser = to apologise."],
+"claque": ["une claque","n.f.","a slap; a thrashing, a humiliating defeat","prendre une claque = to get hammered."],
+"reconstruire": ["reconstruire","verb","to rebuild","reconstruire une équipe = to rebuild a squad."],
+"chapeau": ["être dans le chapeau","expression","to be in the draw","le tirage au sort = the draw; literally the hat the names are drawn from."]
+},
+"frEn": [
+["La Coupe de France aime les surprises, et elle en a offert une belle vendredi soir.","The Coupe de France loves an upset, and it served up a good one on Friday night."],
+["Pour les Canaris, qui jouent en Ligue 2, c'est une désillusion de plus dans une année très difficile.","For Nantes, who play in Ligue 2, it's another big let-down in a very difficult year."],
+["À la mi-temps, les hommes de Grégory Poirier étaient déjà menés 2-0, et ils l'avaient mérité.","At half-time Grégory Poirier's side were already 2-0 down, and they deserved to be."],
+["À la 54e minute, Mathieu Cafaro a obligé le gardien de Versailles à se détendre sur une frappe puissante.","In the 54th minute, Mathieu Cafaro forced the Versailles goalkeeper into a diving save with a powerful shot."],
+["Mais dix minutes plus tard, la soirée a tourné au cauchemar.","But ten minutes later, the evening turned into a nightmare."],
+["Versailles, au contraire, peut rêver : le club francilien sera dans le chapeau pour les seizièmes de finale.","Versailles, on the other hand, can dream: the Paris-region club will be in the draw for the last 32."]
+],
+"enFr": [
+["We were already 2-0 down at half-time, and we deserved it.","Nous étions déjà menés 2-0 à la mi-temps, et nous l'avions mérité."],
+["The coach didn't make excuses: he said the performance was unacceptable.","L'entraîneur n'a pas cherché d'excuses : il a dit que la prestation était inacceptable."]
+],
+"grammar": [
+{"title":"en: some of them, one of them","quote":"La Coupe de France aime les surprises, et elle ==en== a offert une belle","body":"en replaces de + a noun, often with a number or an adjective after the verb: elle en a offert une belle = it served up a good one (of them). Without en the sentence would be incomplete. Same with numbers: j'en ai deux = I've got two (of them)."},
+{"title":"le for a whole idea","quote":"les hommes de Grégory Poirier étaient déjà menés 2-0, et ils ==l'avaient mérité==","body":"le (l') can stand for a whole situation, not just a noun: l' = being 2-0 down. English often drops it (they deserved to be) or uses it. Common in je le sais, je l'espère, je le pense."},
+{"title":"verb + à + infinitive","quote":"Mathieu Cafaro ==a obligé== le gardien de Versailles ==à se détendre==","body":"Some verbs link to an infinitive with à: obliger quelqu'un à, aider quelqu'un à, commencer à, continuer à. Others take de: essayer de (les Nantais ont essayé de réagir), arrêter de. The preposition comes with the verb, so learn them together."},
+{"title":"Irregular future stems: aura, sera","quote":"il y ==aura== beaucoup de travail … le club francilien ==sera== dans le chapeau","body":"The future endings are always -ai, -as, -a, -ons, -ez, -ont, but some verbs change their stem: avoir → aur- (il y aura), être → ser- (il sera), aller → ir-, faire → fer-, venir → viendr-, pouvoir → pourr-."}
+]
+}
+}
