@@ -1,0 +1,76 @@
+{
+"date": "2026-12-21",
+"recentLessons": ["2026-12-09", "2026-12-16"],
+"cards": [
+["Le XVIIe siècle","The 17th century","Written 17e (not 17ème); centuries are often in Roman numerals.","2026-12-16"],
+["Une paire de gants","A pair of gloves","un gant = a glove; les gants du gardien = the keeper's gloves.","2026-12-16"],
+["Je ne connais pas le nombre d'îles","I don't know how many islands there are","Also: je ne sais pas combien d'îles il y a.","2026-12-16"],
+["Les pubs sont toujours jolis","The pubs are always pretty","un pub is masculine, so jolis (your notes had jolie).","2026-12-16"],
+["Beaucoup de musique écossaise","A lot of Scottish music","beaucoup de, never beaucoup des.","2026-12-16"],
+["Je me suis reposé ce week-end","I rested this weekend","Reflexive verbs take être: je me suis reposé.","2026-12-09"],
+["Ils peuvent mieux se concentrer dans la journée","They can concentrate better during the day","mieux is the adverb; meilleur is the adjective, as in today's grammar notes.","2026-12-09"],
+["Dans les 10 dernières minutes du match, on a marqué à deux reprises","In the last 10 minutes of the match we scored twice","à deux reprises = twice. Bruno Fernandes scored à deux reprises in today's reading.","2026-12-09"],
+["Ils vont travailler plus dur","They're going to work harder","dur is an adverb here, so it doesn't change.","2026-12-09"],
+["Avant de reprendre les cours","Before lessons started again","avant de + infinitive.","2026-12-09"],
+["Tous les soirs après le travail","Every evening after work","tous les soirs = every evening; ce soir = this evening.","2026-01-13"],
+["Je n'en ai jamais fait","I've never done any","en stands for du sport, du ski, etc.: j'en fais = I do some.","2026-01-20"],
+["Je n'y suis pas allé","I didn't go (there)","y = there. In the passé composé, ne … pas goes around y + être.","2026-01-27"],
+["On n'a pas fait grand-chose le dimanche","We didn't do much on Sundays","le dimanche = on Sundays (habit); dimanche = this Sunday.","2026-02-03"],
+["Il a fait beau deux jours","It was nice for two days","Weather uses faire: il a fait beau, il fait froid.","2026-02-26"],
+["Le vrai nombre","The real number","vrai goes before the noun here: le vrai problème, un vrai buteur.","2026-03-10"],
+["Un voisin","A neighbour","Feminine: une voisine.","2026-03-23"],
+["Le championnat du monde","The World Championship","In football, the Premier League is le championnat d'Angleterre.","2026-04-21"],
+["Je continue à travailler","I keep working","continuer à + infinitive = to keep doing.","2026-06-09"],
+["Une équipe très forte","A very strong team","forte agrees with équipe (feminine).","2026-10-28"]
+],
+"lecture": {
+"source": {
+  "headline": "Résultat Arsenal - Man United (3-2) la 16e journée de Premier League 2026/2027",
+  "outlet": "Foot Mercato",
+  "date": "2026-12-20",
+  "url": "https://www.footmercato.net/live/2212824101918595758-arsenal-vs-manchester-united"
+},
+"title": "Arsenal tient bon, Manchester United dernier à Noël",
+"topic": "football",
+"paragraphs": [
+"Arsenal passera Noël en tête de la Premier League, et Manchester United {à la dernière place|derniere}. Dimanche, à l'Emirates Stadium, les Gunners ont battu les Red Devils 3-2 lors de la 16e journée. Grâce à ce succès, les Londoniens comptent six points d'{avance|avance} sur Manchester City. Pour United, en revanche, la situation devient très {inquiétante|inquietant}.",
+"Arsenal avait pourtant parfaitement commencé. Dès la 7e minute, Christos Tzolis a {déclenché|declencher} une superbe frappe du droit après une remise de la tête de Gabriel. C'était son premier but sous le maillot d'Arsenal. À la 32e minute, Piero Hincapié a doublé la mise d'une {tête plongeante|plongeant}. Tout semblait sous contrôle, mais dans le {temps additionnel|additionnel} de la première période, l'arbitre a sifflé un penalty {contesté|contester} pour une faute sur Harry Maguire. Bruno Fernandes l'a transformé.",
+"Au retour des vestiaires, Kai Havertz a {redonné|redonner} deux buts d'avance à son équipe d'une reprise de volée, à la 49e minute. Mais trois minutes plus tard, Fernandes a {réduit l'écart|reduire} une deuxième fois, sur un centre de Marcus Rashford. Il a donc marqué à deux reprises. La fin de match a été très tendue, et David Raya a dû {s'interposer|interposer} plusieurs fois pour préserver la victoire.",
+"Les statistiques montrent que ce succès n'a pas été facile : selon les {buts attendus|xg}, United s'est créé de bien meilleures occasions (2,54 contre 1,09). Les hommes de Mauricio Pochettino ont donc des raisons d'être {frustrés|frustre}, mais le classement, lui, ne ment pas. Arsenal {garde le cap|cap} vers le titre, tandis que United doit absolument {redresser la barre|barre} après les fêtes."
+],
+"vocab": {
+"derniere": ["à la dernière place","expression","bottom of the table, in last place","Also la lanterne rouge = the team at the bottom."],
+"avance": ["l'avance","n.f.","the lead, the gap ahead","six points d'avance = a six-point lead. The opposite: six points de retard."],
+"inquietant": ["inquiétant / inquiétante","adjective","worrying","s'inquiéter = to worry, as in your 31 July card « Je ne m'inquiète pas »."],
+"declencher": ["déclencher une frappe","expression; here il a déclenché","to unleash a shot","déclencher = to set off, to trigger."],
+"plongeant": ["une tête plongeante","n.f.","a diving header","plonger = to dive."],
+"additionnel": ["le temps additionnel","n.m.","stoppage time, added time","Also le temps de jeu additionnel."],
+"contester": ["contesté / contestée","adjective; here un penalty contesté","disputed, controversial","contester une décision = to dispute a decision."],
+"redonner": ["redonner","verb; here il a redonné","to give back, to restore","redonner l'avantage = to put a team back in front."],
+"reduire": ["réduire l'écart","expression; here il a réduit l'écart","to pull a goal back, to close the gap","The opposite of creuser l'écart."],
+"interposer": ["s'interposer","reflexive verb","to step in, to intervene; for a keeper, to make a save","Used a lot for keepers: le gardien s'interpose."],
+"xg": ["les buts attendus","n.m. pl.","expected goals (xG)","French writers also just say les xG."],
+"frustre": ["frustré / frustrée","adjective; here frustrés","frustrated","la frustration = frustration."],
+"cap": ["garder le cap","expression","to stay on course","Literally to keep the heading, from sailing."],
+"barre": ["redresser la barre","expression","to turn things around, to get back on track","Also from sailing: la barre = the helm."]
+},
+"frEn": [
+["Arsenal passera Noël en tête de la Premier League, et Manchester United à la dernière place.","Arsenal will spend Christmas top of the Premier League, and Manchester United bottom."],
+["Grâce à ce succès, les Londoniens comptent six points d'avance sur Manchester City.","Thanks to this win, the Londoners are six points clear of Manchester City."],
+["Dès la 7e minute, Christos Tzolis a déclenché une superbe frappe du droit après une remise de la tête de Gabriel.","As early as the 7th minute, Christos Tzolis unleashed a superb right-footed shot after Gabriel headed the ball down to him."],
+["Mais trois minutes plus tard, Fernandes a réduit l'écart une deuxième fois, sur un centre de Marcus Rashford.","But three minutes later, Fernandes pulled a goal back for the second time, from a Marcus Rashford cross."],
+["La fin de match a été très tendue, et David Raya a dû s'interposer plusieurs fois pour préserver la victoire.","The end of the game was very tense, and David Raya had to make several saves to protect the win."],
+["Arsenal garde le cap vers le titre, tandis que United doit absolument redresser la barre après les fêtes.","Arsenal stay on course for the title, while United really need to turn things around after Christmas."]
+],
+"enFr": [
+["We were two goals ahead, but they pulled a goal back in stoppage time.","Nous avions deux buts d'avance, mais ils ont réduit l'écart dans le temps additionnel."],
+["Our goalkeeper had to make several saves at the end of the match.","Notre gardien a dû s'interposer plusieurs fois en fin de match."]
+],
+"grammar": [
+{"title":"dès: from … onwards, as early as","quote":"==Dès== la 7e minute, Christos Tzolis a déclenché une superbe frappe","body":"dès stresses that something happened early: dès la 7e minute = as early as the 7th minute; dès demain = from tomorrow. Compare depuis, for something that started in the past and is still going on: depuis le début de la saison."},
+{"title":"avoir dû + infinitive: had to","quote":"David Raya ==a dû s'interposer== plusieurs fois","body":"devoir in the passé composé (a dû) = had to, for a single event. In the imparfait (devait) it's more like was supposed to. dû keeps its circumflex, as on your 20 January card « J'ai dû choisir entre le football et le rugby »."},
+{"title":"de bien meilleures: much better","quote":"United s'est créé ==de bien meilleures== occasions","body":"To say much better, use bien or beaucoup before meilleur: bien meilleur, never très meilleur. Before a plural adjective + noun, des becomes de: de meilleures occasions, like your 28 October card « de meilleures décisions »."},
+{"title":"Contrast: en revanche, tandis que","quote":"Pour United, ==en revanche==, la situation devient très inquiétante · Arsenal garde le cap, ==tandis que== United doit absolument redresser la barre","body":"en revanche = on the other hand; it sits on its own, between commas. tandis que = whereas, while, and joins two clauses. Both are very common in match reports for comparing two teams."}
+]
+}
+}
