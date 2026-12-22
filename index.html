@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Fiches du jour</title>
-<meta name="description" content="Daily French practice: flashcards from lesson notes, a football news reading, translation exercises and grammar notes, with an archive of every day.">
+<meta name="description" content="Daily French practice towards the DELF B1 and B2: spaced review of your own words, a short reading on football, AI or an exam theme, and grammar drills.">
 <meta name="theme-color" content="#ffffff">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -26,16 +26,16 @@
       <button class="dn" id="nextDay" aria-label="Next day">›</button>
     </div>
   </header>
-  <nav class="tabs" role="tablist" id="tabs">
-    <a role="tab" data-v="fiches">Fiches</a>
-    <a role="tab" data-v="lecture">Lecture</a>
-    <a role="tab" data-v="jours">Jours</a>
-    <a role="tab" data-v="grammaire">Grammaire</a>
-    <a role="tab" data-v="deck">Deck</a>
+  <nav class="tabs" id="tabs">
+    <a data-v="jour">Aujourd'hui</a>
+    <a data-v="lecture">Lecture</a>
+    <a data-v="grammaire">Grammaire</a>
+    <a data-v="cartes">Cartes</a>
   </nav>
-  <div id="view" aria-live="polite"><p class="sub">Chargement…</p></div>
+  <div id="view"><p class="sub">Chargement…</p></div>
 </div></main>
-<div class="pop" id="pop" role="dialog" hidden></div>
-<script src="app.js"></script>
+<div class="pop" id="pop" role="dialog" aria-label="Word" hidden></div>
+<div class="toast" id="toast" role="status" hidden></div>
+<script type="module" src="app.js"></script>
 </body>
 </html>

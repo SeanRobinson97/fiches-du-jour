@@ -1,0 +1,9 @@
+{
+    "type": "module",
+    "private": true,
+    "scripts": {
+        "test": "node --test",
+        "check": "node scripts/check.mjs",
+        "plan": "node scripts/plan.mjs"
+    }
+}

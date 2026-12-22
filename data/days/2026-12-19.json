@@ -67,10 +67,14 @@
 ["The coach didn't make excuses: he said the performance was unacceptable.","L'entraîneur n'a pas cherché d'excuses : il a dit que la prestation était inacceptable."]
 ],
 "grammar": [
-{"title":"en: some of them, one of them","quote":"La Coupe de France aime les surprises, et elle ==en== a offert une belle","body":"en replaces de + a noun, often with a number or an adjective after the verb: elle en a offert une belle = it served up a good one (of them). Without en the sentence would be incomplete. Same with numbers: j'en ai deux = I've got two (of them)."},
-{"title":"le for a whole idea","quote":"les hommes de Grégory Poirier étaient déjà menés 2-0, et ils ==l'avaient mérité==","body":"le (l') can stand for a whole situation, not just a noun: l' = being 2-0 down. English often drops it (they deserved to be) or uses it. Common in je le sais, je l'espère, je le pense."},
-{"title":"verb + à + infinitive","quote":"Mathieu Cafaro ==a obligé== le gardien de Versailles ==à se détendre==","body":"Some verbs link to an infinitive with à: obliger quelqu'un à, aider quelqu'un à, commencer à, continuer à. Others take de: essayer de (les Nantais ont essayé de réagir), arrêter de. The preposition comes with the verb, so learn them together."},
-{"title":"Irregular future stems: aura, sera","quote":"il y ==aura== beaucoup de travail … le club francilien ==sera== dans le chapeau","body":"The future endings are always -ai, -as, -a, -ons, -ez, -ont, but some verbs change their stem: avoir → aur- (il y aura), être → ser- (il sera), aller → ir-, faire → fer-, venir → viendr-, pouvoir → pourr-."}
+{"title":"en: some of them, one of them","quote":"La Coupe de France aime les surprises, et elle ==en== a offert une belle","body":"en replaces de + a noun, often with a number or an adjective after the verb: elle en a offert une belle = it served up a good one (of them). Without en the sentence would be incomplete. Same with numbers: j'en ai deux = I've got two (of them).",
+  "point":"y-en","drills":[["Des frères ? Oui, j'___ ai deux.","en","of them"],["Il reste du gâteau : tu ___ veux ?","en","some of it"]]},
+{"title":"le for a whole idea","quote":"les hommes de Grégory Poirier étaient déjà menés 2-0, et ils ==l'avaient mérité==","body":"le (l') can stand for a whole situation, not just a noun: l' = being 2-0 down. English often drops it (they deserved to be) or uses it. Common in je le sais, je l'espère, je le pense.",
+  "point":"cod-coi","drills":[["Elle est malade, je ___ sais.","le","it, the whole idea"],["Est-ce qu'il viendra ? Je ___espère.","l'","it, the whole idea"]]},
+{"title":"verb + à + infinitive","quote":"Mathieu Cafaro ==a obligé== le gardien de Versailles ==à se détendre==","body":"Some verbs link to an infinitive with à: obliger quelqu'un à, aider quelqu'un à, commencer à, continuer à. Others take de: essayer de (les Nantais ont essayé de réagir), arrêter de. The preposition comes with the verb, so learn them together.",
+  "point":"verbes-prepositions","drills":[["Elle m'a aidé ___ déménager.","à","préposition"],["J'essaie ___ lire un peu tous les jours.","de","préposition"]]},
+{"title":"Irregular future stems: aura, sera","quote":"il y ==aura== beaucoup de travail … le club francilien ==sera== dans le chapeau","body":"The future endings are always -ai, -as, -a, -ons, -ez, -ont, but some verbs change their stem: avoir → aur- (il y aura), être → ser- (il sera), aller → ir-, faire → fer-, venir → viendr-, pouvoir → pourr-.",
+  "point":"futur","drills":[["Il y ___ du monde au marché samedi prochain.","aura","avoir"],["Nous ___ en Espagne l'été prochain.","irons","aller, futur simple"]]}
 ]
 }
 }

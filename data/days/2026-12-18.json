@@ -67,10 +67,14 @@
 ["We had to wait until half-time to see the first goal.","Il a fallu attendre la mi-temps pour voir le premier but."]
 ],
 "grammar": [
-{"title":"en + -ant: by doing, while doing","quote":"==En terminant== premier, l'ASM évite les barrages","body":"en + present participle (the gérondif) = by or while doing something. Make it from the nous form of the present: nous terminons → terminant. It works like avant de + infinitive on today's card: both join two actions done by the same subject."},
-{"title":"ce qui: which, about a whole idea","quote":"six joueurs différents ont marqué, ==ce qui== montre la profondeur de l'effectif","body":"When which refers to the whole previous clause, not one noun, French says ce qui (subject) or ce que (object). Here it's the fact that six players scored that shows the depth, so ce qui. Plain qui would have to refer back to a single noun."},
-{"title":"falloir in other tenses","quote":"==Il a fallu== attendre la 86e minute","body":"falloir only exists with il: il faut (present), il a fallu (passé composé), il fallait (imparfait), il faudra (future). Followed by an infinitive, or by que + subjunctive as on your 16 June card « Il faut qu'il ait du temps de jeu »."},
-{"title":"se + verb as a passive","quote":"les huitièmes de finale, qui ==se joueront== en mars","body":"French often uses a reflexive verb where English uses the passive: se jouer = to be played. Other common ones: ça se mange (it can be eaten), ça se fait (it's done, it goes ahead), as in your 4 August note « Si ça se fait »."}
+{"title":"en + -ant: by doing, while doing","quote":"==En terminant== premier, l'ASM évite les barrages","body":"en + present participle (the gérondif) = by or while doing something. Make it from the nous form of the present: nous terminons → terminant. It works like avant de + infinitive on today's card: both join two actions done by the same subject.",
+  "point":"gerondif","drills":[["J'apprends le français en ___ la radio.","écoutant","écouter"],["Il s'est blessé en ___ du vélo.","faisant","faire"]]},
+{"title":"ce qui: which, about a whole idea","quote":"six joueurs différents ont marqué, ==ce qui== montre la profondeur de l'effectif","body":"When which refers to the whole previous clause, not one noun, French says ce qui (subject) or ce que (object). Here it's the fact that six players scored that shows the depth, so ce qui. Plain qui would have to refer back to a single noun.",
+  "point":"ce-qui-ce-que","drills":[["Il est arrivé en retard, ___ a énervé tout le monde.","ce qui","which"],["Je ne comprends pas ___ tu veux dire.","ce que","what"]]},
+{"title":"falloir in other tenses","quote":"==Il a fallu== attendre la 86e minute","body":"falloir only exists with il: il faut (present), il a fallu (passé composé), il fallait (imparfait), il faudra (future). Followed by an infinitive, or by que + subjunctive as on your 16 June card « Il faut qu'il ait du temps de jeu ».",
+  "point":"impersonnel","drills":[["Hier, il ___ attendre deux heures aux urgences.","a fallu","falloir"],["Demain, il ___ partir très tôt.","faudra","falloir"]]},
+{"title":"se + verb as a passive","quote":"les huitièmes de finale, qui ==se joueront== en mars","body":"French often uses a reflexive verb where English uses the passive: se jouer = to be played. Other common ones: ça se mange (it can be eaten), ça se fait (it's done, it goes ahead), as in your 4 August note « Si ça se fait ».",
+  "point":"passif","drills":[["Le vin blanc ___ très frais.","se boit","se boire: is drunk"],["La finale ___ samedi prochain à Paris.","se jouera","se jouer: will be played"]]}
 ]
 }
 }

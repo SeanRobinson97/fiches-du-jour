@@ -1,7 +1,7 @@
 {
   "name": "Fiches du jour",
   "short_name": "Fiches",
-  "description": "Daily French flashcards, reading and grammar, with an archive of every day.",
+  "description": "Daily French: spaced review, a short reading and grammar drills.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

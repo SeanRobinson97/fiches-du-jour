@@ -67,10 +67,14 @@
 ["The substitute came on in the 84th minute and made it 2-0 three minutes later.","Le remplaçant est entré en jeu à la 84e minute et a doublé la mise trois minutes plus tard."]
 ],
 "grammar": [
-{"title":"ne … que = only","quote":"les Parisiens ==n'ont== cadré ==qu'==un seul tir","body":"ne … que means only. It isn't a true negative: ne goes before the verb and que goes right before the thing it limits. In the passé composé, ne goes before avoir and que comes after the participle: ils n'ont cadré qu'un tir. You can also say seulement: ils ont cadré seulement un tir."},
-{"title":"avoir du mal à / c'est compliqué de + infinitive","quote":"il ==a eu du mal à trouver== la faille","body":"avoir du mal à + infinitive = to struggle to do something. Compare your new card « C'est compliqué de faire pousser des légumes »: c'est + adjective + de + infinitive (c'est difficile de, c'est facile de). The preposition is fixed: du mal à, compliqué de."},
-{"title":"où after a place or a time","quote":"ils retrouveront bientôt la Ligue 1, ==où== ils comptent huit points d'avance","body":"où links a clause to a place (la Ligue 1, où…) and also to a time, where English would use when or nothing: la saison où, le jour où. That's the où on your 4 August card « C'est la première saison où nous n'achetons pas de nouveaux maillots »."},
-{"title":"quant à: as for","quote":"==Quant aux== Parisiens, ils retrouveront bientôt la Ligue 1","body":"quant à = as for, used to switch to a new subject. à joins the article as usual: quant au club, quant aux Parisiens, quant à moi. The futur (retrouveront) is for what's planned next."}
+{"title":"ne … que = only","quote":"les Parisiens ==n'ont== cadré ==qu'==un seul tir","body":"ne … que means only. It isn't a true negative: ne goes before the verb and que goes right before the thing it limits. In the passé composé, ne goes before avoir and que comes after the participle: ils n'ont cadré qu'un tir. You can also say seulement: ils ont cadré seulement un tir.",
+  "point":"negation","drills":[["Nous n'avons visité ___ deux musées.","que","only"],["Elle ___ boit que de l'eau.","ne","only"]]},
+{"title":"avoir du mal à / c'est compliqué de + infinitive","quote":"il ==a eu du mal à trouver== la faille","body":"avoir du mal à + infinitive = to struggle to do something. Compare your new card « C'est compliqué de faire pousser des légumes »: c'est + adjective + de + infinitive (c'est difficile de, c'est facile de). The preposition is fixed: du mal à, compliqué de.",
+  "point":"verbes-prepositions","drills":[["J'ai du mal ___ comprendre cet accent.","à","préposition"],["C'est difficile ___ trouver un logement à Paris.","de","préposition"]]},
+{"title":"où after a place or a time","quote":"ils retrouveront bientôt la Ligue 1, ==où== ils comptent huit points d'avance","body":"où links a clause to a place (la Ligue 1, où…) and also to a time, where English would use when or nothing: la saison où, le jour où. That's the où on your 4 August card « C'est la première saison où nous n'achetons pas de nouveaux maillots ».",
+  "point":"relatifs-simples","drills":[["Le jour ___ je suis arrivé, il neigeait.","où","pronom relatif"],["La ville ___ j'habite est très calme.","où","pronom relatif"]]},
+{"title":"quant à: as for","quote":"==Quant aux== Parisiens, ils retrouveront bientôt la Ligue 1","body":"quant à = as for, used to switch to a new subject. à joins the article as usual: quant au club, quant aux Parisiens, quant à moi. The futur (retrouveront) is for what's planned next.",
+  "point":"connecteurs","drills":[["Quant ___ joueurs, ils sont en vacances.","aux","as for the players"],["Quant ___ moi, je préfère rester.","à","as for me"]]}
 ]
 }
 }

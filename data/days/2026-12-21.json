@@ -1,5 +1,6 @@
 {
 "date": "2026-12-21",
+"format": 2,
 "recentLessons": ["2026-12-09", "2026-12-16"],
 "cards": [
 ["Le XVIIe siècle","The 17th century","Written 17e (not 17ème); centuries are often in Roman numerals.","2026-12-16"],
@@ -32,6 +33,7 @@
 },
 "title": "Arsenal tient bon, Manchester United dernier à Noël",
 "topic": "football",
+"level": "B1",
 "paragraphs": [
 "Arsenal passera Noël en tête de la Premier League, et Manchester United {à la dernière place|derniere}. Dimanche, à l'Emirates Stadium, les Gunners ont battu les Red Devils 3-2 lors de la 16e journée. Grâce à ce succès, les Londoniens comptent six points d'{avance|avance} sur Manchester City. Pour United, en revanche, la situation devient très {inquiétante|inquietant}.",
 "Arsenal avait pourtant parfaitement commencé. Dès la 7e minute, Christos Tzolis a {déclenché|declencher} une superbe frappe du droit après une remise de la tête de Gabriel. C'était son premier but sous le maillot d'Arsenal. À la 32e minute, Piero Hincapié a doublé la mise d'une {tête plongeante|plongeant}. Tout semblait sous contrôle, mais dans le {temps additionnel|additionnel} de la première période, l'arbitre a sifflé un penalty {contesté|contester} pour une faute sur Harry Maguire. Bruno Fernandes l'a transformé.",
@@ -54,6 +56,123 @@
 "cap": ["garder le cap","expression","to stay on course","Literally to keep the heading, from sailing."],
 "barre": ["redresser la barre","expression","to turn things around, to get back on track","Also from sailing: la barre = the helm."]
 },
+"gloss": {
+"passera":["passer","to spend (time)"],
+"tête":["la tête","head; en tête = in the lead"],
+"dimanche":["dimanche","Sunday"],
+"ont":["avoir","to have"],
+"battu":["battre","to beat"],
+"lors":["lors de","during, at the time of"],
+"journée":["la journée","day; in a league, round of matches"],
+"grâce":["grâce à","thanks to"],
+"succès":["le succès","success, win"],
+"londoniens":["un Londonien","a Londoner"],
+"comptent":["compter","to count; here, to have"],
+"points":["un point","a point"],
+"revanche":["en revanche","on the other hand"],
+"devient":["devenir","to become"],
+"avait":["avoir","to have"],
+"pourtant":["pourtant","yet, however"],
+"parfaitement":["parfaitement","perfectly"],
+"commencé":["commencer","to start"],
+"dès":["dès","as early as, from"],
+"superbe":["superbe","superb"],
+"frappe":["une frappe","a shot, a strike"],
+"droit":["le (pied) droit","the right foot"],
+"après":["après","after"],
+"remise":["une remise","a lay-off, a knock-down; elsewhere, a discount"],
+"premier":["premier","first"],
+"but":["un but","a goal"],
+"sous":["sous","under"],
+"maillot":["un maillot","a shirt, a jersey"],
+"doublé":["doubler la mise","to double the lead"],
+"mise":["la mise","the stake; doubler la mise = to double the lead"],
+"semblait":["sembler","to seem"],
+"contrôle":["le contrôle","control"],
+"première":["première","first"],
+"période":["une période","a period; here, a half"],
+"arbitre":["un arbitre","a referee"],
+"sifflé":["siffler","to whistle; to give (a penalty, a foul)"],
+"faute":["une faute","a foul; a mistake"],
+"transformé":["transformer","to convert, to score (a penalty)"],
+"retour":["le retour","return"],
+"vestiaires":["les vestiaires","the dressing rooms; au retour des vestiaires = after half-time"],
+"buts":["un but","a goal"],
+"équipe":["une équipe","a team"],
+"reprise":["une reprise de volée","a volley; à deux reprises = twice"],
+"volée":["une volée","a volley"],
+"tard":["tard","late; plus tard = later"],
+"deuxième":["deuxième","second"],
+"fois":["une fois","a time; deux fois = twice"],
+"centre":["un centre","a cross (football); a centre"],
+"marqué":["marquer","to score"],
+"reprises":["à deux reprises","twice, on two occasions"],
+"match":["un match","a match"],
+"très":["très","very"],
+"tendue":["tendu / tendue","tense"],
+"dû":["devoir","to have to"],
+"plusieurs":["plusieurs","several"],
+"préserver":["préserver","to protect, to preserve"],
+"victoire":["une victoire","a win"],
+"statistiques":["les statistiques","statistics"],
+"montrent":["montrer","to show"],
+"facile":["facile","easy"],
+"selon":["selon","according to"],
+"créé":["créer","to create"],
+"meilleures":["meilleur / meilleure","better"],
+"occasions":["une occasion","a chance, an opportunity"],
+"contre":["contre","against"],
+"hommes":["un homme","a man"],
+"raisons":["une raison","a reason"],
+"être":["être","to be"],
+"classement":["le classement","the table, the standings"],
+"ment":["mentir","to lie"],
+"vers":["vers","towards"],
+"titre":["le titre","the title"],
+"tandis":["tandis que","whereas, while"],
+"doit":["devoir","to have to"],
+"absolument":["absolument","absolutely"],
+"fêtes":["les fêtes","the Christmas holidays"],
+"situation":["une situation","a situation"],
+"donc":["donc","so, therefore"],
+"mais":["mais","but"],
+"minute":["une minute","a minute"],
+"minutes":["une minute","a minute"],
+"tout":["tout","everything, all"],
+"trois":["trois","three"],
+"deux":["deux","two"],
+"bien":["bien","well; much (bien meilleur)"],
+"noël":["Noël","Christmas"]
+},
+"questions": [
+["Quelle est la situation d'Arsenal après ce match ?",["Le club est premier avec six points d'avance.","Le club est deuxième derrière Manchester City.","Le club a six points de retard."],0,"« Les Londoniens comptent six points d'avance sur Manchester City. »"],
+["Pourquoi le penalty de Manchester United a-t-il été contesté ?",["Parce que Fernandes l'a manqué.","Le texte ne le précise pas.","Parce que la faute était en dehors de la surface."],1,"Le texte dit seulement que le penalty était « contesté », sans expliquer pourquoi. Au DELF, « on ne sait pas » est parfois la bonne réponse."],
+["Que montrent les statistiques ?",["Arsenal a largement dominé.","Les deux équipes ont eu autant d'occasions.","United a eu de meilleures occasions qu'Arsenal."],2,"« United s'est créé de bien meilleures occasions (2,54 contre 1,09). »"],
+["Que veut dire « le classement, lui, ne ment pas » ?",["Le classement contient une erreur.","Le classement montre la vraie situation de United.","Le classement va bientôt changer."],1,"United peut être frustré, mais sa dernière place est bien réelle."]
+],
+"production": {
+ "type": "oral",
+ "prompt": "Votre équipe préférée est dernière à Noël. Faut-il changer d'entraîneur ? Donnez votre opinion avec deux arguments et un exemple. Parlez pendant deux minutes.",
+ "phrases": [
+  [
+   "À mon avis, …",
+   "In my opinion, …"
+  ],
+  [
+   "Je ne suis pas sûr que ce soit la bonne solution",
+   "I'm not sure it's the right solution"
+  ],
+  [
+   "D'un côté …, de l'autre …",
+   "On the one hand …, on the other …"
+  ],
+  [
+   "Prenons l'exemple de …",
+   "Let's take the example of …"
+  ]
+ ],
+ "model": "À mon avis, changer d'entraîneur en décembre est rarement une bonne idée. D'abord, un nouvel entraîneur a besoin de temps pour connaître ses joueurs, et le calendrier est très chargé pendant les fêtes. Ensuite, les statistiques montrent parfois que l'équipe joue mieux que son classement. Prenons l'exemple de Manchester United : l'équipe a perdu contre Arsenal, mais elle s'est créé les meilleures occasions. En revanche, si les joueurs n'écoutent plus leur entraîneur, il faut agir vite. Pour conclure, je garderais l'entraîneur jusqu'à la fin de la saison, mais je recruterais un ou deux joueurs en janvier."
+},
 "frEn": [
 ["Arsenal passera Noël en tête de la Premier League, et Manchester United à la dernière place.","Arsenal will spend Christmas top of the Premier League, and Manchester United bottom."],
 ["Grâce à ce succès, les Londoniens comptent six points d'avance sur Manchester City.","Thanks to this win, the Londoners are six points clear of Manchester City."],
@@ -64,13 +183,18 @@
 ],
 "enFr": [
 ["We were two goals ahead, but they pulled a goal back in stoppage time.","Nous avions deux buts d'avance, mais ils ont réduit l'écart dans le temps additionnel."],
-["Our goalkeeper had to make several saves at the end of the match.","Notre gardien a dû s'interposer plusieurs fois en fin de match."]
+["Our goalkeeper had to make several saves at the end of the match.","Notre gardien a dû s'interposer plusieurs fois en fin de match."],
+["Thanks to this win, we're top of the table at Christmas.","Grâce à cette victoire, nous sommes en tête du classement à Noël."]
 ],
 "grammar": [
-{"title":"dès: from … onwards, as early as","quote":"==Dès== la 7e minute, Christos Tzolis a déclenché une superbe frappe","body":"dès stresses that something happened early: dès la 7e minute = as early as the 7th minute; dès demain = from tomorrow. Compare depuis, for something that started in the past and is still going on: depuis le début de la saison."},
-{"title":"avoir dû + infinitive: had to","quote":"David Raya ==a dû s'interposer== plusieurs fois","body":"devoir in the passé composé (a dû) = had to, for a single event. In the imparfait (devait) it's more like was supposed to. dû keeps its circumflex, as on your 20 January card « J'ai dû choisir entre le football et le rugby »."},
-{"title":"de bien meilleures: much better","quote":"United s'est créé ==de bien meilleures== occasions","body":"To say much better, use bien or beaucoup before meilleur: bien meilleur, never très meilleur. Before a plural adjective + noun, des becomes de: de meilleures occasions, like your 28 October card « de meilleures décisions »."},
-{"title":"Contrast: en revanche, tandis que","quote":"Pour United, ==en revanche==, la situation devient très inquiétante · Arsenal garde le cap, ==tandis que== United doit absolument redresser la barre","body":"en revanche = on the other hand; it sits on its own, between commas. tandis que = whereas, while, and joins two clauses. Both are very common in match reports for comparing two teams."}
+{"title":"dès: from … onwards, as early as","quote":"==Dès== la 7e minute, Christos Tzolis a déclenché une superbe frappe","body":"dès stresses that something happened early: dès la 7e minute = as early as the 7th minute; dès demain = from tomorrow. Compare depuis, for something that started in the past and is still going on: depuis le début de la saison.",
+  "point":"temps","drills":[["J'habite ici ___ 2019, et j'y suis toujours.","depuis","since"],["Il a marqué ___ la première minute !","dès","as early as"]]},
+{"title":"avoir dû + infinitive: had to","quote":"David Raya ==a dû s'interposer== plusieurs fois","body":"devoir in the passé composé (a dû) = had to, for a single event. In the imparfait (devait) it's more like was supposed to. dû keeps its circumflex, as on your 20 January card « J'ai dû choisir entre le football et le rugby ».",
+  "point":"devoir-pouvoir","drills":[["Hier, nous ___ annuler le match à cause de la neige.","avons dû","devoir: we had to"],["Il ___ arriver à midi, mais son train a du retard.","devait","devoir: he was supposed to"]]},
+{"title":"de bien meilleures: much better","quote":"United s'est créé ==de bien meilleures== occasions","body":"To say much better, use bien or beaucoup before meilleur: bien meilleur, never très meilleur. Before a plural adjective + noun, des becomes de: de meilleures occasions, like your 28 October card « de meilleures décisions ».",
+  "point":"comparatif","drills":[["Son deuxième livre est bien ___ que le premier.","meilleur","better"],["Elle parle français bien ___ que moi.","mieux","better"]]},
+{"title":"Contrast: en revanche, tandis que","quote":"Pour United, ==en revanche==, la situation devient très inquiétante · Arsenal garde le cap, ==tandis que== United doit absolument redresser la barre","body":"en revanche = on the other hand; it sits on its own, between commas. tandis que = whereas, while, and joins two clauses. Both are very common in match reports for comparing two teams.",
+  "point":"concession-opposition","drills":[["Lui, il adore le froid ; moi, ___, je le déteste.","en revanche / par contre","on the other hand"],["Il travaille ___ que son frère dort.","tandis / alors","whereas"]]}
 ]
 }
 }
