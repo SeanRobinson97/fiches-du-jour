@@ -1,0 +1,1025 @@
+{
+ "date": "2026-12-24",
+ "format": 2,
+ "lecture": {
+  "source": {
+   "headline": "La Lazio s’offre l’Inter Milan en finale de la Supercoupe d’Italie et envoie un message",
+   "outlet": "Ouest-France",
+   "date": "2026-12-22",
+   "url": "https://www.ouest-france.fr/sport/football/italie/inter-milan/football-la-lazio-de-rome-soffre-linter-milan-en-finale-de-la-supercoupe-ditalie-et-envoie-un-message-1e7e7d8e-fe56-11f1-83ca-55352d6cd7ec"
+  },
+  "title": "Gattuso, de l'échec national au trophée romain",
+  "topic": "football",
+  "level": "B2",
+  "paragraphs": [
+   "Au printemps dernier, Gennaro Gattuso était l'homme d'un {échec|echec} national : sous sa direction, l'Italie venait de manquer la Coupe du monde pour la troisième fois {de suite|suite}. Mardi soir, à San Siro, le même homme a {soulevé|soulever} la Supercoupe d'Italie. Sa Lazio a battu l'Inter Milan 2-1, sur la pelouse du {champion en titre|champion}. Faut-il y voir une vraie renaissance ou seulement une belle série ?",
+   "La finale s'est jouée sur des détails. Servi par Davide Frattesi, que l'Inter a {prêté|preter} au club romain, le Danois Gustav Isaksen a ouvert le score à la 29e minute, avant de doubler la mise à la 56e d'une frappe lointaine. En première période, Lautaro Martinez a aussi touché le poteau de la tête. La réduction de l'écart par Djed Spence, à la 76e, a {relancé|relancer} le suspense, et le gardien Christos Mandas a dû réaliser deux arrêts spectaculaires dans les dix dernières minutes. Si l'Inter avait égalisé, la soirée aurait pu {tourner|tourner} autrement.",
+   "Les défenseurs de Gattuso ont de bons arguments. D'abord, les chiffres : quatorze victoires, trois nuls et une seule défaite cette saison, avec cinq points d'avance sur l'Inter en championnat. Ensuite, le contexte. Quand le club lui a confié l'équipe, en juillet, les finances étaient {dans le rouge|rouge} et plusieurs des meilleurs joueurs ont dû partir. Ce poste, peu de gens le lui {enviaient|envier} sans doute. En août, la défaite contre Mantoue, en Coupe d'Italie, avait même fait douter : certains pensaient que le président allait le {renvoyer|renvoyer}. S'il l'avait fait, la Lazio n'aurait peut-être pas gagné ce trophée.",
+   "Il y a pourtant des raisons de rester prudent. D'une part, la Lazio ne joue pas de Coupe d'Europe : elle ne {dispute|disputer} souvent qu'un match par semaine, ce qui laisse plus de temps pour l'entraînement et le repos. Gattuso lui-même a parlé de chance. D'autre part, l'histoire n'est pas {rassurante|rassurant}. Sur les dix derniers vainqueurs de la Supercoupe, seuls deux ont remporté le championnat la même saison ; la plupart ont laissé le titre à un autre club. Enfin, le succès n'a pas tout {réglé|regler} : une partie des supporters continue de contester le président, Claudio Lotito.",
+   "Aucun de ces arguments n'{efface|effacer} toutefois {le chemin parcouru|chemin}. « C'est une immense joie », a réagi Gattuso, qui a rappelé après le match qu'il avait toujours dû se battre. On peut donc penser que ce succès {tient|tenir} autant au travail qu'au calendrier. La réponse viendra peut-être vite : le 6 janvier, la Lazio recevra l'Inter à Rome. {D'ici là|dicila}, chacun peut {se faire une opinion|opinion}. Un trophée ne garantit pas le titre, mais une telle renaissance mérite le respect."
+  ],
+  "vocab": {
+   "echec": [
+    "un échec",
+    "n.m.",
+    "a failure",
+    "The noun from échouer = to fail. les échecs (plural) = chess."
+   ],
+   "suite": [
+    "de suite",
+    "expression",
+    "in a row",
+    "trois fois de suite = three times in a row. tout de suite = right away."
+   ],
+   "soulever": [
+    "soulever",
+    "verb; here il a soulevé",
+    "to lift (a trophy, a weight)",
+    "soulever un problème = to raise a problem."
+   ],
+   "champion": [
+    "le champion en titre",
+    "n.m.",
+    "the reigning champion",
+    "Also le tenant du titre = the title holder."
+   ],
+   "preter": [
+    "prêter quelque chose à quelqu'un",
+    "verb; here a prêté",
+    "to lend something to someone; in football, to loan out",
+    "The opposite is emprunter = to borrow. un prêt = a loan."
+   ],
+   "relancer": [
+    "relancer",
+    "verb; here a relancé",
+    "to revive, to restart",
+    "relancer le débat = to reopen the debate."
+   ],
+   "tourner": [
+    "tourner autrement",
+    "expression",
+    "to turn out differently",
+    "mal tourner = to go wrong."
+   ],
+   "rouge": [
+    "être dans le rouge",
+    "expression",
+    "to be in the red, to be short of money",
+    "Said of a bank account or a budget."
+   ],
+   "envier": [
+    "envier quelque chose à quelqu'un",
+    "verb; here enviaient",
+    "to envy someone something",
+    "Not the same as avoir envie de = to feel like (doing)."
+   ],
+   "renvoyer": [
+    "renvoyer quelqu'un",
+    "verb",
+    "to sack, to dismiss someone; to send back",
+    "Also licencier quelqu'un, which is more formal."
+   ],
+   "disputer": [
+    "disputer un match",
+    "expression; here elle dispute",
+    "to play a match",
+    "A false friend: se disputer = to argue."
+   ],
+   "rassurant": [
+    "rassurant / rassurante",
+    "adjective",
+    "reassuring",
+    "rassurer = to reassure. The opposite: inquiétant."
+   ],
+   "regler": [
+    "régler un problème",
+    "expression; here a réglé",
+    "to sort out, to solve a problem",
+    "régler l'addition = to pay the bill."
+   ],
+   "effacer": [
+    "effacer",
+    "verb",
+    "to erase, to wipe out",
+    "effacer un message = to delete a message."
+   ],
+   "chemin": [
+    "le chemin parcouru",
+    "expression",
+    "how far someone has come",
+    "Literally the path travelled. parcourir = to cover (a distance)."
+   ],
+   "tenir": [
+    "tenir à",
+    "verb; here tient",
+    "to be due to, to come down to",
+    "With a person as subject: je tiens à mes amis = my friends matter to me."
+   ],
+   "dicila": [
+    "d'ici là",
+    "expression",
+    "until then, in the meantime",
+    "d'ici demain = by tomorrow."
+   ],
+   "opinion": [
+    "se faire une opinion",
+    "expression",
+    "to form an opinion",
+    "Also se faire une idée."
+   ]
+  },
+  "gloss": {
+   "dernier": [
+    "dernier / dernière",
+    "last"
+   ],
+   "homme": [
+    "un homme",
+    "a man"
+   ],
+   "national": [
+    "national / nationale",
+    "national"
+   ],
+   "direction": [
+    "la direction",
+    "leadership, management; sous sa direction = under him"
+   ],
+   "venait": [
+    "venir de + infinitive",
+    "to have just done something (here in the past: had just)"
+   ],
+   "manquer": [
+    "manquer",
+    "to miss"
+   ],
+   "coupe": [
+    "une coupe",
+    "a cup"
+   ],
+   "monde": [
+    "le monde",
+    "the world"
+   ],
+   "troisième": [
+    "troisième",
+    "third"
+   ],
+   "fois": [
+    "une fois",
+    "a time; la troisième fois = the third time"
+   ],
+   "mardi": [
+    "mardi",
+    "Tuesday"
+   ],
+   "soir": [
+    "le soir",
+    "the evening"
+   ],
+   "même": [
+    "même",
+    "same; after a pronoun (lui-même) = himself"
+   ],
+   "battu": [
+    "battre",
+    "to beat"
+   ],
+   "pelouse": [
+    "la pelouse",
+    "the pitch; the lawn"
+   ],
+   "faut": [
+    "falloir",
+    "to be necessary; faut-il … ? = should we …?"
+   ],
+   "voir": [
+    "voir",
+    "to see"
+   ],
+   "vraie": [
+    "vrai / vraie",
+    "real, true"
+   ],
+   "seulement": [
+    "seulement",
+    "only"
+   ],
+   "belle": [
+    "beau / belle",
+    "beautiful; here, good"
+   ],
+   "série": [
+    "une série",
+    "a run, a series"
+   ],
+   "finale": [
+    "une finale",
+    "a final"
+   ],
+   "jouée": [
+    "se jouer sur",
+    "to be decided by"
+   ],
+   "détails": [
+    "un détail",
+    "a detail"
+   ],
+   "servi": [
+    "servir",
+    "to serve; in football, to set someone up"
+   ],
+   "club": [
+    "un club",
+    "a club"
+   ],
+   "romain": [
+    "romain / romaine",
+    "Roman, from Rome"
+   ],
+   "danois": [
+    "un Danois / une Danoise",
+    "a Dane"
+   ],
+   "ouvert": [
+    "ouvrir le score",
+    "to open the scoring"
+   ],
+   "score": [
+    "le score",
+    "the score"
+   ],
+   "minute": [
+    "une minute",
+    "a minute"
+   ],
+   "minutes": [
+    "une minute",
+    "a minute"
+   ],
+   "avant": [
+    "avant de",
+    "before"
+   ],
+   "doubler": [
+    "doubler la mise",
+    "to double the lead"
+   ],
+   "mise": [
+    "la mise",
+    "the stake; doubler la mise = to double the lead"
+   ],
+   "frappe": [
+    "une frappe",
+    "a shot, a strike"
+   ],
+   "lointaine": [
+    "lointain / lointaine",
+    "distant; here, from long range"
+   ],
+   "première": [
+    "premier / première",
+    "first"
+   ],
+   "premier": [
+    "premier / première",
+    "first"
+   ],
+   "période": [
+    "une période",
+    "a period; here, a half"
+   ],
+   "aussi": [
+    "aussi",
+    "also"
+   ],
+   "touché": [
+    "toucher",
+    "to touch, to hit"
+   ],
+   "poteau": [
+    "le poteau",
+    "the post"
+   ],
+   "tête": [
+    "la tête",
+    "the head; de la tête = with a header"
+   ],
+   "réduction": [
+    "la réduction",
+    "reduction; la réduction de l'écart = pulling a goal back"
+   ],
+   "écart": [
+    "un écart",
+    "a gap"
+   ],
+   "suspense": [
+    "le suspense",
+    "suspense"
+   ],
+   "gardien": [
+    "un gardien",
+    "a goalkeeper"
+   ],
+   "réaliser": [
+    "réaliser",
+    "to make, to carry out"
+   ],
+   "deux": [
+    "deux",
+    "two"
+   ],
+   "arrêts": [
+    "un arrêt",
+    "a save; a stop"
+   ],
+   "spectaculaires": [
+    "spectaculaire",
+    "spectacular"
+   ],
+   "dans": [
+    "dans",
+    "in"
+   ],
+   "dernières": [
+    "dernier / dernière",
+    "last"
+   ],
+   "égalisé": [
+    "égaliser",
+    "to equalise"
+   ],
+   "soirée": [
+    "une soirée",
+    "an evening"
+   ],
+   "aurait": [
+    "avoir",
+    "to have (conditional)"
+   ],
+   "autrement": [
+    "autrement",
+    "differently"
+   ],
+   "défenseurs": [
+    "un défenseur",
+    "a defender; here, someone who supports a person or an idea"
+   ],
+   "bons": [
+    "bon / bonne",
+    "good"
+   ],
+   "arguments": [
+    "un argument",
+    "an argument, a point"
+   ],
+   "abord": [
+    "d'abord",
+    "first of all"
+   ],
+   "chiffres": [
+    "un chiffre",
+    "a figure, a number"
+   ],
+   "quatorze": [
+    "quatorze",
+    "fourteen"
+   ],
+   "victoires": [
+    "une victoire",
+    "a win"
+   ],
+   "victoire": [
+    "une victoire",
+    "a win"
+   ],
+   "trois": [
+    "trois",
+    "three"
+   ],
+   "nuls": [
+    "un (match) nul",
+    "a draw"
+   ],
+   "seule": [
+    "seul / seule",
+    "only, single"
+   ],
+   "seuls": [
+    "seul / seule",
+    "only"
+   ],
+   "défaite": [
+    "une défaite",
+    "a defeat"
+   ],
+   "cette": [
+    "ce / cette",
+    "this"
+   ],
+   "saison": [
+    "une saison",
+    "a season"
+   ],
+   "cinq": [
+    "cinq",
+    "five"
+   ],
+   "points": [
+    "un point",
+    "a point"
+   ],
+   "avance": [
+    "l'avance",
+    "the lead, the gap ahead"
+   ],
+   "championnat": [
+    "le championnat",
+    "the league"
+   ],
+   "ensuite": [
+    "ensuite",
+    "next, then"
+   ],
+   "contexte": [
+    "le contexte",
+    "the context"
+   ],
+   "quand": [
+    "quand",
+    "when"
+   ],
+   "confié": [
+    "confier quelque chose à quelqu'un",
+    "to entrust something to someone"
+   ],
+   "équipe": [
+    "une équipe",
+    "a team"
+   ],
+   "juillet": [
+    "juillet",
+    "July"
+   ],
+   "finances": [
+    "les finances",
+    "finances"
+   ],
+   "étaient": [
+    "être",
+    "to be"
+   ],
+   "était": [
+    "être",
+    "to be"
+   ],
+   "plusieurs": [
+    "plusieurs",
+    "several"
+   ],
+   "meilleurs": [
+    "meilleur / meilleure",
+    "better; les meilleurs = the best"
+   ],
+   "joueurs": [
+    "un joueur / une joueuse",
+    "a player"
+   ],
+   "partir": [
+    "partir",
+    "to leave"
+   ],
+   "poste": [
+    "un poste",
+    "a job, a position"
+   ],
+   "gens": [
+    "les gens",
+    "people"
+   ],
+   "sans": [
+    "sans",
+    "without; sans doute = probably"
+   ],
+   "doute": [
+    "le doute",
+    "doubt; sans doute = probably"
+   ],
+   "match": [
+    "un match",
+    "a match"
+   ],
+   "contre": [
+    "contre",
+    "against"
+   ],
+   "avait": [
+    "avoir",
+    "to have"
+   ],
+   "fait": [
+    "faire",
+    "to do, to make; faire douter = to raise doubts"
+   ],
+   "douter": [
+    "douter",
+    "to doubt"
+   ],
+   "certains": [
+    "certains / certaines",
+    "some people, some"
+   ],
+   "pensaient": [
+    "penser",
+    "to think"
+   ],
+   "président": [
+    "un président",
+    "a president, a chairman"
+   ],
+   "allait": [
+    "aller",
+    "to go; il allait le renvoyer = he was going to sack him"
+   ],
+   "peut-être": [
+    "peut-être",
+    "perhaps"
+   ],
+   "gagné": [
+    "gagner",
+    "to win"
+   ],
+   "trophée": [
+    "un trophée",
+    "a trophy"
+   ],
+   "pourtant": [
+    "pourtant",
+    "yet, however"
+   ],
+   "raisons": [
+    "une raison",
+    "a reason"
+   ],
+   "rester": [
+    "rester",
+    "to stay"
+   ],
+   "prudent": [
+    "prudent / prudente",
+    "cautious"
+   ],
+   "part": [
+    "d'une part …, d'autre part …",
+    "on the one hand …, on the other …"
+   ],
+   "autre": [
+    "autre",
+    "other, another"
+   ],
+   "joue": [
+    "jouer",
+    "to play"
+   ],
+   "souvent": [
+    "souvent",
+    "often"
+   ],
+   "semaine": [
+    "une semaine",
+    "a week"
+   ],
+   "laisse": [
+    "laisser",
+    "to leave, to allow"
+   ],
+   "laissé": [
+    "laisser",
+    "to leave, to let"
+   ],
+   "plus": [
+    "plus",
+    "more"
+   ],
+   "temps": [
+    "le temps",
+    "time"
+   ],
+   "pour": [
+    "pour",
+    "for"
+   ],
+   "entraînement": [
+    "l'entraînement",
+    "training"
+   ],
+   "repos": [
+    "le repos",
+    "rest"
+   ],
+   "parlé": [
+    "parler",
+    "to speak"
+   ],
+   "chance": [
+    "la chance",
+    "luck"
+   ],
+   "histoire": [
+    "l'histoire",
+    "history; a story"
+   ],
+   "derniers": [
+    "dernier / dernière",
+    "last"
+   ],
+   "vainqueurs": [
+    "un vainqueur",
+    "a winner"
+   ],
+   "remporté": [
+    "remporter",
+    "to win (a trophy, a match)"
+   ],
+   "plupart": [
+    "la plupart",
+    "most (of them)"
+   ],
+   "titre": [
+    "le titre",
+    "the title"
+   ],
+   "enfin": [
+    "enfin",
+    "finally, lastly"
+   ],
+   "succès": [
+    "le succès",
+    "success, win"
+   ],
+   "tout": [
+    "tout",
+    "everything, all"
+   ],
+   "partie": [
+    "une partie de",
+    "some of, part of"
+   ],
+   "supporters": [
+    "un supporter",
+    "a fan"
+   ],
+   "continue": [
+    "continuer de / à",
+    "to carry on, to keep (doing)"
+   ],
+   "contester": [
+    "contester",
+    "to oppose, to dispute"
+   ],
+   "aucun": [
+    "aucun / aucune",
+    "no, not one, none"
+   ],
+   "toutefois": [
+    "toutefois",
+    "however"
+   ],
+   "immense": [
+    "immense",
+    "huge"
+   ],
+   "joie": [
+    "la joie",
+    "joy"
+   ],
+   "réagi": [
+    "réagir",
+    "to react"
+   ],
+   "rappelé": [
+    "rappeler",
+    "to point out again; to remind"
+   ],
+   "après": [
+    "après",
+    "after"
+   ],
+   "toujours": [
+    "toujours",
+    "always"
+   ],
+   "battre": [
+    "se battre",
+    "to fight"
+   ],
+   "peut": [
+    "pouvoir",
+    "to be able to"
+   ],
+   "donc": [
+    "donc",
+    "so, therefore"
+   ],
+   "penser": [
+    "penser",
+    "to think"
+   ],
+   "autant": [
+    "autant … que",
+    "as much … as"
+   ],
+   "travail": [
+    "le travail",
+    "work"
+   ],
+   "calendrier": [
+    "le calendrier",
+    "the fixture list; the calendar"
+   ],
+   "réponse": [
+    "une réponse",
+    "an answer"
+   ],
+   "viendra": [
+    "venir",
+    "to come (here, future)"
+   ],
+   "vite": [
+    "vite",
+    "quickly, soon"
+   ],
+   "janvier": [
+    "janvier",
+    "January"
+   ],
+   "recevra": [
+    "recevoir",
+    "to receive; in sport, to play at home against"
+   ],
+   "chacun": [
+    "chacun / chacune",
+    "everyone, each person"
+   ],
+   "garantit": [
+    "garantir",
+    "to guarantee"
+   ],
+   "mais": [
+    "mais",
+    "but"
+   ],
+   "mérite": [
+    "mériter",
+    "to deserve"
+   ],
+   "respect": [
+    "le respect",
+    "respect"
+   ],
+   "entraîneurs": [
+    "un entraîneur",
+    "a coach, a manager"
+   ],
+   "printemps": [
+    "le printemps",
+    "spring"
+   ],
+   "sous": [
+    "sous",
+    "under"
+   ],
+   "août": [
+    "août",
+    "August"
+   ],
+   "ses": [
+    "son / sa / ses",
+    "his, her, its"
+   ],
+   "nouvelle": [
+    "nouveau / nouvelle",
+    "new"
+   ],
+   "question": [
+    "une question",
+    "a question"
+   ],
+   "elle": [
+    "elle",
+    "she, it"
+   ],
+   "sont": [
+    "être",
+    "to be"
+   ],
+   "avec": [
+    "avec",
+    "with"
+   ],
+   "lui-même": [
+    "lui-même",
+    "himself"
+   ],
+   "renaissance": [
+    "une renaissance",
+    "a rebirth, a revival"
+   ],
+   "telle": [
+    "tel / telle",
+    "such; une telle … = such a …"
+   ]
+  },
+  "questions": [
+   [
+    "Quelle question le texte pose-t-il ?",
+    [
+     "Pourquoi l'Italie a manqué la Coupe du monde",
+     "Si le succès de Gattuso avec la Lazio est solide ou passager",
+     "Si l'Inter doit changer d'entraîneur"
+    ],
+    1,
+    "« Faut-il y voir une vraie renaissance ou seulement une belle série ? » Le texte pèse ensuite les arguments des deux côtés."
+   ],
+   [
+    "Que s'est-il passé en août ?",
+    [
+     "La Lazio a perdu en Coupe d'Italie.",
+     "Le président a renvoyé Gattuso.",
+     "Gattuso a pris la tête de la Lazio."
+    ],
+    0,
+    "« En août, la défaite contre Mantoue, en Coupe d'Italie, avait même fait douter. » Gattuso, lui, est arrivé en juillet et n'a pas été renvoyé."
+   ],
+   [
+    "Selon le texte, pourquoi le calendrier aide-t-il la Lazio ?",
+    [
+     "Parce qu'elle joue tous ses grands matchs à Rome",
+     "Parce que le championnat s'arrête jusqu'en février",
+     "Parce qu'elle ne joue pas de Coupe d'Europe"
+    ],
+    2,
+    "« Elle ne dispute souvent qu'un match par semaine, ce qui laisse plus de temps pour l'entraînement et le repos. »"
+   ],
+   [
+    "Que peut-on déduire de l'histoire récente de la Supercoupe ?",
+    [
+     "La gagner n'annonce pas souvent un titre de champion.",
+     "Le vainqueur devient presque toujours champion.",
+     "Seuls deux clubs l'ont gagnée en dix ans."
+    ],
+    0,
+    "« Seuls deux ont remporté le championnat la même saison ; la plupart ont laissé le titre à un autre club. »"
+   ],
+   [
+    "Quelle est l'opinion de l'auteur à la fin ?",
+    [
+     "Le succès vient surtout de la chance.",
+     "La Lazio sera certainement championne.",
+     "Le parcours de Gattuso est respectable, même si rien n'est encore gagné."
+    ],
+    2,
+    "« Un trophée ne garantit pas le titre, mais une telle renaissance mérite le respect. »"
+   ]
+  ],
+  "production": {
+   "type": "écrit",
+   "prompt": "Un magazine en ligne pose la question : « Faut-il toujours donner une seconde chance à quelqu'un qui a échoué ? » Écrivez un article argumenté : présentez deux points de vue, appuyez-vous sur des exemples (travail, études, sport) et donnez votre opinion (environ 250 mots).",
+   "phrases": [
+    [
+     "On a tendance à croire que …",
+     "People tend to believe that …"
+    ],
+    [
+     "Certains estiment que …, d'autres …",
+     "Some people think that …, others …"
+    ],
+    [
+     "Cela ne veut pas dire pour autant que …",
+     "That doesn't necessarily mean that …"
+    ],
+    [
+     "Encore faut-il que + subjonctif",
+     "But for that to work, … has to …"
+    ],
+    [
+     "Pour ma part, je suis convaincu(e) que …",
+     "For my part, I'm convinced that …"
+    ]
+   ],
+   "model": "Échouer, est-ce une honte ou une leçon ?\n\nAu travail, à l'école ou dans le sport, tout le monde a déjà connu l'échec. Pourtant, nous ne réagissons pas tous de la même façon face à ceux qui se trompent. Faut-il toujours leur donner une seconde chance ?\n\nCertains estiment que non. D'une part, une erreur peut coûter cher : une entreprise qui a perdu de l'argent à cause d'un directeur n'a pas envie de recommencer avec lui. D'autre part, une seconde chance donnée trop facilement peut sembler injuste envers ceux qui ont bien travaillé dès le début.\n\nCes arguments sont sérieux, mais ils oublient l'essentiel : on apprend beaucoup de ses échecs. Prenons l'exemple de Gennaro Gattuso. Après avoir manqué la Coupe du monde avec l'Italie, il a gagné la Supercoupe avec la Lazio quelques mois plus tard. Si le club ne lui avait pas fait confiance, il n'aurait jamais pu montrer ses qualités. Il en va de même pour les études. Une de mes amies a raté sa première année à l'université. Ses parents l'ont encouragée, elle a changé de méthode et elle est aujourd'hui médecin.\n\nCela ne veut pas dire pour autant qu'il faille tout accepter. Encore faut-il que la personne reconnaisse ses erreurs et qu'elle soit prête à changer. Sans cet effort, une nouvelle chance ne sert à rien.\n\nPour ma part, je suis convaincu qu'une société qui ne pardonne aucun échec finit par décourager tout le monde. Donner une seconde chance, ce n'est pas oublier le passé : c'est parier sur l'avenir."
+  },
+  "enFr": [
+   [
+    "They've won three times in a row, but that doesn't guarantee the title.",
+    "Ils ont gagné trois fois de suite, mais cela ne garantit pas le titre."
+   ],
+   [
+    "If he had lent me his car, I wouldn't have arrived late.",
+    "S'il m'avait prêté sa voiture, je ne serais pas arrivé en retard."
+   ],
+   [
+    "Their success is due to hard work as much as to luck.",
+    "Leur succès tient autant au travail qu'à la chance."
+   ],
+   [
+    "We'll sort out the problem in January; until then, get some rest.",
+    "Nous réglerons le problème en janvier ; d'ici là, reposez-vous."
+   ]
+  ],
+  "grammar": [
+   {
+    "title": "Si + plus-que-parfait: if it had happened",
+    "quote": "==S'il l'avait fait==, la Lazio ==n'aurait peut-être pas gagné== ce trophée",
+    "body": "For something that didn't happen, use si + plus-que-parfait, then the conditionnel passé: si j'avais su, je serais venu = if I'd known, I'd have come. Never put the conditional straight after si. The text has a second example: « Si l'Inter avait égalisé, la soirée aurait pu tourner autrement ».",
+    "point": "si-passe",
+    "drills": [
+     [
+      "Si tu m'___, je serais venu te chercher à la gare.",
+      "avais appelé",
+      "appeler (tu)"
+     ],
+     [
+      "Si on avait acheté un abonnement, on ___ moins d'argent.",
+      "aurait dépensé",
+      "dépenser (on)"
+     ],
+     [
+      "S'il avait fait moins froid, elle ___ à pied.",
+      "serait venue",
+      "venir (elle)"
+     ]
+    ]
+   },
+   {
+    "title": "Two pronouns together: le lui, les leur, vous la",
+    "quote": "Ce poste, peu de gens ==le lui== enviaient sans doute",
+    "body": "The order before the verb is: me / te / nous / vous, then le / la / les, then lui / leur, then y, then en. So on me l'a dit, but on le lui a dit. Here le = ce poste and lui = à Gattuso, because you envy something à quelqu'un.",
+    "point": "double-pronoms",
+    "drills": [
+     [
+      "— Tu as donné les clés à Paul ? — Oui, je ___ ai données hier.",
+      "les lui",
+      "two pronouns: them, to him"
+     ],
+     [
+      "— Tu nous prêtes ta voiture ? — D'accord, je ___ prête jusqu'à demain.",
+      "vous la",
+      "two pronouns: to you, it"
+     ],
+     [
+      "— Tu as parlé de la fête à tes parents ? — Oui, je ___ ai parlé.",
+      "leur en",
+      "two pronouns: to them, about it"
+     ]
+    ]
+   },
+   {
+    "title": "Certains, la plupart, aucun, chacun",
+    "quote": "==la plupart== ont laissé le titre à un autre club · ==Aucun== de ces arguments n'efface toutefois le chemin parcouru",
+    "body": "la plupart (most) takes a plural verb. aucun (not one) takes a singular verb and needs ne, but no pas. chacun (each one) is always singular: chacun peut se faire une opinion. certains (some people) is plural, and often pairs with d'autres.",
+    "point": "indefinis",
+    "drills": [
+     [
+      "J'ai cherché partout, mais ___ magasin n'était ouvert.",
+      "aucun",
+      "not a single"
+     ],
+     [
+      "Dix-huit élèves sur vingt viennent en bus : c'est donc le cas de ___ d'entre eux.",
+      "la plupart",
+      "most"
+     ],
+     [
+      "Le professeur a donné un livre à ___ de ses élèves.",
+      "chacun",
+      "each one"
+     ]
+    ]
+   },
+   {
+    "title": "Turning a verb into a noun",
+    "quote": "==La réduction== de l'écart par Djed Spence, à la 76e, a relancé le suspense",
+    "body": "Written French often swaps a verb for a noun: Spence a réduit l'écart → la réduction de l'écart. Nouns in -tion are feminine and nouns in -ment are masculine (entraîner → l'entraînement). Some are shorter: échouer → un échec, arrêter → un arrêt.",
+    "point": "nominalisation",
+    "drills": [
+     [
+      "L'___ des prix inquiète beaucoup de familles.",
+      "augmentation",
+      "noun from augmenter"
+     ],
+     [
+      "Le ___ du train est prévu à neuf heures.",
+      "départ",
+      "noun from partir"
+     ],
+     [
+      "Tout le quartier attend l'___ de la nouvelle piscine.",
+      "ouverture",
+      "noun from ouvrir"
+     ]
+    ]
+   }
+  ]
+ }
+}
