@@ -1,0 +1,945 @@
+{
+ "date": "2026-12-25",
+ "format": 2,
+ "lecture": {
+  "source": {
+   "headline": "Le Conseil supérieur des programmes veut imposer dix heures de cours sur l'IA à tous les élèves de CAP et de bac pro",
+   "outlet": "L'Express Éducation",
+   "date": "2026-12-24",
+   "url": "https://lexpress-education.com/actualites/conseil-superieur-programmes-ia-cap-bac-pro-dix-heures/"
+  },
+  "title": "Futurs boulangers, futurs coiffeurs : dix heures pour comprendre l'IA",
+  "topic": "ia",
+  "level": "B1",
+  "paragraphs": [
+   "Un futur boulanger a-t-il besoin de comprendre l'intelligence artificielle ? Pour le Conseil supérieur des programmes, la réponse est oui. Dans un avis publié en décembre, il propose environ dix heures de {formation|formation} à l'IA pour les jeunes qui apprennent un métier au lycée professionnel. C'est le ministre de l'Éducation nationale qui lui avait demandé son avis, au début du mois de novembre.",
+   "Ces élèves ne {partent pas de zéro|zero}. Depuis l'année scolaire dernière, ils doivent suivre deux modules en ligne sur l'IA, de trente à quarante-cinq minutes chacun. Mais, selon le Conseil, cela ne {suffit|suffire} pas pour vraiment comprendre cette technologie. On peut utiliser un outil tous les jours sans savoir comment il marche.",
+   "Que feraient les élèves pendant ces dix heures ? D'abord, ils découvriraient comment on {entraîne|entrainer} une machine en lui montrant beaucoup d'exemples. Ils verraient ensuite pourquoi elle {se trompe|tromper} : si les exemples sont mal choisis, les réponses sont mauvaises aussi. Ils apprendraient aussi qu'une IA écrit un texte en choisissant les mots l'un après l'autre, en partie {au hasard|hasard}. C'est pour cette raison que la même question peut recevoir deux réponses différentes. Enfin, ils compareraient l'impact de plusieurs services numériques sur l'environnement.",
+   "Ce que le Conseil veut surtout développer, c'est {l'esprit critique|esprit}. Imaginons une élève qui prépare {un devis|devis} pour un client. Si elle demande à l'IA de vérifier son travail après l'avoir {rédigé|rediger}, l'outil l'aide à réfléchir. Si elle copie la réponse sans la lire, la machine réfléchit {à sa place|place}. Les élèves devraient aussi dire quand ils {se sont servis de|servir} l'IA.",
+   "Il n'y aurait pas de nouvelle {matière|matiere}, car {l'emploi du temps|emploi} est déjà {chargé|charge}. Ce sont surtout les professeurs de maths et de sciences qui {s'en occuperaient|occuper}, parfois avec un professeur de cuisine ou de mécanique. Mais avant de {se lancer|lancer}, les enseignants auront eux-mêmes besoin d'une formation. {Pour l'instant|instant}, ce n'est qu'une proposition : aucune date n'est fixée, et c'est le ministère qui décidera. Si le projet est accepté, les futurs boulangers, coiffeurs et mécaniciens ne sauront pas seulement utiliser l'IA : ils sauront peut-être aussi quand {s'en passer|passer}."
+  ],
+  "vocab": {
+   "formation": [
+    "une formation",
+    "n.f.",
+    "training, a training course",
+    "A false friend: it rarely means formation. suivre une formation = to do a course."
+   ],
+   "zero": [
+    "partir de zéro",
+    "expression; here ne partent pas de zéro",
+    "to start from scratch",
+    "Also repartir de zéro = to start again from scratch."
+   ],
+   "suffire": [
+    "suffire",
+    "verb; here cela ne suffit pas",
+    "to be enough",
+    "ça suffit ! = that's enough! il suffit de + infinitive = you only have to."
+   ],
+   "entrainer": [
+    "entraîner",
+    "verb; here on entraîne",
+    "to train (someone or something)",
+    "un entraîneur = a coach. s'entraîner = to train, to practise."
+   ],
+   "tromper": [
+    "se tromper",
+    "reflexive verb; here elle se trompe",
+    "to be wrong, to make a mistake",
+    "se tromper de train = to get the wrong train."
+   ],
+   "hasard": [
+    "au hasard",
+    "expression",
+    "at random",
+    "A false friend: le hasard = chance; a hazard is un danger. par hasard = by chance."
+   ],
+   "esprit": [
+    "l'esprit critique",
+    "n.m.",
+    "critical thinking",
+    "un esprit = a mind; l'esprit d'équipe = team spirit."
+   ],
+   "devis": [
+    "un devis",
+    "n.m.",
+    "a quote, an estimate (for work)",
+    "demander un devis = to ask for a quote. The bill afterwards is une facture."
+   ],
+   "rediger": [
+    "rédiger",
+    "verb; here rédigé",
+    "to write, to draft (a document)",
+    "More formal than écrire: rédiger une lettre, un rapport."
+   ],
+   "place": [
+    "à la place de quelqu'un",
+    "expression; here à sa place",
+    "instead of someone, in someone's place",
+    "à ta place, je … + conditional = if I were you, I would …"
+   ],
+   "servir": [
+    "se servir de",
+    "reflexive verb; here ils se sont servis de",
+    "to use",
+    "The same as utiliser. Past: je me suis servi de ton stylo."
+   ],
+   "matiere": [
+    "une matière",
+    "n.f.",
+    "a school subject",
+    "Also material: les matières premières = raw materials."
+   ],
+   "emploi": [
+    "un emploi du temps",
+    "n.m.",
+    "a timetable, a schedule",
+    "un emploi on its own = a job."
+   ],
+   "charge": [
+    "chargé / chargée",
+    "adjective",
+    "busy, full (a day, a timetable)",
+    "J'ai eu une journée chargée = I had a busy day."
+   ],
+   "occuper": [
+    "s'occuper de",
+    "reflexive verb; here s'en occuperaient",
+    "to take care of, to deal with",
+    "Je m'en occupe = I'll deal with it."
+   ],
+   "lancer": [
+    "se lancer",
+    "reflexive verb",
+    "to take the plunge, to get started",
+    "Lance-toi ! = go for it!"
+   ],
+   "instant": [
+    "pour l'instant",
+    "expression",
+    "for now, for the moment",
+    "Also pour le moment."
+   ],
+   "passer": [
+    "se passer de",
+    "reflexive verb; here s'en passer",
+    "to do without",
+    "Je ne peux pas me passer de café = I can't do without coffee."
+   ]
+  },
+  "gloss": {
+   "futur": [
+    "futur / future",
+    "future"
+   ],
+   "boulanger": [
+    "un boulanger",
+    "a baker"
+   ],
+   "boulangers": [
+    "un boulanger",
+    "a baker"
+   ],
+   "besoin": [
+    "avoir besoin de",
+    "to need"
+   ],
+   "comprendre": [
+    "comprendre",
+    "to understand"
+   ],
+   "intelligence": [
+    "l'intelligence artificielle (l'IA)",
+    "artificial intelligence (AI)"
+   ],
+   "artificielle": [
+    "artificiel / artificielle",
+    "artificial"
+   ],
+   "réponse": [
+    "une réponse",
+    "an answer"
+   ],
+   "réponses": [
+    "une réponse",
+    "an answer"
+   ],
+   "oui": [
+    "oui",
+    "yes"
+   ],
+   "avis": [
+    "un avis",
+    "an opinion; here, an official opinion"
+   ],
+   "publié": [
+    "publier",
+    "to publish"
+   ],
+   "décembre": [
+    "décembre",
+    "December"
+   ],
+   "novembre": [
+    "novembre",
+    "November"
+   ],
+   "propose": [
+    "proposer",
+    "to suggest, to propose"
+   ],
+   "environ": [
+    "environ",
+    "about, roughly"
+   ],
+   "heures": [
+    "une heure",
+    "an hour"
+   ],
+   "jeunes": [
+    "les jeunes",
+    "young people"
+   ],
+   "apprennent": [
+    "apprendre un métier",
+    "to learn a trade"
+   ],
+   "métier": [
+    "un métier",
+    "a trade, a job"
+   ],
+   "lycée": [
+    "un lycée professionnel",
+    "a vocational secondary school"
+   ],
+   "professionnel": [
+    "professionnel / professionnelle",
+    "vocational; professional"
+   ],
+   "ministre": [
+    "un ministre",
+    "a minister"
+   ],
+   "avait": [
+    "avoir",
+    "to have"
+   ],
+   "demandé": [
+    "demander quelque chose à quelqu'un",
+    "to ask someone for something"
+   ],
+   "début": [
+    "le début",
+    "the beginning"
+   ],
+   "mois": [
+    "un mois",
+    "a month"
+   ],
+   "élèves": [
+    "un élève / une élève",
+    "a pupil"
+   ],
+   "élève": [
+    "un élève / une élève",
+    "a pupil"
+   ],
+   "depuis": [
+    "depuis",
+    "since"
+   ],
+   "année": [
+    "une année scolaire",
+    "a school year"
+   ],
+   "scolaire": [
+    "scolaire",
+    "(to do with) school"
+   ],
+   "dernière": [
+    "dernier / dernière",
+    "last"
+   ],
+   "doivent": [
+    "devoir",
+    "to have to"
+   ],
+   "suivre": [
+    "suivre un cours",
+    "to take a class; suivre = to follow"
+   ],
+   "deux": [
+    "deux",
+    "two"
+   ],
+   "modules": [
+    "un module",
+    "a module"
+   ],
+   "ligne": [
+    "en ligne",
+    "online"
+   ],
+   "trente": [
+    "trente",
+    "thirty"
+   ],
+   "quarante-cinq": [
+    "quarante-cinq",
+    "forty-five"
+   ],
+   "quarante": [
+    "quarante",
+    "forty"
+   ],
+   "cinq": [
+    "cinq",
+    "five"
+   ],
+   "minutes": [
+    "une minute",
+    "a minute"
+   ],
+   "chacun": [
+    "chacun",
+    "each"
+   ],
+   "mais": [
+    "mais",
+    "but"
+   ],
+   "selon": [
+    "selon",
+    "according to"
+   ],
+   "cela": [
+    "cela",
+    "that"
+   ],
+   "vraiment": [
+    "vraiment",
+    "really"
+   ],
+   "cette": [
+    "cette",
+    "this"
+   ],
+   "technologie": [
+    "une technologie",
+    "a technology"
+   ],
+   "peut": [
+    "pouvoir",
+    "to be able to, can"
+   ],
+   "utiliser": [
+    "utiliser",
+    "to use"
+   ],
+   "outil": [
+    "un outil",
+    "a tool"
+   ],
+   "tous": [
+    "tous les jours",
+    "every day"
+   ],
+   "jours": [
+    "un jour",
+    "a day; tous les jours = every day"
+   ],
+   "sans": [
+    "sans",
+    "without"
+   ],
+   "savoir": [
+    "savoir",
+    "to know"
+   ],
+   "comment": [
+    "comment",
+    "how"
+   ],
+   "marche": [
+    "marcher",
+    "to work (a machine); to walk"
+   ],
+   "feraient": [
+    "faire",
+    "to do; ils feraient = they would do"
+   ],
+   "pendant": [
+    "pendant",
+    "during"
+   ],
+   "abord": [
+    "d'abord",
+    "first of all"
+   ],
+   "découvriraient": [
+    "découvrir",
+    "to discover, to find out"
+   ],
+   "machine": [
+    "une machine",
+    "a machine"
+   ],
+   "montrant": [
+    "montrer",
+    "to show; en montrant = by showing"
+   ],
+   "beaucoup": [
+    "beaucoup de",
+    "a lot of"
+   ],
+   "exemples": [
+    "un exemple",
+    "an example"
+   ],
+   "ensuite": [
+    "ensuite",
+    "then, next"
+   ],
+   "verraient": [
+    "voir",
+    "to see; ils verraient = they would see"
+   ],
+   "pourquoi": [
+    "pourquoi",
+    "why"
+   ],
+   "choisis": [
+    "choisir",
+    "to choose; mal choisi = badly chosen"
+   ],
+   "choisissant": [
+    "choisir",
+    "to choose; en choisissant = by choosing"
+   ],
+   "mauvaises": [
+    "mauvais / mauvaise",
+    "bad, wrong"
+   ],
+   "aussi": [
+    "aussi",
+    "also, too"
+   ],
+   "apprendraient": [
+    "apprendre",
+    "to learn; ils apprendraient = they would learn"
+   ],
+   "écrit": [
+    "écrire",
+    "to write"
+   ],
+   "texte": [
+    "un texte",
+    "a text"
+   ],
+   "mots": [
+    "un mot",
+    "a word"
+   ],
+   "après": [
+    "après",
+    "after"
+   ],
+   "autre": [
+    "l'un après l'autre",
+    "one after the other"
+   ],
+   "partie": [
+    "en partie",
+    "partly"
+   ],
+   "raison": [
+    "une raison",
+    "a reason"
+   ],
+   "même": [
+    "le même / la même",
+    "the same"
+   ],
+   "question": [
+    "une question",
+    "a question"
+   ],
+   "recevoir": [
+    "recevoir",
+    "to get, to receive"
+   ],
+   "différentes": [
+    "différent / différente",
+    "different"
+   ],
+   "enfin": [
+    "enfin",
+    "finally"
+   ],
+   "compareraient": [
+    "comparer",
+    "to compare; ils compareraient = they would compare"
+   ],
+   "impact": [
+    "un impact",
+    "an impact"
+   ],
+   "plusieurs": [
+    "plusieurs",
+    "several"
+   ],
+   "services": [
+    "un service",
+    "a service"
+   ],
+   "numériques": [
+    "numérique",
+    "digital"
+   ],
+   "environnement": [
+    "l'environnement",
+    "the environment"
+   ],
+   "veut": [
+    "vouloir",
+    "to want"
+   ],
+   "surtout": [
+    "surtout",
+    "above all, mostly"
+   ],
+   "développer": [
+    "développer",
+    "to develop"
+   ],
+   "imaginons": [
+    "imaginer",
+    "to imagine; imaginons = let's imagine"
+   ],
+   "prépare": [
+    "préparer",
+    "to prepare"
+   ],
+   "client": [
+    "un client / une cliente",
+    "a customer"
+   ],
+   "demande": [
+    "demander à quelqu'un de faire quelque chose",
+    "to ask someone to do something"
+   ],
+   "vérifier": [
+    "vérifier",
+    "to check"
+   ],
+   "travail": [
+    "le travail",
+    "work"
+   ],
+   "avoir": [
+    "avoir",
+    "to have"
+   ],
+   "aide": [
+    "aider quelqu'un à faire quelque chose",
+    "to help someone to do something"
+   ],
+   "réfléchir": [
+    "réfléchir",
+    "to think (something over)"
+   ],
+   "réfléchit": [
+    "réfléchir",
+    "to think (something over)"
+   ],
+   "copie": [
+    "copier",
+    "to copy"
+   ],
+   "lire": [
+    "lire",
+    "to read"
+   ],
+   "place": [
+    "à sa place",
+    "for her, in her place"
+   ],
+   "devraient": [
+    "devoir",
+    "ils devraient = they should; here, they would have to"
+   ],
+   "dire": [
+    "dire",
+    "to say"
+   ],
+   "quand": [
+    "quand",
+    "when"
+   ],
+   "sont": [
+    "être",
+    "to be"
+   ],
+   "aurait": [
+    "avoir",
+    "il n'y aurait pas = there wouldn't be"
+   ],
+   "nouvelle": [
+    "nouveau / nouvelle",
+    "new"
+   ],
+   "déjà": [
+    "déjà",
+    "already"
+   ],
+   "temps": [
+    "le temps",
+    "time"
+   ],
+   "professeurs": [
+    "un professeur",
+    "a teacher"
+   ],
+   "professeur": [
+    "un professeur",
+    "a teacher"
+   ],
+   "maths": [
+    "les maths",
+    "maths"
+   ],
+   "sciences": [
+    "les sciences",
+    "science"
+   ],
+   "parfois": [
+    "parfois",
+    "sometimes"
+   ],
+   "avec": [
+    "avec",
+    "with"
+   ],
+   "cuisine": [
+    "la cuisine",
+    "cooking; the kitchen"
+   ],
+   "mécanique": [
+    "la mécanique",
+    "mechanics"
+   ],
+   "avant": [
+    "avant de",
+    "before (doing)"
+   ],
+   "enseignants": [
+    "un enseignant / une enseignante",
+    "a teacher"
+   ],
+   "auront": [
+    "avoir",
+    "to have; ils auront = they will have"
+   ],
+   "eux-mêmes": [
+    "eux-mêmes",
+    "themselves"
+   ],
+   "eux": [
+    "eux",
+    "them"
+   ],
+   "mêmes": [
+    "eux-mêmes",
+    "themselves"
+   ],
+   "proposition": [
+    "une proposition",
+    "a proposal"
+   ],
+   "aucune": [
+    "aucun / aucune",
+    "no, not any"
+   ],
+   "date": [
+    "une date",
+    "a date"
+   ],
+   "fixée": [
+    "fixer une date",
+    "to set a date"
+   ],
+   "ministère": [
+    "un ministère",
+    "a ministry"
+   ],
+   "décidera": [
+    "décider",
+    "to decide"
+   ],
+   "projet": [
+    "un projet",
+    "a project, a plan"
+   ],
+   "accepté": [
+    "accepter",
+    "to accept"
+   ],
+   "futurs": [
+    "futur / future",
+    "future"
+   ],
+   "coiffeurs": [
+    "un coiffeur / une coiffeuse",
+    "a hairdresser"
+   ],
+   "mécaniciens": [
+    "un mécanicien / une mécanicienne",
+    "a mechanic"
+   ],
+   "sauront": [
+    "savoir",
+    "to know (how to); ils sauront = they will know"
+   ],
+   "seulement": [
+    "seulement",
+    "only"
+   ],
+   "peut-être": [
+    "peut-être",
+    "perhaps"
+   ],
+   "être": [
+    "être",
+    "to be"
+   ],
+   "pour": [
+    "pour",
+    "for"
+   ],
+   "dans": [
+    "dans",
+    "in"
+   ],
+   "jour": [
+    "un jour",
+    "a day"
+   ],
+   "formation": [
+    "une formation",
+    "training, a training course"
+   ],
+   "a-t-il": [
+    "avoir",
+    "a-t-il … ? = does he have … ?"
+   ],
+   "supérieur": [
+    "supérieur / supérieure",
+    "higher; here, part of the council's name"
+   ],
+   "programmes": [
+    "un programme scolaire",
+    "a school curriculum"
+   ],
+   "nationale": [
+    "national / nationale",
+    "national"
+   ],
+   "elle": [
+    "elle",
+    "she; it"
+   ],
+   "conseil": [
+    "un conseil",
+    "a council; also a piece of advice"
+   ]
+  },
+  "questions": [
+   [
+    "Quel est le sujet principal du texte ?",
+    [
+     "L'ouverture d'un nouveau lycée professionnel.",
+     "Une proposition pour enseigner l'IA aux élèves du lycée professionnel.",
+     "L'interdiction de l'IA dans les cours de cuisine."
+    ],
+    1,
+    "« Il propose environ dix heures de formation à l'IA pour les jeunes qui apprennent un métier au lycée professionnel. »"
+   ],
+   [
+    "Pourquoi une IA peut-elle donner deux réponses différentes à la même question ?",
+    [
+     "Parce que les questions sont mal posées.",
+     "Parce qu'elle apprend une nouvelle langue chaque jour.",
+     "Parce qu'elle choisit les mots en partie au hasard."
+    ],
+    2,
+    "« Une IA écrit un texte en choisissant les mots l'un après l'autre, en partie au hasard. C'est pour cette raison que … »"
+   ],
+   [
+    "Que pense le Conseil des deux modules en ligne ?",
+    [
+     "Ils ne sont pas suffisants.",
+     "Ils sont trop longs.",
+     "Ils sont trop difficiles pour les élèves."
+    ],
+    0,
+    "« Selon le Conseil, cela ne suffit pas pour vraiment comprendre cette technologie. »"
+   ],
+   [
+    "Dans quel cas l'élève utilise-t-elle bien l'IA ?",
+    [
+     "Quand elle copie la réponse pour gagner du temps.",
+     "Quand elle fait d'abord son travail, puis demande à l'IA de le vérifier.",
+     "Quand elle laisse la machine rédiger le devis."
+    ],
+    1,
+    "« Si elle demande à l'IA de vérifier son travail après l'avoir rédigé, l'outil l'aide à réfléchir. »"
+   ],
+   [
+    "Que peut-on dire de l'avenir du projet ?",
+    [
+     "Il commencera en janvier.",
+     "Il a déjà été refusé.",
+     "Il n'est pas encore certain qu'il se réalise."
+    ],
+    2,
+    "« Pour l'instant, ce n'est qu'une proposition : aucune date n'est fixée. »"
+   ]
+  ],
+  "production": {
+   "type": "oral",
+   "prompt": "À votre avis, faut-il apprendre à se servir de l'intelligence artificielle à l'école ? Donnez votre opinion avec deux arguments et un exemple personnel. Parlez pendant deux minutes.",
+   "phrases": [
+    [
+     "Je suis plutôt pour, à condition de …",
+     "I'm rather in favour, as long as …"
+    ],
+    [
+     "Ce qui me semble important, c'est …",
+     "What seems important to me is …"
+    ],
+    [
+     "Par exemple, dans mon travail, …",
+     "For example, in my job, …"
+    ],
+    [
+     "Il ne faut pas oublier que …",
+     "We mustn't forget that …"
+    ]
+   ],
+   "model": "Je suis plutôt pour, à condition de bien former les professeurs avant de commencer.\n\nD'abord, les jeunes se servent déjà de l'IA tous les jours, souvent sans comprendre comment elle marche. Ce qui me semble important, c'est de leur montrer qu'elle peut se tromper. Si personne ne leur explique, ils croiront toutes les réponses.\n\nEnsuite, beaucoup de métiers vont changer. Par exemple, dans mon travail, j'utilise parfois l'IA pour rédiger un message difficile. Elle me fait gagner du temps, mais je relis toujours le texte avant de l'envoyer. Un jour, elle avait inventé une date, et c'est en relisant que j'ai trouvé l'erreur.\n\nIl ne faut pas oublier que l'école doit aussi apprendre à réfléchir. Si les élèves demandent tout à une machine, ils ne feront plus d'efforts. À mon avis, il faut donc d'abord faire l'exercice seul, puis comparer sa réponse avec celle de l'IA.\n\nPour conclure, je pense que quelques heures de cours par an seraient utiles. On apprend à se servir d'un outil en l'essayant, mais aussi en apprenant à s'en passer."
+  },
+  "enFr": [
+   [
+    "He used my computer without asking me.",
+    "Il s'est servi de mon ordinateur sans me demander."
+   ],
+   [
+    "If you make a mistake, start again from scratch.",
+    "Si tu te trompes, repars de zéro."
+   ],
+   [
+    "What I'd like is a less busy timetable.",
+    "Ce que je voudrais, c'est un emploi du temps moins chargé."
+   ],
+   [
+    "Before getting started, ask for a quote.",
+    "Avant de vous lancer, demandez un devis."
+   ]
+  ],
+  "grammar": [
+   {
+    "title": "Before, without, after doing: the infinitive",
+    "quote": "==avant de se lancer== · ==après l'avoir rédigé== · ==sans la lire==",
+    "body": "After avant de and sans, use the infinitive where English has -ing: sans lire = without reading. après needs the past infinitive: avoir or être + participle, so après avoir mangé = after eating, après être parti = after leaving. Both verbs must have the same subject. Pronouns go before the verb: sans la lire, après l'avoir rédigé.",
+    "point": "infinitif",
+    "drills": [
+     [
+      "Après ___ mes gants, je suis sorti dans la neige.",
+      "avoir mis",
+      "mettre: after putting on"
+     ],
+     [
+      "Elle est partie ___ dire au revoir.",
+      "sans",
+      "without"
+     ],
+     [
+      "Prends une douche avant de ___ .",
+      "te coucher",
+      "se coucher (you = tu)"
+     ]
+    ]
+   },
+   {
+    "title": "Putting the stress on something: c'est … qui, ce que … c'est",
+    "quote": "==C'est== le ministère ==qui== décidera · ==Ce que== le Conseil veut surtout développer, ==c'est== l'esprit critique",
+    "body": "French can't stress a word just by saying it louder, so it uses a frame. c'est … qui picks out the subject (it's the ministry that will decide); c'est … que picks out anything else. ce qui / ce que …, c'est … means what …, is …: ce qui before a verb, ce que before a subject. With a plural, careful French has ce sont … qui, as in the text.",
+    "point": "mise-en-relief",
+    "drills": [
+     [
+      "C'est mon voisin ___ fait pousser ces légumes.",
+      "qui",
+      "who"
+     ],
+     [
+      "___ j'aime en Écosse, c'est la musique.",
+      "Ce que",
+      "what"
+     ],
+     [
+      "___ m'inquiète, c'est le prix de l'abonnement.",
+      "Ce qui",
+      "what"
+     ]
+    ]
+   },
+   {
+    "title": "en + -ant: by doing, while doing",
+    "quote": "une IA écrit un texte ==en choisissant== les mots",
+    "body": "The gérondif says how or while something is done: en choisissant = by choosing. Take the nous form of the present, drop -ons and add -ant: nous choisissons → choisissant. Three exceptions: étant, ayant, sachant. The subject must be the same as for the main verb.",
+    "point": "gerondif",
+    "drills": [
+     [
+      "J'ai perdu un gant en ___ du bus.",
+      "descendant",
+      "descendre"
+     ],
+     [
+      "On se concentre mieux en ___ des pauses.",
+      "faisant",
+      "faire"
+     ],
+     [
+      "Elle a réussi l'examen en ___ tous les soirs.",
+      "travaillant",
+      "travailler"
+     ]
+    ]
+   },
+   {
+    "title": "si + present, si + imparfait",
+    "quote": "==Si== elle ==copie== la réponse sans la lire, la machine ==réfléchit== à sa place · ==Si== le projet ==est== accepté, les futurs boulangers … ne ==sauront== pas seulement utiliser l'IA",
+    "body": "For something likely or generally true: si + present, then the present, the future or an imperative. For something imagined: si + imparfait, then the conditional: si j'avais le temps, je lirais. Never put the future or the conditional straight after si.",
+    "point": "si-present",
+    "drills": [
+     [
+      "S'il ___ froid demain, je mettrai mes gants.",
+      "fait",
+      "faire"
+     ],
+     [
+      "Si j'avais plus d'argent, je ___ un abonnement au stade.",
+      "prendrais",
+      "prendre"
+     ],
+     [
+      "Si tu dors mieux, tu ___ plus de choses demain.",
+      "feras",
+      "faire (future)"
+     ]
+    ]
+   }
+  ]
+ }
+}
