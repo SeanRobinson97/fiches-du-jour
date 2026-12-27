@@ -1,0 +1,775 @@
+{
+ "date": "2026-12-27",
+ "format": 2,
+ "lecture": {
+  "source": {
+   "headline": "Premier League: Liverpool cale, Brighton enchaîne, Fulham coule... le point sur le Boxing Day",
+   "outlet": "RFI",
+   "date": "2026-12-26",
+   "url": "https://www.rfi.fr/fr/sports/20261226-premier-league-liverpool-cale-brighton-encha%C3%AEne-fulham-coule-le-point-sur-le-boxing-day"
+  },
+  "title": "Boxing Day : Brighton s'amuse, Fulham se fâche",
+  "topic": "football",
+  "level": "B1",
+  "paragraphs": [
+   "Le 26 décembre, les Anglais ne se reposent pas tous : c'est le Boxing Day, une grande journée de football. Samedi, à Londres, Fulham recevait Brighton. Le match {s'est terminé|terminer} sur un score lourd : quatre à zéro pour les visiteurs.",
+   "Brighton n'a pas perdu de temps. Dès la 6e minute, Jack Hinshelwood a ouvert le score. Juste après la pause, il {a profité d'une|profiter} erreur de la défense pour marquer à nouveau. Quelques minutes plus tard, Charalampos Kostoulas a tiré et le gardien, Bernd Leno, a {laissé échapper|echapper} le ballon, qui a franchi la ligne. Enfin, à la 90e minute, Yasin Ayari, qui était entré {en cours de|cours} match, a inscrit le quatrième but. Fulham, {de son côté|cote}, n'avait pas tiré une seule fois avant la 56e minute !",
+   "Dans les tribunes, les supporters {se sont vite fâchés|facher}. Après le deuxième but, ils ont chanté à leur entraîneur, Alvaro Arbeloa, qu'il serait renvoyé {le lendemain|lendemain} matin. À la fin du match, les joueurs ont fait le tour de la pelouse, mais le public les a sifflés. Arbeloa a levé la main pour lui {demander pardon|pardon}. {Il faut dire que|dire} la situation est inquiétante : Fulham n'a gagné aucun de ses neuf derniers matchs de championnat. Samedi soir, le club, dont plusieurs joueurs étaient blessés ou suspendus, n'échappait à la zone de relégation que {grâce à|grace} la différence de buts.",
+   "Pour Brighton, {au contraire|contraire}, tout va bien. Le club de la côte sud n'avait encore jamais gagné sur la pelouse de Fulham en Premier League. {C'est chose faite|chose}, et c'est même sa deuxième victoire 4-0 de suite. Avec 36 buts, il a la meilleure attaque du championnat. Après le match, ses joueurs sont montés à la deuxième place, mais ils n'y sont restés que quelques heures : le soir même, Manchester City a battu Newcastle 2-1 et leur a repris cette place. Arsenal, le premier, n'a que quatre points d'avance sur Brighton.",
+   "Deux équipes, deux Noëls très différents. À Fulham, on espère que la nouvelle année sera meilleure. À Brighton, certains commencent peut-être à {rêver|rever} de la Ligue des champions."
+  ],
+  "vocab": {
+   "terminer": [
+    "se terminer",
+    "verb; here s'est terminé",
+    "to end, to finish",
+    "The subject is the event: le film se termine à dix heures. For a person: j'ai terminé."
+   ],
+   "profiter": [
+    "profiter de quelque chose",
+    "verb; here a profité de",
+    "to take advantage of, to make the most of something",
+    "profiter du soleil = to enjoy the sun. Profite bien ! = Enjoy it!"
+   ],
+   "echapper": [
+    "laisser échapper quelque chose",
+    "expression; here a laissé échapper",
+    "to let something slip, to drop something",
+    "échapper à = to escape, to avoid: later in the text, n'échappait à … que = only avoided …"
+   ],
+   "cours": [
+    "en cours de",
+    "expression",
+    "during, in the course of",
+    "en cours de route = along the way."
+   ],
+   "cote": [
+    "de son côté",
+    "expression",
+    "for his / her / its part",
+    "It changes with the person: de mon côté, de leur côté."
+   ],
+   "facher": [
+    "se fâcher",
+    "verb; here se sont fâchés",
+    "to get angry",
+    "se fâcher contre quelqu'un = to get angry with someone. être fâché = to be angry."
+   ],
+   "lendemain": [
+    "le lendemain",
+    "n.m.",
+    "the next day",
+    "Used for the past or in a story; from today's point of view, say demain."
+   ],
+   "pardon": [
+    "demander pardon à quelqu'un",
+    "expression",
+    "to say sorry to someone",
+    "Also s'excuser auprès de quelqu'un."
+   ],
+   "dire": [
+    "il faut dire que",
+    "expression",
+    "it has to be said that, mind you",
+    "Introduces a reason that explains what you've just said."
+   ],
+   "grace": [
+    "grâce à",
+    "preposition",
+    "thanks to",
+    "For a good result. For a bad one, use à cause de = because of."
+   ],
+   "contraire": [
+    "au contraire",
+    "expression",
+    "on the contrary, by contrast",
+    "le contraire de = the opposite of."
+   ],
+   "chose": [
+    "c'est chose faite",
+    "expression",
+    "that's now done",
+    "Said when something long awaited has finally happened."
+   ],
+   "rever": [
+    "rêver de",
+    "verb",
+    "to dream of",
+    "rêver de + infinitive: je rêve de vivre au bord de la mer. un rêve = a dream."
+   ]
+  },
+  "gloss": {
+   "anglais": [
+    "un Anglais / une Anglaise",
+    "an English person"
+   ],
+   "reposent": [
+    "se reposer",
+    "to rest"
+   ],
+   "tous": [
+    "tout / tous",
+    "all; pas tous = not all of them"
+   ],
+   "journée": [
+    "une journée",
+    "a day"
+   ],
+   "grande": [
+    "grand / grande",
+    "big"
+   ],
+   "sifflés": [
+    "siffler",
+    "to whistle; here, to boo"
+   ],
+   "inquiétante": [
+    "inquiétant / inquiétante",
+    "worrying"
+   ],
+   "blessés": [
+    "blessé / blessée",
+    "injured"
+   ],
+   "aucun": [
+    "aucun / aucune",
+    "not one, none"
+   ],
+   "football": [
+    "le football",
+    "football"
+   ],
+   "supporters": [
+    "un supporter",
+    "a fan"
+   ],
+   "samedi": [
+    "samedi",
+    "Saturday"
+   ],
+   "recevait": [
+    "recevoir",
+    "to receive; in sport, to play at home against"
+   ],
+   "match": [
+    "un match",
+    "a match"
+   ],
+   "matchs": [
+    "un match",
+    "a match"
+   ],
+   "score": [
+    "le score",
+    "the score"
+   ],
+   "lourd": [
+    "lourd / lourde",
+    "heavy"
+   ],
+   "quatre": [
+    "quatre",
+    "four"
+   ],
+   "zéro": [
+    "zéro",
+    "zero, nil"
+   ],
+   "pour": [
+    "pour",
+    "for; to, in order to"
+   ],
+   "visiteurs": [
+    "un visiteur",
+    "a visitor; here, the away team"
+   ],
+   "perdu": [
+    "perdre",
+    "to lose; perdre du temps = to waste time"
+   ],
+   "temps": [
+    "le temps",
+    "time"
+   ],
+   "dès": [
+    "dès",
+    "from, as early as"
+   ],
+   "minute": [
+    "une minute",
+    "a minute"
+   ],
+   "minutes": [
+    "une minute",
+    "a minute"
+   ],
+   "ouvert": [
+    "ouvrir le score",
+    "to open the scoring"
+   ],
+   "juste": [
+    "juste après",
+    "just after, right after"
+   ],
+   "après": [
+    "après",
+    "after"
+   ],
+   "pause": [
+    "la pause",
+    "the break; here, half-time"
+   ],
+   "erreur": [
+    "une erreur",
+    "a mistake"
+   ],
+   "défense": [
+    "la défense",
+    "the defence"
+   ],
+   "marquer": [
+    "marquer",
+    "to score"
+   ],
+   "nouveau": [
+    "à nouveau",
+    "again"
+   ],
+   "quelques": [
+    "quelques",
+    "a few"
+   ],
+   "plus": [
+    "plus",
+    "more; plus tard = later"
+   ],
+   "tard": [
+    "tard",
+    "late; plus tard = later"
+   ],
+   "tiré": [
+    "tirer",
+    "to shoot"
+   ],
+   "gardien": [
+    "un gardien",
+    "a goalkeeper"
+   ],
+   "ballon": [
+    "un ballon",
+    "a ball"
+   ],
+   "franchi": [
+    "franchir",
+    "to cross"
+   ],
+   "ligne": [
+    "la ligne",
+    "the line"
+   ],
+   "enfin": [
+    "enfin",
+    "finally, lastly"
+   ],
+   "était": [
+    "être",
+    "to be"
+   ],
+   "étaient": [
+    "être",
+    "to be"
+   ],
+   "entré": [
+    "entrer",
+    "to go in, to come on"
+   ],
+   "inscrit": [
+    "inscrire un but",
+    "to score a goal"
+   ],
+   "quatrième": [
+    "quatrième",
+    "fourth"
+   ],
+   "buts": [
+    "un but",
+    "a goal"
+   ],
+   "avait": [
+    "avoir",
+    "to have"
+   ],
+   "seule": [
+    "seul / seule",
+    "single; pas une seule fois = not once"
+   ],
+   "fois": [
+    "une fois",
+    "a time; une seule fois = just once"
+   ],
+   "avant": [
+    "avant",
+    "before"
+   ],
+   "dans": [
+    "dans",
+    "in"
+   ],
+   "tribunes": [
+    "les tribunes (f.)",
+    "the stands"
+   ],
+   "deuxième": [
+    "deuxième",
+    "second"
+   ],
+   "chanté": [
+    "chanter",
+    "to sing, to chant"
+   ],
+   "leur": [
+    "leur",
+    "their; before a verb: to them, from them"
+   ],
+   "entraîneur": [
+    "un entraîneur",
+    "a coach, a manager"
+   ],
+   "serait": [
+    "être",
+    "to be; il serait renvoyé = he would be sacked"
+   ],
+   "renvoyé": [
+    "renvoyer quelqu'un",
+    "to sack someone"
+   ],
+   "matin": [
+    "le matin",
+    "the morning"
+   ],
+   "joueurs": [
+    "un joueur / une joueuse",
+    "a player"
+   ],
+   "fait": [
+    "faire le tour de",
+    "to go round"
+   ],
+   "tour": [
+    "le tour",
+    "the tour, the lap; faire le tour de = to go round"
+   ],
+   "pelouse": [
+    "la pelouse",
+    "the pitch; the lawn"
+   ],
+   "mais": [
+    "mais",
+    "but"
+   ],
+   "public": [
+    "le public",
+    "the crowd, the audience"
+   ],
+   "levé": [
+    "lever",
+    "to raise"
+   ],
+   "main": [
+    "la main",
+    "the hand"
+   ],
+   "situation": [
+    "la situation",
+    "the situation"
+   ],
+   "gagné": [
+    "gagner",
+    "to win"
+   ],
+   "neuf": [
+    "neuf",
+    "nine"
+   ],
+   "derniers": [
+    "dernier / dernière",
+    "last"
+   ],
+   "championnat": [
+    "le championnat",
+    "the league"
+   ],
+   "soir": [
+    "le soir",
+    "the evening; le soir même = that same evening"
+   ],
+   "club": [
+    "un club",
+    "a club"
+   ],
+   "dont": [
+    "dont",
+    "whose, of which"
+   ],
+   "plusieurs": [
+    "plusieurs",
+    "several"
+   ],
+   "suspendus": [
+    "suspendu / suspendue",
+    "suspended, banned"
+   ],
+   "échappait": [
+    "échapper à",
+    "to escape, to avoid"
+   ],
+   "zone": [
+    "une zone",
+    "a zone, an area"
+   ],
+   "relégation": [
+    "la relégation",
+    "relegation"
+   ],
+   "différence": [
+    "la différence de buts",
+    "goal difference"
+   ],
+   "tout": [
+    "tout",
+    "everything"
+   ],
+   "bien": [
+    "bien",
+    "well"
+   ],
+   "côte": [
+    "la côte",
+    "the coast (not le côté = the side)"
+   ],
+   "encore": [
+    "encore",
+    "still, yet; n'avait encore jamais gagné = had never yet won"
+   ],
+   "jamais": [
+    "ne … jamais",
+    "never"
+   ],
+   "même": [
+    "même",
+    "even; after a noun, le soir même = that same evening"
+   ],
+   "victoire": [
+    "une victoire",
+    "a win"
+   ],
+   "suite": [
+    "de suite",
+    "in a row"
+   ],
+   "avec": [
+    "avec",
+    "with"
+   ],
+   "aussi": [
+    "aussi",
+    "also"
+   ],
+   "meilleure": [
+    "meilleur / meilleure",
+    "better; la meilleure = the best"
+   ],
+   "attaque": [
+    "une attaque",
+    "an attack"
+   ],
+   "montés": [
+    "monter",
+    "to go up, to climb"
+   ],
+   "place": [
+    "une place",
+    "a place, a position"
+   ],
+   "restés": [
+    "rester",
+    "to stay"
+   ],
+   "heures": [
+    "une heure",
+    "an hour"
+   ],
+   "battu": [
+    "battre",
+    "to beat"
+   ],
+   "repris": [
+    "reprendre",
+    "to take back"
+   ],
+   "cette": [
+    "ce / cette",
+    "this"
+   ],
+   "premier": [
+    "premier / première",
+    "first"
+   ],
+   "points": [
+    "un point",
+    "a point"
+   ],
+   "avance": [
+    "l'avance (f.)",
+    "the lead; quatre points d'avance = a four-point lead"
+   ],
+   "deux": [
+    "deux",
+    "two"
+   ],
+   "équipes": [
+    "une équipe",
+    "a team"
+   ],
+   "très": [
+    "très",
+    "very"
+   ],
+   "différents": [
+    "différent / différente",
+    "different"
+   ],
+   "espère": [
+    "espérer",
+    "to hope"
+   ],
+   "nouvelle": [
+    "nouveau / nouvelle",
+    "new"
+   ],
+   "année": [
+    "une année",
+    "a year"
+   ],
+   "sera": [
+    "être",
+    "to be (here, future)"
+   ],
+   "certains": [
+    "certains / certaines",
+    "some people"
+   ],
+   "commencent": [
+    "commencer à",
+    "to start to"
+   ],
+   "peut-être": [
+    "peut-être",
+    "perhaps"
+   ],
+   "champions": [
+    "un champion",
+    "a champion; la Ligue des champions = the Champions League"
+   ],
+   "décembre": [
+    "décembre",
+    "December"
+   ],
+   "sont": [
+    "être",
+    "to be"
+   ]
+  },
+  "questions": [
+   [
+    "De quoi parle surtout ce texte ?",
+    [
+     "De l'histoire du Boxing Day en Angleterre",
+     "De l'arrivée d'un nouvel entraîneur à Fulham",
+     "D'un match qui montre la forme opposée de deux clubs"
+    ],
+    2,
+    "Le texte raconte le 4-0, puis compare les deux clubs : « Deux équipes, deux Noëls très différents. »"
+   ],
+   [
+    "Comment Brighton a-t-il marqué son troisième but ?",
+    [
+     "Sur un penalty",
+     "Sur une erreur du gardien",
+     "Sur un tir de Jack Hinshelwood"
+    ],
+    1,
+    "« Le gardien, Bernd Leno, a laissé échapper le ballon, qui a franchi la ligne. » C'est Kostoulas qui avait tiré."
+   ],
+   [
+    "Que pensent les supporters de Fulham de leur entraîneur ?",
+    [
+     "Ils voudraient le voir partir.",
+     "Ils pensent qu'il n'a pas eu de chance.",
+     "Ils lui demandent pardon."
+    ],
+    0,
+    "« Ils ont chanté à leur entraîneur […] qu'il serait renvoyé le lendemain matin. » C'est lui, et non le public, qui demande pardon."
+   ],
+   [
+    "Quelle était la place de Brighton à la fin de la journée de samedi ?",
+    [
+     "Premier, devant Arsenal",
+     "Deuxième, devant Manchester City",
+     "Derrière Arsenal et Manchester City"
+    ],
+    2,
+    "Ses joueurs sont montés à la deuxième place, mais « ils n'y sont restés que quelques heures » : Manchester City « leur a repris cette place »."
+   ],
+   [
+    "Que peut-on comprendre sur la situation de Fulham ?",
+    [
+     "Le club risque de descendre si ses résultats ne changent pas.",
+     "Le club est déjà sûr de descendre.",
+     "Le club va bien malgré cette défaite."
+    ],
+    0,
+    "Fulham « n'échappait à la zone de relégation que grâce à la différence de buts » : il est très près des dernières places."
+   ]
+  ],
+  "production": {
+   "type": "oral",
+   "prompt": "Quand une équipe joue mal, certains supporters sifflent leurs propres joueurs. Est-ce normal, à votre avis ? Présentez le sujet, donnez votre opinion et justifiez-la avec des exemples (environ 2 minutes).",
+   "phrases": [
+    [
+     "Je vais vous parler de …",
+     "I'm going to talk to you about …"
+    ],
+    [
+     "Je comprends que + subjonctif, mais …",
+     "I understand that …, but …"
+    ],
+    [
+     "Prenons un exemple : …",
+     "Let's take an example: …"
+    ],
+    [
+     "Si j'étais à leur place, je …",
+     "If I were in their place, I would …"
+    ],
+    [
+     "C'est pour cette raison que …",
+     "That's why …"
+    ]
+   ],
+   "model": "Je vais vous parler des supporters qui sifflent leur propre équipe. Samedi, par exemple, le public de Fulham a sifflé ses joueurs après une défaite 4-0. Est-ce que c'est normal ?\n\nD'abord, je comprends que les gens soient déçus. Un abonnement au stade coûte cher, et certains font des heures de route pour voir un match. Ils ont donc le droit de montrer qu'ils ne sont pas contents.\n\nPourtant, à mon avis, siffler ne sert pas à grand-chose. Les joueurs savent déjà qu'ils ont mal joué, et ils ont besoin de confiance. Prenons un exemple : quand j'étais petit, je jouais dans l'équipe de mon village. Un jour, nous perdions 3-0, mais nos parents ont continué à nous encourager. Nous avons marqué à deux reprises dans les dix dernières minutes, et je m'en souviens encore !\n\nSi j'étais à la place de ces supporters, j'attendrais la fin du match, puis je partirais sans siffler. C'est pour cette raison que je préfère les encouragements aux critiques. Et vous, qu'en pensez-vous ?"
+  },
+  "enFr": [
+   [
+    "The film ended at ten o'clock and we went home.",
+    "Le film s'est terminé à dix heures et nous sommes rentrés à la maison."
+   ],
+   [
+    "I let my phone slip, but thanks to my gloves it isn't broken.",
+    "J'ai laissé échapper mon téléphone, mais grâce à mes gants, il n'est pas cassé."
+   ],
+   [
+    "She got angry, but the next day she said sorry to him.",
+    "Elle s'est fâchée, mais le lendemain, elle lui a demandé pardon."
+   ],
+   [
+    "I had never taken advantage of my subscription before.",
+    "Je n'avais encore jamais profité de mon abonnement."
+   ]
+  ],
+  "grammar": [
+   {
+    "title": "Plus-que-parfait: what had already happened",
+    "quote": "Le club de la côte sud ==n'avait encore jamais gagné== sur la pelouse de Fulham",
+    "body": "Use it for something that happened before another moment in the past. Form it with avoir or être in the imperfect + past participle: j'avais gagné, j'étais entré. Before Saturday's win, Brighton had never won there. The text has two more: Ayari était entré en cours de match before he scored, and Fulham n'avait pas tiré before the 56th minute.",
+    "point": "plus-que-parfait",
+    "drills": [
+     [
+      "Quand on est arrivés au cinéma, le film ___ dix minutes plus tôt.",
+      "avait commencé",
+      "commencer"
+     ],
+     [
+      "Il avait froid aux mains parce qu'il ___ ses gants dans le bus.",
+      "avait oublié",
+      "oublier (il)"
+     ],
+     [
+      "Quand je suis arrivé à la gare, le train ___ depuis cinq minutes.",
+      "était parti",
+      "partir"
+     ]
+    ]
+   },
+   {
+    "title": "Past participles with être: they agree",
+    "quote": "les supporters ==se sont vite fâchés== · ses joueurs ==sont montés== à la deuxième place",
+    "body": "Reflexive verbs (se fâcher, se lever) and verbs like monter, rester, aller, partir take être in the passé composé. The participle then usually agrees with the subject: il est monté, elle est montée, ils sont montés. Short adverbs such as vite go between être and the participle.",
+    "point": "accord-etre",
+    "drills": [
+     [
+      "Hier, Julie ___ à six heures pour aller travailler.",
+      "s'est levée",
+      "se lever"
+     ],
+     [
+      "L'été dernier, mes parents ___ en Écosse en train.",
+      "sont allés",
+      "aller"
+     ],
+     [
+      "Paul et Marc ___ tout le week-end.",
+      "se sont reposés",
+      "se reposer"
+     ]
+    ]
+   },
+   {
+    "title": "Reported speech: he said that …",
+    "quote": "ils ont chanté à leur entraîneur, Alvaro Arbeloa, ==qu'il serait renvoyé le lendemain matin==",
+    "body": "After a past verb (il a dit que, ils ont chanté que), the tense moves back. Present → imperfect, passé composé → plus-que-parfait, future → conditional. Here « Tu seras renvoyé demain matin » becomes qu'il serait renvoyé le lendemain matin: demain also changes to le lendemain.",
+    "point": "discours-rapporte",
+    "drills": [
+     [
+      "« Je viendrai demain. » → Marie a dit qu'elle ___ le lendemain.",
+      "viendrait",
+      "venir"
+     ],
+     [
+      "« Je suis fatigué. » → Paul a dit qu'il ___ fatigué.",
+      "était",
+      "être"
+     ],
+     [
+      "« J'ai perdu mes clés. » → Il m'a expliqué qu'il ___ ses clés.",
+      "avait perdu",
+      "perdre"
+     ]
+    ]
+   },
+   {
+    "title": "Les or leur, le or lui?",
+    "quote": "le public ==les== a sifflés. Arbeloa a levé la main pour ==lui== demander pardon",
+    "body": "Check whether the verb needs à. siffler quelqu'un has no à, so use le / la / les: le public les a sifflés. demander pardon à quelqu'un has à, so use lui (one person or group) or leur (several): here lui = au public. In the same way, City leur a repris cette place, because you take something back à quelqu'un.",
+    "point": "cod-coi",
+    "drills": [
+     [
+      "— Tu as téléphoné à ta mère ? — Oui, je ___ ai téléphoné hier soir.",
+      "lui",
+      "pronoun: (to) her"
+     ],
+     [
+      "— Tu connais tes nouveaux voisins ? — Oui, je ___ connais bien.",
+      "les",
+      "pronoun: them"
+     ],
+     [
+      "Mes amis m'attendent au café : je ___ envoie un message.",
+      "leur",
+      "pronoun: (to) them"
+     ]
+    ]
+   }
+  ]
+ }
+}
