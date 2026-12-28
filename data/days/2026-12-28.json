@@ -1,0 +1,1001 @@
+{
+ "date": "2026-12-28",
+ "format": 2,
+ "lecture": {
+  "source": {
+   "headline": "Deezer : une option pour exclure la musique générée par IA est disponible sur l’application de streaming",
+   "outlet": "Ouest-France",
+   "date": "2026-12-21",
+   "url": "https://www.ouest-france.fr/culture/musiques/deezer-une-option-pour-exclure-la-musique-generee-par-ia-est-disponible-sur-lapplication-de-streaming-18051274-fd57-11f1-ac39-07ca3283b1bc"
+  },
+  "title": "Un bouton pour faire taire les robots chanteurs",
+  "topic": "ia",
+  "level": "B2",
+  "paragraphs": [
+   "Avez-vous déjà {fredonné|fredonner} une chanson créée par une machine ? C'est possible, et il est difficile de {s'en rendre compte|compte}. Lors d'une enquête menée par Ipsos pour Deezer en octobre 2025, dans huit pays, 97 % des participants n'avaient pas su {distinguer|distinguer} un morceau produit par l'intelligence artificielle d'un morceau humain. Depuis le 21 décembre, la plateforme française propose donc un filtre : un clic, et ces titres disparaissent des résultats de recherche.",
+   "{Il s'agit d'|agir}un phénomène massif. Deezer dit recevoir chaque jour près de 90 000 titres entièrement générés par l'IA. Lors des journées les plus chargées, ils représentent plus de la moitié des nouveautés. Malgré ces chiffres, l'entreprise n'a pas voulu les {interdire|interdire}. Chacun reste libre d'en écouter, explique son directeur général, Alexis Lanternier, mais la priorité doit aller à la créativité humaine. D'autres {vont plus loin|loin} : {tandis que|tandis} Deezer laisse le choix à l'auditeur, son concurrent Tidal a annoncé qu'il refuserait, à partir du 9 décembre, les morceaux fabriqués à 100 % par une machine.",
+   "Les partisans de la fermeté ont de bons arguments. Le premier est économique : selon une étude de la Cisac, qui réunit des sociétés d'auteurs, près d'un quart des revenus des créateurs serait {menacé|menacer} {d'ici|dici} 2028. Le second est moral. Quand un auditeur croit découvrir un nouvel artiste alors qu'il écoute un robot, il paraît normal de le lui {signaler|signaler}.",
+   "Pourtant, tout n'est pas si simple. Certains musiciens se servent de l'IA comme d'un outil, pour corriger un son ou chercher une idée. Faut-il les punir ? Non, répond Tidal, qui continue d'accepter les créations simplement assistées par la machine. Mais {la frontière|frontiere} entre l'aide et le remplacement est parfois {floue|flou}. De plus, aucun système de détection n'est parfait, et Deezer le reconnaît. On peut donc craindre qu'un véritable chanteur {soit pris pour|prendre} un robot. Enfin, le filtre n'agit que sur la recherche, {si bien qu'|sibien}un titre artificiel peut encore {se glisser|glisser} dans une playlist partagée par un autre utilisateur.",
+   "Il est trop tôt pour dire si ce bouton changera nos habitudes. Certains l'activeront par principe ; beaucoup, sans doute, n'y toucheront jamais. {Au fond|fond}, si une chanson nous {émeut|emouvoir}, est-il si important de savoir qui l'a composée ? Pour les uns, l'émotion suffit. Pour les autres, une voix sans histoire reste une voix vide. {Une chose est sûre|sure} : pour choisir, il faut d'abord être informé."
+  ],
+  "vocab": {
+   "fredonner": [
+    "fredonner",
+    "verb; here avez-vous fredonné",
+    "to hum",
+    "fredonner un air = to hum a tune."
+   ],
+   "compte": [
+    "se rendre compte de quelque chose",
+    "expression; here s'en rendre compte, en = de cela",
+    "to realise something",
+    "Also se rendre compte que: je me suis rendu compte que j'avais oublié mes clés. The participle rendu doesn't change."
+   ],
+   "distinguer": [
+    "distinguer",
+    "verb",
+    "to tell apart, to distinguish",
+    "distinguer A de B = to tell A from B. Also faire la différence entre A et B."
+   ],
+   "agir": [
+    "il s'agit de",
+    "impersonal expression",
+    "it is about, it is a matter of",
+    "The subject is always il: dans ce livre, il s'agit d'un voyage."
+   ],
+   "interdire": [
+    "interdire",
+    "verb",
+    "to ban, to forbid",
+    "interdire à quelqu'un de faire quelque chose. Il est interdit de fumer = no smoking."
+   ],
+   "loin": [
+    "aller plus loin",
+    "expression; here vont plus loin",
+    "to go further",
+    "Works for distance and for ideas."
+   ],
+   "tandis": [
+    "tandis que",
+    "conjunction",
+    "whereas, while",
+    "Followed by the indicative. alors que has the same meaning."
+   ],
+   "menacer": [
+    "menacer",
+    "verb; here serait menacé",
+    "to threaten",
+    "serait: the conditional shows that this is a claim, not a certainty. une menace = a threat."
+   ],
+   "dici": [
+    "d'ici",
+    "preposition",
+    "by, between now and",
+    "d'ici lundi = by Monday; d'ici là = by then, until then."
+   ],
+   "signaler": [
+    "signaler quelque chose à quelqu'un",
+    "verb; here le lui signaler",
+    "to point something out to someone, to report",
+    "signaler un problème = to report a problem."
+   ],
+   "frontiere": [
+    "une frontière",
+    "n.f.",
+    "a border; here, a dividing line",
+    "passer la frontière = to cross the border."
+   ],
+   "flou": [
+    "flou / floue",
+    "adjective; here floue",
+    "blurred, vague",
+    "une photo floue = a blurred photo."
+   ],
+   "prendre": [
+    "prendre quelqu'un pour",
+    "expression; here soit pris pour, passive subjunctive",
+    "to mistake someone for",
+    "Tu me prends pour un idiot ? = Do you take me for a fool?"
+   ],
+   "sibien": [
+    "si bien que",
+    "conjunction",
+    "so, with the result that",
+    "Gives a result and takes the indicative: il a plu, si bien que le match a été annulé."
+   ],
+   "glisser": [
+    "se glisser",
+    "verb",
+    "to slip in, to creep in",
+    "glisser = to slip, to slide: j'ai glissé sur la glace."
+   ],
+   "fond": [
+    "au fond",
+    "expression",
+    "deep down, when you think about it",
+    "au fond de = at the bottom of, at the back of."
+   ],
+   "emouvoir": [
+    "émouvoir",
+    "verb; here émeut",
+    "to move, to touch emotionally",
+    "Past participle ému: j'étais très ému. une émotion = an emotion."
+   ],
+   "sure": [
+    "une chose est sûre",
+    "expression",
+    "one thing is certain",
+    "Useful for a conclusion in an essay or a speech."
+   ]
+  },
+  "gloss": {
+   "déjà": [
+    "déjà",
+    "already; in a question: ever"
+   ],
+   "chanson": [
+    "une chanson",
+    "a song"
+   ],
+   "créée": [
+    "créer",
+    "to create"
+   ],
+   "machine": [
+    "une machine",
+    "a machine"
+   ],
+   "possible": [
+    "possible",
+    "possible"
+   ],
+   "difficile": [
+    "difficile",
+    "difficult"
+   ],
+   "enquête": [
+    "une enquête",
+    "a survey"
+   ],
+   "menée": [
+    "mener une enquête",
+    "to carry out a survey"
+   ],
+   "pour": [
+    "pour",
+    "for; to, in order to"
+   ],
+   "octobre": [
+    "octobre",
+    "October"
+   ],
+   "dans": [
+    "dans",
+    "in"
+   ],
+   "huit": [
+    "huit",
+    "eight"
+   ],
+   "pays": [
+    "un pays",
+    "a country"
+   ],
+   "participants": [
+    "un participant / une participante",
+    "a participant"
+   ],
+   "avaient": [
+    "avoir",
+    "to have"
+   ],
+   "su": [
+    "savoir",
+    "to know (how to); n'avaient pas su = had not been able to"
+   ],
+   "morceau": [
+    "un morceau",
+    "a piece; here, a track"
+   ],
+   "morceaux": [
+    "un morceau",
+    "a piece; here, a track"
+   ],
+   "produit": [
+    "produire",
+    "to produce"
+   ],
+   "intelligence": [
+    "l'intelligence artificielle (f.)",
+    "artificial intelligence"
+   ],
+   "artificielle": [
+    "artificiel / artificielle",
+    "artificial"
+   ],
+   "artificiel": [
+    "artificiel / artificielle",
+    "artificial"
+   ],
+   "humain": [
+    "humain / humaine",
+    "human"
+   ],
+   "humaine": [
+    "humain / humaine",
+    "human"
+   ],
+   "décembre": [
+    "décembre",
+    "December"
+   ],
+   "plateforme": [
+    "une plateforme",
+    "a platform"
+   ],
+   "française": [
+    "français / française",
+    "French"
+   ],
+   "propose": [
+    "proposer",
+    "to offer, to suggest"
+   ],
+   "donc": [
+    "donc",
+    "so, therefore"
+   ],
+   "filtre": [
+    "un filtre",
+    "a filter"
+   ],
+   "clic": [
+    "un clic",
+    "a click"
+   ],
+   "titres": [
+    "un titre",
+    "a title; here, a track"
+   ],
+   "titre": [
+    "un titre",
+    "a title; here, a track"
+   ],
+   "disparaissent": [
+    "disparaître",
+    "to disappear"
+   ],
+   "résultats": [
+    "un résultat",
+    "a result"
+   ],
+   "recherche": [
+    "une recherche",
+    "a search"
+   ],
+   "phénomène": [
+    "un phénomène",
+    "a phenomenon"
+   ],
+   "massif": [
+    "massif / massive",
+    "massive, on a huge scale"
+   ],
+   "recevoir": [
+    "recevoir",
+    "to receive"
+   ],
+   "chaque": [
+    "chaque",
+    "each, every"
+   ],
+   "jour": [
+    "un jour",
+    "a day"
+   ],
+   "près": [
+    "près de",
+    "nearly, close to"
+   ],
+   "entièrement": [
+    "entièrement",
+    "entirely"
+   ],
+   "générés": [
+    "générer",
+    "to generate"
+   ],
+   "journées": [
+    "une journée",
+    "a day"
+   ],
+   "plus": [
+    "plus",
+    "more; les plus = the most"
+   ],
+   "chargées": [
+    "chargé / chargée",
+    "busy, full"
+   ],
+   "représentent": [
+    "représenter",
+    "to represent, to make up"
+   ],
+   "moitié": [
+    "la moitié",
+    "half"
+   ],
+   "nouveautés": [
+    "une nouveauté",
+    "something new; here, a new release"
+   ],
+   "malgré": [
+    "malgré",
+    "in spite of"
+   ],
+   "chiffres": [
+    "un chiffre",
+    "a figure, a number"
+   ],
+   "entreprise": [
+    "une entreprise",
+    "a company"
+   ],
+   "voulu": [
+    "vouloir",
+    "to want; n'a pas voulu = chose not to"
+   ],
+   "reste": [
+    "rester",
+    "to remain"
+   ],
+   "libre": [
+    "libre de",
+    "free to"
+   ],
+   "écouter": [
+    "écouter",
+    "to listen to"
+   ],
+   "écoute": [
+    "écouter",
+    "to listen to"
+   ],
+   "explique": [
+    "expliquer",
+    "to explain"
+   ],
+   "directeur": [
+    "un directeur général",
+    "a chief executive"
+   ],
+   "général": [
+    "un directeur général",
+    "a chief executive"
+   ],
+   "mais": [
+    "mais",
+    "but"
+   ],
+   "priorité": [
+    "la priorité",
+    "priority"
+   ],
+   "doit": [
+    "devoir",
+    "to have to, must"
+   ],
+   "aller": [
+    "aller à",
+    "to go to"
+   ],
+   "créativité": [
+    "la créativité",
+    "creativity"
+   ],
+   "autres": [
+    "d'autres",
+    "others"
+   ],
+   "autre": [
+    "autre",
+    "other"
+   ],
+   "laisse": [
+    "laisser le choix à quelqu'un",
+    "to leave the choice to someone"
+   ],
+   "choix": [
+    "le choix",
+    "the choice"
+   ],
+   "auditeur": [
+    "un auditeur / une auditrice",
+    "a listener"
+   ],
+   "concurrent": [
+    "un concurrent / une concurrente",
+    "a competitor"
+   ],
+   "annoncé": [
+    "annoncer",
+    "to announce"
+   ],
+   "refuserait": [
+    "refuser",
+    "to refuse; conditional = would refuse"
+   ],
+   "partir": [
+    "à partir de",
+    "from, starting from"
+   ],
+   "fabriqués": [
+    "fabriquer",
+    "to make, to manufacture"
+   ],
+   "partisans": [
+    "un partisan",
+    "a supporter (of an idea)"
+   ],
+   "fermeté": [
+    "la fermeté",
+    "firmness, a tough line"
+   ],
+   "bons": [
+    "bon / bonne",
+    "good"
+   ],
+   "arguments": [
+    "un argument",
+    "an argument"
+   ],
+   "premier": [
+    "premier / première",
+    "first"
+   ],
+   "économique": [
+    "économique",
+    "economic"
+   ],
+   "selon": [
+    "selon",
+    "according to"
+   ],
+   "étude": [
+    "une étude",
+    "a study"
+   ],
+   "réunit": [
+    "réunir",
+    "to bring together"
+   ],
+   "sociétés": [
+    "une société d'auteurs",
+    "an authors' rights society"
+   ],
+   "auteurs": [
+    "un auteur / une autrice",
+    "an author, a songwriter"
+   ],
+   "quart": [
+    "un quart",
+    "a quarter"
+   ],
+   "revenus": [
+    "un revenu",
+    "an income"
+   ],
+   "créateurs": [
+    "un créateur / une créatrice",
+    "a creator"
+   ],
+   "serait": [
+    "être",
+    "to be; conditional: would be, is said to be"
+   ],
+   "second": [
+    "second / seconde",
+    "second"
+   ],
+   "moral": [
+    "moral / morale",
+    "moral"
+   ],
+   "quand": [
+    "quand",
+    "when"
+   ],
+   "croit": [
+    "croire",
+    "to believe, to think"
+   ],
+   "découvrir": [
+    "découvrir",
+    "to discover"
+   ],
+   "nouvel": [
+    "nouveau / nouvelle",
+    "new (nouvel before a vowel)"
+   ],
+   "artiste": [
+    "un / une artiste",
+    "an artist"
+   ],
+   "alors": [
+    "alors que",
+    "when in fact, whereas"
+   ],
+   "robot": [
+    "un robot",
+    "a robot"
+   ],
+   "paraît": [
+    "il paraît normal de",
+    "it seems normal to"
+   ],
+   "normal": [
+    "normal / normale",
+    "normal"
+   ],
+   "pourtant": [
+    "pourtant",
+    "and yet, however"
+   ],
+   "tout": [
+    "tout",
+    "everything"
+   ],
+   "simple": [
+    "simple",
+    "simple"
+   ],
+   "certains": [
+    "certains / certaines",
+    "some, some people"
+   ],
+   "musiciens": [
+    "un musicien / une musicienne",
+    "a musician"
+   ],
+   "servent": [
+    "se servir de",
+    "to use"
+   ],
+   "comme": [
+    "comme",
+    "as, like"
+   ],
+   "outil": [
+    "un outil",
+    "a tool"
+   ],
+   "corriger": [
+    "corriger",
+    "to correct"
+   ],
+   "son": [
+    "un son",
+    "a sound"
+   ],
+   "chercher": [
+    "chercher",
+    "to look for"
+   ],
+   "idée": [
+    "une idée",
+    "an idea"
+   ],
+   "faut-il": [
+    "il faut",
+    "it is necessary to; faut-il … ? = should we … ?"
+   ],
+   "punir": [
+    "punir",
+    "to punish"
+   ],
+   "répond": [
+    "répondre",
+    "to answer"
+   ],
+   "continue": [
+    "continuer de",
+    "to continue to"
+   ],
+   "accepter": [
+    "accepter",
+    "to accept"
+   ],
+   "créations": [
+    "une création",
+    "a creation"
+   ],
+   "simplement": [
+    "simplement",
+    "simply, only"
+   ],
+   "assistées": [
+    "assisté / assistée",
+    "assisted"
+   ],
+   "entre": [
+    "entre",
+    "between"
+   ],
+   "faut": [
+    "il faut",
+    "it is necessary to, you have to"
+   ],
+   "aide": [
+    "une aide",
+    "help"
+   ],
+   "remplacement": [
+    "un remplacement",
+    "a replacement"
+   ],
+   "parfois": [
+    "parfois",
+    "sometimes"
+   ],
+   "aucun": [
+    "aucun / aucune",
+    "no, not one"
+   ],
+   "système": [
+    "un système",
+    "a system"
+   ],
+   "détection": [
+    "la détection",
+    "detection"
+   ],
+   "parfait": [
+    "parfait / parfaite",
+    "perfect"
+   ],
+   "reconnaît": [
+    "reconnaître",
+    "to recognise; here, to admit"
+   ],
+   "peut": [
+    "pouvoir",
+    "to be able to, can"
+   ],
+   "craindre": [
+    "craindre que + subjonctif",
+    "to fear that"
+   ],
+   "véritable": [
+    "véritable",
+    "real, genuine"
+   ],
+   "chanteur": [
+    "un chanteur / une chanteuse",
+    "a singer"
+   ],
+   "enfin": [
+    "enfin",
+    "finally, lastly"
+   ],
+   "agit": [
+    "agir sur",
+    "to act on, to affect"
+   ],
+   "encore": [
+    "encore",
+    "still"
+   ],
+   "playlist": [
+    "une playlist",
+    "a playlist"
+   ],
+   "partagée": [
+    "partager",
+    "to share"
+   ],
+   "utilisateur": [
+    "un utilisateur / une utilisatrice",
+    "a user"
+   ],
+   "trop": [
+    "trop",
+    "too"
+   ],
+   "tôt": [
+    "tôt",
+    "early"
+   ],
+   "dire": [
+    "dire",
+    "to say"
+   ],
+   "bouton": [
+    "un bouton",
+    "a button"
+   ],
+   "changera": [
+    "changer",
+    "to change"
+   ],
+   "habitudes": [
+    "une habitude",
+    "a habit"
+   ],
+   "activeront": [
+    "activer",
+    "to turn on, to activate"
+   ],
+   "principe": [
+    "par principe",
+    "on principle"
+   ],
+   "beaucoup": [
+    "beaucoup",
+    "a lot; here, many people"
+   ],
+   "sans": [
+    "sans",
+    "without"
+   ],
+   "doute": [
+    "sans doute",
+    "probably (not without doubt)"
+   ],
+   "toucheront": [
+    "toucher à",
+    "to touch"
+   ],
+   "jamais": [
+    "ne … jamais",
+    "never"
+   ],
+   "nous": [
+    "nous",
+    "we, us"
+   ],
+   "est-il": [
+    "être",
+    "to be"
+   ],
+   "important": [
+    "important / importante",
+    "important"
+   ],
+   "savoir": [
+    "savoir",
+    "to know"
+   ],
+   "composée": [
+    "composer",
+    "to compose"
+   ],
+   "émotion": [
+    "une émotion",
+    "an emotion"
+   ],
+   "suffit": [
+    "suffire",
+    "to be enough"
+   ],
+   "voix": [
+    "une voix",
+    "a voice"
+   ],
+   "histoire": [
+    "une histoire",
+    "a story"
+   ],
+   "vide": [
+    "vide",
+    "empty"
+   ],
+   "choisir": [
+    "choisir",
+    "to choose"
+   ],
+   "abord": [
+    "d'abord",
+    "first"
+   ],
+   "être": [
+    "être",
+    "to be"
+   ],
+   "informé": [
+    "informé / informée",
+    "informed"
+   ]
+  },
+  "questions": [
+   [
+    "Quel est le sujet principal du texte ?",
+    [
+     "La naissance d'un groupe de musique virtuel",
+     "La place à donner aux chansons créées par l'IA",
+     "Les difficultés financières d'une plateforme"
+    ],
+    1,
+    "Le texte part du nouveau filtre de Deezer, puis compare les arguments pour et contre une attitude ferme face à ces morceaux."
+   ],
+   [
+    "Que se passe-t-il quand on active le filtre de Deezer ?",
+    [
+     "Les morceaux générés par IA sont supprimés de la plateforme.",
+     "Les morceaux générés par IA portent le nom de leur auteur.",
+     "Les morceaux générés par IA n'apparaissent plus quand on fait une recherche."
+    ],
+    2,
+    "« Ces titres disparaissent des résultats de recherche. » Mais ils existent toujours : ils peuvent « encore se glisser dans une playlist »."
+   ],
+   [
+    "Quelle est la position d'Alexis Lanternier ?",
+    [
+     "Il faut privilégier les artistes humains sans supprimer la liberté de choix.",
+     "Il faut interdire toute musique artificielle.",
+     "Il faut traiter tous les morceaux de la même façon."
+    ],
+    0,
+    "« Chacun reste libre d'en écouter […], mais la priorité doit aller à la créativité humaine. »"
+   ],
+   [
+    "Un musicien a utilisé l'IA pour corriger un son. Que fait Tidal ?",
+    [
+     "Il refuse son morceau.",
+     "Il accepte son morceau.",
+     "Il lui demande de changer de plateforme."
+    ],
+    1,
+    "Tidal « continue d'accepter les créations simplement assistées par la machine ». Il ne refuse que les morceaux fabriqués à 100 % par l'IA."
+   ],
+   [
+    "Que peut-on déduire du quatrième paragraphe ?",
+    [
+     "Les outils de détection peuvent se tromper, même au détriment d'artistes humains.",
+     "Les musiciens refusent tous de se servir de l'IA.",
+     "Le filtre est inutile, car personne ne l'utilise."
+    ],
+    0,
+    "« Aucun système de détection n'est parfait » : on peut donc « craindre qu'un véritable chanteur soit pris pour un robot »."
+   ]
+  ],
+  "production": {
+   "type": "écrit",
+   "prompt": "La radio de votre région veut diffuser chaque jour des chansons générées par l'intelligence artificielle. Écrivez une lettre formelle à la directrice : montrez que vous comprenez ses raisons, expliquez vos inquiétudes et proposez une solution (environ 250 mots).",
+   "phrases": [
+    [
+     "Je me permets de vous écrire pour vous faire part de …",
+     "I am writing to share with you …"
+    ],
+    [
+     "Je comprends vos raisons. Toutefois, …",
+     "I understand your reasons. However, …"
+    ],
+    [
+     "Ce projet m'inquiète pour deux raisons.",
+     "This project worries me for two reasons."
+    ],
+    [
+     "C'est pourquoi je vous propose de …",
+     "That is why I suggest that you …"
+    ],
+    [
+     "Je vous prie d'agréer, Madame la Directrice, l'expression de mes salutations distinguées.",
+     "Yours sincerely (formal ending)"
+    ]
+   ],
+   "model": "Madame la Directrice,\n\nAuditeur fidèle de votre station depuis dix ans, j'ai appris avec surprise que vous souhaitiez diffuser chaque jour des chansons générées par l'intelligence artificielle. Je me permets de vous écrire pour vous faire part de mon point de vue.\n\nJe comprends vos raisons. D'une part, ces morceaux coûtent sans doute moins cher ; d'autre part, ils permettent de varier les programmes. Il est également possible que la plupart des auditeurs ne remarquent pas la différence.\n\nToutefois, ce projet m'inquiète pour deux raisons. Tout d'abord, les musiciens de notre région ont besoin de vous pour se faire connaître. Si vous diffusiez moins leurs chansons, beaucoup perdraient une partie de leur public et de leurs revenus. C'est grâce à votre émission du vendredi que j'ai découvert un groupe local que je vais maintenant écouter en concert chaque année. Ensuite, il s'agit d'une question de confiance. Quand on aime une voix, on a envie de savoir à qui elle appartient. Cacher cette information au public serait, à mon avis, une erreur.\n\nC'est pourquoi je vous propose de consacrer une seule émission par mois à ces créations, en les annonçant clairement, puis d'inviter les auditeurs à en débattre. Chacun pourrait ainsi se faire une opinion, tandis que les artistes humains garderaient leur place dans vos programmes.\n\nJe vous remercie de l'attention que vous porterez à ma lettre et je reste à votre disposition pour en discuter.\n\nJe vous prie d'agréer, Madame la Directrice, l'expression de mes salutations distinguées.\n\nMarc Lefèvre"
+  },
+  "enFr": [
+   [
+    "I didn't realise that the shop was closed.",
+    "Je ne me suis pas rendu compte que le magasin était fermé."
+   ],
+   [
+    "My sister likes the cold, whereas I never go out without my gloves.",
+    "Ma sœur aime le froid, tandis que moi, je ne sors jamais sans mes gants."
+   ],
+   [
+    "I was mistaken for my brother at the match.",
+    "On m'a pris pour mon frère au match."
+   ],
+   [
+    "It rained all day, so we stayed at home.",
+    "Il a plu toute la journée, si bien que nous sommes restés à la maison."
+   ]
+  ],
+  "grammar": [
+   {
+    "title": "Impersonal il: il s'agit de, il est + adjective + de",
+    "quote": "==il est difficile de== s'en rendre compte · ==Il s'agit d'==un phénomène massif",
+    "body": "Here il means it and refers to nobody. Use il est + adjective + de + infinitive to comment on an action: il est difficile de savoir. In speech, people often say c'est difficile de. Il s'agit de says what something is or is about, and its subject can only be il: dans ce film, il s'agit de…, never ce film s'agit de. The text also has il paraît normal de and il faut.",
+    "point": "impersonnel",
+    "drills": [
+     [
+      "Dans ce roman, il ___ d'une famille qui part vivre en Écosse.",
+      "s'agit",
+      "s'agir: it is about"
+     ],
+     [
+      "Il est dangereux ___ conduire quand on est fatigué.",
+      "de",
+      "the small word that links the adjective to the infinitive"
+     ],
+     [
+      "Il ___ deux gros navets pour faire cette soupe.",
+      "faut",
+      "falloir, present: are needed"
+     ]
+    ]
+   },
+   {
+    "title": "Contrast: malgré, pourtant, tandis que",
+    "quote": "==Malgré== ces chiffres · ==tandis que== Deezer laisse le choix à l'auditeur · ==Pourtant==, tout n'est pas si simple",
+    "body": "The three don't fit the same slot. Malgré (in spite of) goes before a noun: malgré la pluie. Pourtant (and yet) links two sentences. Tandis que (whereas) joins two clauses in one sentence and takes the indicative. To say although + a verb, use bien que + subjunctive instead of malgré.",
+    "point": "concession-opposition",
+    "drills": [
+     [
+      "___ le froid, nous avons joué au foot dehors.",
+      "malgré",
+      "in spite of"
+     ],
+     [
+      "Il s'entraîne tous les jours ; ___, il ne marque jamais.",
+      "pourtant",
+      "and yet (starts with p)"
+     ],
+     [
+      "Mon frère adore la ville, ___ moi, je préfère la campagne.",
+      "tandis que / alors que",
+      "whereas"
+     ]
+    ]
+   },
+   {
+    "title": "Two pronouns together: le lui, les leur, me le",
+    "quote": "il paraît normal de ==le lui== signaler",
+    "body": "Le = the fact that it is a robot; lui = à l'auditeur. With lui and leur, the direct object comes first: le lui, la lui, les leur. With me, te, nous, vous, it's the other way round: il me le dit, je te les donne. Both go before the verb they belong to, so before the infinitive here.",
+    "point": "double-pronoms",
+    "drills": [
+     [
+      "Mon frère veut ma recette : je ___ envoie ce soir.",
+      "la lui",
+      "it, to him"
+     ],
+     [
+      "— Tu me montres ton nouveau pull ? — Oui, je ___ montre tout de suite.",
+      "te le",
+      "it, to you (tu)"
+     ],
+     [
+      "Nos voisins veulent voir nos photos : nous allons ___ montrer ce soir.",
+      "les leur",
+      "them, to them"
+     ]
+    ]
+   },
+   {
+    "title": "Chacun, certains, aucun, la plupart",
+    "quote": "==Chacun== reste libre d'en écouter · ==aucun== système de détection n'est parfait · ==Certains== l'activeront par principe",
+    "body": "Chacun (each person) is singular: chacun reste. Certains (some people) is plural: certains activeront. Aucun (not one) is singular and needs ne, but never pas: aucun système n'est parfait. La plupart des (most) takes a plural verb: la plupart des gens pensent.",
+    "point": "indefinis",
+    "drills": [
+     [
+      "J'ai invité cinq amis, mais ___ n'est venu.",
+      "aucun",
+      "not one of them"
+     ],
+     [
+      "À la fin du cours, ___ doit ranger sa chaise.",
+      "chacun",
+      "each person"
+     ],
+     [
+      "___ des pubs ferment à 23 heures.",
+      "la plupart",
+      "most"
+     ]
+    ]
+   }
+  ]
+ }
+}
