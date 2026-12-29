@@ -1,0 +1,838 @@
+{
+ "date": "2026-12-29",
+ "format": 2,
+ "lecture": {
+  "source": {
+   "headline": "Bibliothèque gratuite en cas de mention : la mairie “prête à examiner des évolutions”",
+   "outlet": "ActuaLitté",
+   "date": "2026-12-07",
+   "url": "https://actualitte.com/article/135695/bibliotheque/bibliotheque-gratuite-en-cas-de-mention-la-mairie-prete-a-examiner-des-evolutions"
+  },
+  "title": "La médiathèque gratuite, mais pas pour tout le monde",
+  "topic": "delf",
+  "theme": "education",
+  "level": "B1",
+  "paragraphs": [
+   "Faut-il être un excellent élève pour lire {gratuitement|gratuit} ? À Vertou, une ville située près de Nantes, la question {fait débat|debat}. Depuis septembre, la mairie offre {l'abonnement|abonnement} à la médiathèque aux jeunes qui ont obtenu la mention « très bien » au brevet ou au baccalauréat. Pour avoir cette {mention|mention}, il faut une {moyenne|moyenne} d'au moins 16 sur 20.",
+   "Deux collégiennes de 12 ans ont trouvé cette règle {injuste|injuste}. Le 5 novembre, elles ont {lancé une pétition|petition} en ligne dont le message est clair : la médiathèque doit être gratuite pour tous. Selon elles, la mesure « ajoute encore plus d'{inégalité|inegalite} entre les élèves ». Pourquoi {favoriser|favoriser} ceux qui ont déjà les meilleures notes ? Leur texte a vite trouvé son public : un mois plus tard, près de 10 000 personnes l'avaient signé.",
+   "Des associations de bibliothécaires ont réagi {à leur tour|tour}. Pour elles, un service public n'est pas une {récompense|recompense} que l'on donne aux plus forts. L'argument est facile à comprendre : un jeune qui a des {difficultés|difficulte} à l'école a autant besoin de livres qu'un bon élève, et peut-être même plus.",
+   "La mairie, elle, défend son idée. Elle rappelle que l'abonnement est gratuit jusqu'à 12 ans et que les adolescents paient 12 euros par an, soit un euro par mois. Dans une famille, à partir de la troisième carte, le prix est même deux fois plus bas. De plus, la médiathèque est ouverte à tous : on peut y entrer sans carte, y lire {sur place|place} ou y utiliser un ordinateur sans rien {dépenser|depenser}.",
+   "Au début du mois de décembre, le maire a rencontré les deux jeunes filles pour en discuter. La ville n'a pas changé la règle ce jour-là, mais elle {se dit prête à|pret} « examiner des évolutions possibles » si le prix est un vrai {obstacle|obstacle}. Peu avant Noël, le sujet est revenu au conseil municipal. En attendant la suite, les deux collégiennes ont déjà réussi quelque chose : grâce à elles, on parle de lecture bien au-delà de Vertou."
+  ],
+  "vocab": {
+   "gratuit": [
+    "gratuit / gratuite",
+    "adjective; here the adverb gratuitement",
+    "free (of charge)",
+    "libre also means free, but in the sense of available or at liberty."
+   ],
+   "debat": [
+    "faire débat",
+    "expression; here fait débat",
+    "to be a matter of debate, to divide opinion",
+    "un débat = a debate. Handy for introducing a topic in the DELF oral."
+   ],
+   "abonnement": [
+    "un abonnement",
+    "n.m.",
+    "a subscription, a membership; a season ticket",
+    "From your 16 December lesson. s'abonner à = to subscribe to."
+   ],
+   "mention": [
+    "une mention",
+    "n.f.",
+    "a distinction, honours (on an exam result)",
+    "assez bien (12), bien (14), très bien (16). avoir son bac avec mention."
+   ],
+   "moyenne": [
+    "une moyenne",
+    "n.f.",
+    "an average",
+    "avoir la moyenne = to get at least 10 out of 20, a pass."
+   ],
+   "injuste": [
+    "injuste",
+    "adjective",
+    "unfair",
+    "The opposite is juste; une injustice = an injustice."
+   ],
+   "petition": [
+    "lancer une pétition",
+    "expression; here elles ont lancé",
+    "to start a petition",
+    "signer une pétition = to sign one."
+   ],
+   "inegalite": [
+    "une inégalité",
+    "n.f.",
+    "an inequality",
+    "The opposite is l'égalité, as in Liberté, Égalité, Fraternité."
+   ],
+   "favoriser": [
+    "favoriser",
+    "verb",
+    "to favour, to give an advantage to",
+    "Also to encourage: favoriser la lecture."
+   ],
+   "tour": [
+    "à son tour",
+    "expression; here à leur tour",
+    "in turn, as well",
+    "The possessive changes: à mon tour, à leur tour. C'est ton tour = it's your turn."
+   ],
+   "recompense": [
+    "une récompense",
+    "n.f.",
+    "a reward",
+    "récompenser = to reward."
+   ],
+   "difficulte": [
+    "avoir des difficultés",
+    "expression; here qui a des difficultés",
+    "to struggle, to have difficulties",
+    "un élève en difficulté = a struggling pupil."
+   ],
+   "place": [
+    "sur place",
+    "expression",
+    "on the spot, on site",
+    "In a café: sur place ou à emporter ? = to eat in or take away?"
+   ],
+   "depenser": [
+    "dépenser",
+    "verb",
+    "to spend (money)",
+    "For time, use passer: passer une heure à lire."
+   ],
+   "pret": [
+    "être prêt à / prête à",
+    "expression; here se dit prête à",
+    "to be ready to, to be willing to",
+    "se dire prêt à = to say you are willing to."
+   ],
+   "obstacle": [
+    "un obstacle",
+    "n.m.",
+    "an obstacle, a barrier",
+    "un obstacle à la réussite = a barrier to success."
+   ]
+  },
+  "gloss": {
+   "faut": [
+    "falloir",
+    "to be necessary; faut-il … ? = do you have to … ?"
+   ],
+   "faut-il": [
+    "falloir",
+    "do you have to … ?"
+   ],
+   "être": [
+    "être",
+    "to be"
+   ],
+   "excellent": [
+    "excellent / excellente",
+    "excellent"
+   ],
+   "élève": [
+    "un élève / une élève",
+    "a pupil"
+   ],
+   "élèves": [
+    "un élève / une élève",
+    "a pupil"
+   ],
+   "pour": [
+    "pour",
+    "for; pour + infinitive = in order to"
+   ],
+   "lire": [
+    "lire",
+    "to read"
+   ],
+   "ville": [
+    "une ville",
+    "a town, a city"
+   ],
+   "située": [
+    "situé / située",
+    "located"
+   ],
+   "près": [
+    "près de",
+    "near; with a number, nearly"
+   ],
+   "question": [
+    "une question",
+    "a question"
+   ],
+   "depuis": [
+    "depuis",
+    "since"
+   ],
+   "septembre": [
+    "septembre",
+    "September"
+   ],
+   "mairie": [
+    "la mairie",
+    "the town hall, the council"
+   ],
+   "offre": [
+    "offrir",
+    "to give, to offer (as a gift)"
+   ],
+   "médiathèque": [
+    "une médiathèque",
+    "a library (books, films, music)"
+   ],
+   "jeunes": [
+    "un jeune / une jeune",
+    "a young person; as an adjective, young"
+   ],
+   "jeune": [
+    "un jeune / une jeune",
+    "a young person"
+   ],
+   "obtenu": [
+    "obtenir",
+    "to get, to obtain"
+   ],
+   "brevet": [
+    "le brevet",
+    "the exam taken at about 14–15, at the end of collège"
+   ],
+   "baccalauréat": [
+    "le baccalauréat",
+    "the exam at the end of lycée, also le bac"
+   ],
+   "très": [
+    "très",
+    "very"
+   ],
+   "bien": [
+    "bien",
+    "well; bien au-delà = far beyond"
+   ],
+   "avoir": [
+    "avoir",
+    "to have"
+   ],
+   "cette": [
+    "ce / cette",
+    "this"
+   ],
+   "moins": [
+    "au moins",
+    "at least"
+   ],
+   "deux": [
+    "deux",
+    "two"
+   ],
+   "collégiennes": [
+    "un collégien / une collégienne",
+    "a pupil at collège (about 11–15)"
+   ],
+   "trouvé": [
+    "trouver",
+    "to find"
+   ],
+   "règle": [
+    "une règle",
+    "a rule; also a ruler"
+   ],
+   "novembre": [
+    "novembre",
+    "November"
+   ],
+   "elles": [
+    "elles",
+    "they, them (feminine)"
+   ],
+   "elle": [
+    "elle",
+    "it, she; la mairie, elle = the council, for its part"
+   ],
+   "ligne": [
+    "en ligne",
+    "online"
+   ],
+   "dont": [
+    "dont",
+    "whose, of which"
+   ],
+   "message": [
+    "un message",
+    "a message"
+   ],
+   "clair": [
+    "clair / claire",
+    "clear"
+   ],
+   "doit": [
+    "devoir",
+    "must, should"
+   ],
+   "gratuite": [
+    "gratuit / gratuite",
+    "free (of charge)"
+   ],
+   "tous": [
+    "tous",
+    "everyone, all"
+   ],
+   "selon": [
+    "selon",
+    "according to"
+   ],
+   "mesure": [
+    "une mesure",
+    "a measure"
+   ],
+   "ajoute": [
+    "ajouter",
+    "to add"
+   ],
+   "encore": [
+    "encore",
+    "still; encore plus = even more"
+   ],
+   "plus": [
+    "plus",
+    "more; plus tard = later"
+   ],
+   "entre": [
+    "entre",
+    "between, among"
+   ],
+   "pourquoi": [
+    "pourquoi",
+    "why"
+   ],
+   "ceux": [
+    "ceux qui",
+    "those who"
+   ],
+   "déjà": [
+    "déjà",
+    "already"
+   ],
+   "meilleures": [
+    "meilleur / meilleure",
+    "better; les meilleures = the best"
+   ],
+   "notes": [
+    "une note",
+    "a mark, a grade"
+   ],
+   "leur": [
+    "leur / leurs",
+    "their"
+   ],
+   "texte": [
+    "un texte",
+    "a text"
+   ],
+   "vite": [
+    "vite",
+    "quickly"
+   ],
+   "public": [
+    "le public",
+    "the audience; service public = public service"
+   ],
+   "mois": [
+    "un mois",
+    "a month"
+   ],
+   "tard": [
+    "tard",
+    "late; plus tard = later"
+   ],
+   "personnes": [
+    "une personne",
+    "a person"
+   ],
+   "avaient": [
+    "avoir",
+    "had (imperfect)"
+   ],
+   "signé": [
+    "signer",
+    "to sign"
+   ],
+   "associations": [
+    "une association",
+    "an association, a society"
+   ],
+   "bibliothécaires": [
+    "un bibliothécaire / une bibliothécaire",
+    "a librarian"
+   ],
+   "réagi": [
+    "réagir",
+    "to react"
+   ],
+   "service": [
+    "un service",
+    "a service"
+   ],
+   "donne": [
+    "donner",
+    "to give"
+   ],
+   "forts": [
+    "fort / forte",
+    "strong; here, good at school"
+   ],
+   "argument": [
+    "un argument",
+    "an argument, a point"
+   ],
+   "facile": [
+    "facile",
+    "easy"
+   ],
+   "comprendre": [
+    "comprendre",
+    "to understand"
+   ],
+   "école": [
+    "l'école (f.)",
+    "school"
+   ],
+   "autant": [
+    "autant … que",
+    "as much … as"
+   ],
+   "besoin": [
+    "avoir besoin de",
+    "to need"
+   ],
+   "livres": [
+    "un livre",
+    "a book"
+   ],
+   "peut-être": [
+    "peut-être",
+    "maybe, perhaps"
+   ],
+   "peut": [
+    "pouvoir",
+    "can"
+   ],
+   "même": [
+    "même",
+    "even"
+   ],
+   "défend": [
+    "défendre",
+    "to defend, to stand up for"
+   ],
+   "idée": [
+    "une idée",
+    "an idea"
+   ],
+   "rappelle": [
+    "rappeler",
+    "to point out, to remind; also to call back"
+   ],
+   "jusqu": [
+    "jusqu'à",
+    "until, up to"
+   ],
+   "adolescents": [
+    "un adolescent / une adolescente",
+    "a teenager"
+   ],
+   "paient": [
+    "payer",
+    "to pay"
+   ],
+   "euros": [
+    "un euro",
+    "a euro"
+   ],
+   "soit": [
+    "soit",
+    "that is, which works out at"
+   ],
+   "mais": [
+    "mais",
+    "but"
+   ],
+   "mention": [
+    "une mention",
+    "a distinction, honours"
+   ],
+   "abonnement": [
+    "un abonnement",
+    "a subscription, a membership"
+   ],
+   "gratuit": [
+    "gratuit / gratuite",
+    "free (of charge)"
+   ],
+   "dans": [
+    "dans",
+    "in"
+   ],
+   "famille": [
+    "une famille",
+    "a family"
+   ],
+   "partir": [
+    "à partir de",
+    "from, starting from"
+   ],
+   "troisième": [
+    "troisième",
+    "third"
+   ],
+   "carte": [
+    "une carte",
+    "a card; also a map or a menu"
+   ],
+   "prix": [
+    "le prix",
+    "the price"
+   ],
+   "fois": [
+    "deux fois",
+    "twice"
+   ],
+   "bas": [
+    "bas / basse",
+    "low"
+   ],
+   "ouverte": [
+    "ouvert / ouverte",
+    "open"
+   ],
+   "entrer": [
+    "entrer",
+    "to go in"
+   ],
+   "sans": [
+    "sans",
+    "without"
+   ],
+   "utiliser": [
+    "utiliser",
+    "to use"
+   ],
+   "ordinateur": [
+    "un ordinateur",
+    "a computer"
+   ],
+   "rien": [
+    "sans rien + infinitif",
+    "without … anything"
+   ],
+   "début": [
+    "le début",
+    "the beginning"
+   ],
+   "décembre": [
+    "décembre",
+    "December"
+   ],
+   "maire": [
+    "le maire",
+    "the mayor"
+   ],
+   "rencontré": [
+    "rencontrer",
+    "to meet"
+   ],
+   "filles": [
+    "une fille",
+    "a girl; also a daughter"
+   ],
+   "discuter": [
+    "discuter de",
+    "to discuss, to talk about"
+   ],
+   "changé": [
+    "changer",
+    "to change"
+   ],
+   "jour-là": [
+    "ce jour-là",
+    "that day"
+   ],
+   "jour": [
+    "un jour",
+    "a day"
+   ],
+   "examiner": [
+    "examiner",
+    "to look at, to examine"
+   ],
+   "évolutions": [
+    "une évolution",
+    "a change, a development"
+   ],
+   "possibles": [
+    "possible",
+    "possible"
+   ],
+   "vrai": [
+    "vrai / vraie",
+    "real, true"
+   ],
+   "avant": [
+    "avant",
+    "before; peu avant = shortly before"
+   ],
+   "sujet": [
+    "un sujet",
+    "a topic, a subject"
+   ],
+   "revenu": [
+    "revenir",
+    "to come back"
+   ],
+   "conseil": [
+    "le conseil municipal",
+    "the town council; un conseil = a piece of advice"
+   ],
+   "municipal": [
+    "municipal / municipale",
+    "of the town"
+   ],
+   "attendant": [
+    "en attendant",
+    "while waiting for"
+   ],
+   "suite": [
+    "la suite",
+    "what happens next"
+   ],
+   "réussi": [
+    "réussir",
+    "to achieve, to succeed"
+   ],
+   "quelque": [
+    "quelque chose",
+    "something"
+   ],
+   "chose": [
+    "quelque chose",
+    "something"
+   ],
+   "grâce": [
+    "grâce à",
+    "thanks to"
+   ],
+   "parle": [
+    "parler de",
+    "to talk about"
+   ],
+   "lecture": [
+    "la lecture",
+    "reading (a false friend: not a lecture)"
+   ],
+   "au-delà": [
+    "au-delà de",
+    "beyond"
+   ],
+   "delà": [
+    "au-delà de",
+    "beyond"
+   ]
+  },
+  "questions": [
+   [
+    "Quel est le sujet principal de cet article ?",
+    [
+     "L'ouverture d'une nouvelle médiathèque à Vertou.",
+     "Une règle qui offre un avantage aux meilleurs élèves.",
+     "La baisse des notes au brevet."
+    ],
+    1,
+    "L'abonnement gratuit est réservé aux jeunes « qui ont obtenu la mention “très bien” », et cette règle « fait débat »."
+   ],
+   [
+    "Combien paie normalement un adolescent de 14 ans pour s'abonner ?",
+    [
+     "Rien, c'est gratuit pour tous les collégiens.",
+     "Un euro par an.",
+     "Douze euros par an."
+    ],
+    2,
+    "« L'abonnement est gratuit jusqu'à 12 ans et (…) les adolescents paient 12 euros par an. »"
+   ],
+   [
+    "Que pensent les associations de bibliothécaires ?",
+    [
+     "Un service public ne doit pas servir à récompenser les plus forts.",
+     "Les bons élèves lisent trop peu.",
+     "L'abonnement devrait coûter plus cher."
+    ],
+    0,
+    "« Pour elles, un service public n'est pas une récompense que l'on donne aux plus forts. »"
+   ],
+   [
+    "Quel argument la mairie utilise-t-elle pour se défendre ?",
+    [
+     "Les deux collégiennes ont déjà un abonnement.",
+     "On peut profiter de la médiathèque même sans carte.",
+     "La pétition n'a pas eu de succès."
+    ],
+    1,
+    "« On peut y entrer sans carte, y lire sur place ou y utiliser un ordinateur sans rien dépenser. »"
+   ],
+   [
+    "Que peut-on dire de la position de la ville en décembre ?",
+    [
+     "Elle refuse toute discussion.",
+     "Elle a tout de suite rendu l'abonnement gratuit pour tous.",
+     "Elle garde sa règle, mais elle n'exclut pas un changement."
+    ],
+    2,
+    "« La ville n'a pas changé la règle ce jour-là, mais elle se dit prête à “examiner des évolutions possibles”. »"
+   ]
+  ],
+  "production": {
+   "type": "écrit",
+   "prompt": "Dans votre ville, l'abonnement à la piscine est maintenant gratuit, mais seulement pour les élèves qui ont de très bonnes notes. Vous écrivez au maire pour lui donner votre opinion, avec deux arguments et un exemple, et pour lui proposer une autre solution (environ 160 mots).",
+   "phrases": [
+    [
+     "Je me permets de vous écrire au sujet de …",
+     "I am writing to you about …"
+    ],
+    [
+     "Je comprends votre idée, mais …",
+     "I understand your idea, but …"
+    ],
+    [
+     "Il me semble injuste de …",
+     "It seems unfair to me to …"
+    ],
+    [
+     "Vous pourriez, par exemple, …",
+     "You could, for example, …"
+    ],
+    [
+     "Je vous remercie d'avance de votre réponse",
+     "Thank you in advance for your reply"
+    ]
+   ],
+   "model": "Monsieur le Maire,\n\nJe me permets de vous écrire au sujet de l'abonnement à la piscine, qui est maintenant gratuit pour les élèves qui ont de très bonnes notes. Je comprends votre idée, mais je ne suis pas d'accord avec cette règle.\n\nD'abord, il me semble injuste de récompenser toujours les mêmes jeunes. Ma nièce, par exemple, travaille plus dur que ses amies, mais elle a des difficultés en maths. Elle adore nager et elle n'aura pas d'abonnement gratuit. Ensuite, le sport est important pour la santé de tous. On se repose, on rencontre du monde et on se concentre mieux en classe quand on en fait souvent.\n\nVous pourriez, par exemple, proposer un abonnement moins cher à tous les jeunes de moins de 18 ans, ou une entrée gratuite le mercredi après-midi. Les familles dépenseraient moins, et la piscine aurait plus de visiteurs.\n\nJe serais heureux d'en discuter avec vous. Je vous remercie d'avance de votre réponse.\n\nVeuillez agréer, Monsieur le Maire, mes salutations distinguées.\n\nPaul Martin"
+  },
+  "enFr": [
+   [
+    "The subscription is free for students who have good marks.",
+    "L'abonnement est gratuit pour les élèves qui ont de bonnes notes."
+   ],
+   [
+    "We've been going there every Saturday since September.",
+    "Nous y allons tous les samedis depuis septembre."
+   ],
+   [
+    "It's cheaper than the cinema, and you can read there without spending anything.",
+    "C'est moins cher que le cinéma, et on peut y lire sans rien dépenser."
+   ],
+   [
+    "Two pupils started a petition that nearly 10,000 people have signed.",
+    "Deux élèves ont lancé une pétition que près de 10 000 personnes ont signée."
+   ]
+  ],
+  "grammar": [
+   {
+    "title": "qui, que, dont: who, which, whose",
+    "quote": "aux jeunes ==qui== ont obtenu la mention · une récompense ==que== l'on donne · une pétition en ligne ==dont== le message est clair",
+    "body": "qui is the subject, so a verb follows it: les jeunes qui lisent. que is the object, so a new subject follows it: le livre que je lis. dont replaces de + noun: whose, or of/about which with verbs like parler de and avoir besoin de. The l' in que l'on is only there for the sound.",
+    "point": "relatifs-simples",
+    "drills": [
+     [
+      "Le voisin ___ habite au-dessus joue du piano le soir.",
+      "qui",
+      "who (subject)"
+     ],
+     [
+      "Les gants ___ tu m'as offerts sont très chauds.",
+      "que",
+      "which (object)"
+     ],
+     [
+      "J'ai un ami ___ le frère est pompier.",
+      "dont",
+      "whose"
+     ]
+    ]
+   },
+   {
+    "title": "y and en: there, about it",
+    "quote": "on peut ==y== entrer sans carte · le maire a rencontré les deux jeunes filles pour ==en== discuter",
+    "body": "y replaces à, dans, chez or sur + a place or thing: entrer dans la médiathèque → y entrer. en replaces de + a thing: discuter de la règle → en discuter. With an infinitive, both go just before it: on peut y lire, je veux en parler.",
+    "point": "y-en",
+    "drills": [
+     [
+      "La boulangerie est encore ouverte : je vais ___ acheter du pain.",
+      "y",
+      "there"
+     ],
+     [
+      "Ce voyage a l'air super ! Tu peux nous ___ parler ?",
+      "en",
+      "about it (parler de)"
+     ],
+     [
+      "Mon rendez-vous chez le dentiste ? J'___ vais demain.",
+      "y",
+      "there"
+     ]
+    ]
+   },
+   {
+    "title": "plus, moins, autant: comparing",
+    "quote": "un jeune (…) a ==autant besoin de livres qu'==un bon élève · le prix est même ==deux fois plus bas==",
+    "body": "With an adjective: plus / moins / aussi + adjective + que. With a noun or a verb, aussi becomes autant: autant de livres que, il lit autant que moi. For the superlative, add le, la or les: les plus forts. To say twice as low, French says deux fois plus bas.",
+    "point": "comparatif",
+    "drills": [
+     [
+      "Le bus est ___ rapide que le train : les deux mettent une heure.",
+      "aussi",
+      "as (same speed)"
+     ],
+     [
+      "J'ai ___ de travail que toi : huit dossiers chacun !",
+      "autant",
+      "as much"
+     ],
+     [
+      "C'est la ville la ___ chère du pays : tous les loyers y sont énormes.",
+      "plus",
+      "most"
+     ]
+    ]
+   },
+   {
+    "title": "depuis, plus tard, à partir de: placing events in time",
+    "quote": "==Depuis== septembre, la mairie offre l'abonnement · un mois ==plus tard== · ==à partir de== la troisième carte",
+    "body": "depuis + present tense is for something that began in the past and is still going on: English says has been offering, French says offre. plus tard counts forward from a past event (a month later), while il y a counts back from now (a month ago). à partir de gives a starting point, in time or in numbers.",
+    "point": "temps",
+    "drills": [
+     [
+      "Nous ___ dans cet appartement depuis trois ans, et nous y sommes très bien.",
+      "habitons / vivons",
+      "habiter: we have been living"
+     ],
+     [
+      "J'ai commencé le français ___ deux ans.",
+      "il y a",
+      "ago"
+     ],
+     [
+      "Le magasin sera ouvert ___ lundi prochain.",
+      "à partir de / dès",
+      "from … onwards"
+     ]
+    ]
+   }
+  ]
+ }
+}
