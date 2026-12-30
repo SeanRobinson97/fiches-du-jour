@@ -1,0 +1,898 @@
+{
+ "date": "2026-12-30",
+ "format": 2,
+ "lecture": {
+  "source": {
+   "headline": "Photo : la polémique arbitrale enfle en Premier League. Haaland méritait-il d'être expulsé face à Everton ?",
+   "outlet": "GOAL",
+   "date": "2026-12-29",
+   "url": "https://fr.news.yahoo.com/sport/photo-pol%C3%A9mique-arbitrale-enfle-premier-213008375.html"
+  },
+  "title": "Le coude de Haaland : fallait-il sortir le carton rouge ?",
+  "topic": "football",
+  "level": "B2",
+  "paragraphs": [
+   "Mardi 29 décembre, Everton et Manchester City se sont quittés sur un score de zéro à zéro, {lors de|lors} la dix-huitième journée de Premier League. Pourtant, ce n'est pas l'absence de buts qui fait débat, mais un geste d'Erling Haaland.",
+   "La scène se passe à la 35e minute. En disputant un ballon, l'attaquant norvégien touche du coude le visage de James Tarkowski, le capitaine d'Everton. Celui-ci s'effondre et doit quitter le terrain environ deux minutes pour {se faire soigner|soigner}. Ses coéquipiers {réclament|reclamer} un carton rouge, mais l'arbitre, Chris Kavanagh, n'en sort aucun, pas même un jaune. L'assistance vidéo, à laquelle tout le monde pense dans un cas pareil, n'intervient pas non plus : le geste n'a pas été jugé {volontaire|volontaire}.",
+   "Cette décision {se défend|defendre}. D'abord, un attaquant se sert de ses bras pour {garder l'équilibre|equilibre}, et tous les contacts ne sont pas des agressions. Sur son site, Manchester City parle d'ailleurs d'un coup « accidentel ». Ensuite, la vidéo n'est pas là pour rejouer le match : elle ne doit corriger que les erreurs évidentes. Si l'on avait revu chaque duel à l'écran, la soirée aurait été interminable.",
+   "{À l'inverse|inverse}, on peut {douter que|douter} l'intention soit le bon critère. Bien qu'un geste soit involontaire, il peut {mettre en danger|danger} un adversaire, et le règlement permet de punir un joueur imprudent. Tarkowski, lui, {a laissé entendre|entendre} à la télévision que, s'il avait fait la même chose, il aurait été expulsé. Certains en concluront que les vedettes sont mieux protégées que les défenseurs. Le capitaine n'en a pourtant pas fait un drame : face à un joueur aussi fort et rapide, a-t-il expliqué, il faut simplement {se battre|battre}.",
+   "En fin de match, les rôles se sont inversés. Le maillot déchiré après un duel, Haaland a réclamé un penalty, {en vain|vain}. Au classement, City n'est plus qu'à trois points d'Arsenal, mais avec un match de plus.",
+   "Reste une question sur laquelle les supporters ne seront sans doute jamais {d'accord|accord} : faut-il davantage de vidéo ? Je ne crois pas que la technologie puisse tout régler, car c'est toujours un être humain qui interprète l'image. En revanche, les arbitres pourraient expliquer leurs choix après chaque match, pour que le public les comprenne, même s'il n'est pas {convaincu|convaincu}."
+  ],
+  "vocab": {
+   "lors": [
+    "lors de",
+    "preposition",
+    "during, at the time of",
+    "More formal than pendant; used with an event: lors de la réunion."
+   ],
+   "soigner": [
+    "se faire soigner",
+    "expression",
+    "to get treated, to receive medical care",
+    "se faire + infinitive = to have something done to you: se faire couper les cheveux = to get your hair cut."
+   ],
+   "reclamer": [
+    "réclamer quelque chose",
+    "verb; here réclament, a réclamé",
+    "to demand, to call for something",
+    "Stronger than demander. No preposition: réclamer un remboursement."
+   ],
+   "volontaire": [
+    "volontaire",
+    "adjective",
+    "deliberate, intentional",
+    "Opposite: involontaire. un / une volontaire = a volunteer."
+   ],
+   "defendre": [
+    "se défendre",
+    "verb; here se défend",
+    "to be defensible; to defend oneself",
+    "For an idea or a choice: ça se défend = you can make a case for it."
+   ],
+   "equilibre": [
+    "garder l'équilibre",
+    "expression",
+    "to keep one's balance",
+    "perdre l'équilibre = to lose one's balance. l'équilibre is masculine."
+   ],
+   "inverse": [
+    "à l'inverse",
+    "expression",
+    "conversely, on the other hand",
+    "Introduces the opposite point of view. l'inverse = the opposite."
+   ],
+   "douter": [
+    "douter que + subjonctif",
+    "verb",
+    "to doubt that",
+    "Take care: se douter que = to suspect that, and it takes the indicative."
+   ],
+   "danger": [
+    "mettre en danger",
+    "expression",
+    "to put at risk, to endanger",
+    "être en danger = to be in danger."
+   ],
+   "entendre": [
+    "laisser entendre que",
+    "expression; here a laissé entendre",
+    "to imply that, to hint that",
+    "Useful when someone doesn't say something directly."
+   ],
+   "battre": [
+    "se battre",
+    "verb",
+    "to fight, to battle",
+    "se battre pour ses droits = to fight for your rights. battre quelqu'un = to beat someone."
+   ],
+   "vain": [
+    "en vain",
+    "expression",
+    "in vain, without success",
+    "J'ai cherché mes clés, en vain."
+   ],
+   "accord": [
+    "être d'accord sur",
+    "expression; here seront d'accord, with sur laquelle earlier in the sentence",
+    "to agree on",
+    "être d'accord avec quelqu'un = to agree with someone."
+   ],
+   "convaincu": [
+    "être convaincu(e) de",
+    "adjective, from convaincre",
+    "to be convinced of",
+    "convaincre quelqu'un de faire quelque chose = to persuade someone to do something."
+   ]
+  },
+  "gloss": {
+   "décembre": [
+    "décembre",
+    "December"
+   ],
+   "sont": [
+    "être",
+    "to be"
+   ],
+   "quittés": [
+    "se quitter",
+    "to part; here, to finish level"
+   ],
+   "score": [
+    "le score",
+    "the score"
+   ],
+   "zéro": [
+    "zéro",
+    "zero, nil"
+   ],
+   "dix-huitième": [
+    "dix-huitième",
+    "eighteenth"
+   ],
+   "journée": [
+    "une journée",
+    "a day"
+   ],
+   "absence": [
+    "une absence",
+    "an absence, a lack"
+   ],
+   "buts": [
+    "un but",
+    "a goal"
+   ],
+   "fait": [
+    "faire",
+    "to do, to make; fait débat = is controversial"
+   ],
+   "débat": [
+    "un débat",
+    "a debate; faire débat = to be controversial"
+   ],
+   "mais": [
+    "mais",
+    "but"
+   ],
+   "geste": [
+    "un geste",
+    "a gesture, an action"
+   ],
+   "scène": [
+    "une scène",
+    "a scene; here, the incident"
+   ],
+   "passe": [
+    "se passer",
+    "to happen, to take place"
+   ],
+   "minute": [
+    "une minute",
+    "a minute"
+   ],
+   "disputant": [
+    "disputer un ballon",
+    "to challenge for a ball"
+   ],
+   "ballon": [
+    "un ballon",
+    "a ball"
+   ],
+   "attaquant": [
+    "un attaquant",
+    "a striker, a forward"
+   ],
+   "norvégien": [
+    "norvégien / norvégienne",
+    "Norwegian"
+   ],
+   "touche": [
+    "toucher",
+    "to touch, to hit"
+   ],
+   "coude": [
+    "un coude",
+    "an elbow"
+   ],
+   "visage": [
+    "un visage",
+    "a face"
+   ],
+   "capitaine": [
+    "un capitaine",
+    "a captain"
+   ],
+   "effondre": [
+    "s'effondrer",
+    "to collapse"
+   ],
+   "doit": [
+    "devoir",
+    "must, should"
+   ],
+   "quitter": [
+    "quitter",
+    "to leave"
+   ],
+   "terrain": [
+    "un terrain",
+    "a pitch"
+   ],
+   "environ": [
+    "environ",
+    "about, roughly"
+   ],
+   "deux": [
+    "deux",
+    "two"
+   ],
+   "minutes": [
+    "une minute",
+    "a minute"
+   ],
+   "pour": [
+    "pour",
+    "for; pour + infinitive = in order to"
+   ],
+   "coéquipiers": [
+    "un coéquipier / une coéquipière",
+    "a teammate"
+   ],
+   "carton": [
+    "un carton",
+    "a card; carton rouge = red card"
+   ],
+   "rouge": [
+    "rouge",
+    "red"
+   ],
+   "arbitre": [
+    "un arbitre",
+    "a referee"
+   ],
+   "sort": [
+    "sortir un carton",
+    "to show a card"
+   ],
+   "aucun": [
+    "aucun / aucune",
+    "no, not one"
+   ],
+   "même": [
+    "même",
+    "same; before a noun or number: even"
+   ],
+   "jaune": [
+    "jaune",
+    "yellow"
+   ],
+   "assistance": [
+    "l'assistance vidéo (f.)",
+    "the video assistant, VAR"
+   ],
+   "vidéo": [
+    "une vidéo",
+    "a video; here, video refereeing"
+   ],
+   "laquelle": [
+    "lequel / laquelle",
+    "which (after a preposition)"
+   ],
+   "tout": [
+    "tout",
+    "everything; tout le monde = everyone"
+   ],
+   "monde": [
+    "le monde",
+    "the world"
+   ],
+   "pense": [
+    "penser à",
+    "to think of"
+   ],
+   "dans": [
+    "dans",
+    "in"
+   ],
+   "cas": [
+    "un cas",
+    "a case"
+   ],
+   "pareil": [
+    "pareil / pareille",
+    "similar; un cas pareil = a case like this"
+   ],
+   "intervient": [
+    "intervenir",
+    "to step in"
+   ],
+   "non": [
+    "non plus",
+    "either, neither"
+   ],
+   "plus": [
+    "ne … plus que",
+    "now only; mais un match de plus = one more match"
+   ],
+   "jugé": [
+    "juger",
+    "to judge, to consider"
+   ],
+   "décision": [
+    "une décision",
+    "a decision"
+   ],
+   "abord": [
+    "d'abord",
+    "first"
+   ],
+   "sert": [
+    "se servir de",
+    "to use"
+   ],
+   "ses": [
+    "son / sa / ses",
+    "his, her, its"
+   ],
+   "bras": [
+    "un bras",
+    "an arm"
+   ],
+   "tous": [
+    "tout / tous",
+    "all"
+   ],
+   "contacts": [
+    "un contact",
+    "contact, a collision"
+   ],
+   "agressions": [
+    "une agression",
+    "an assault"
+   ],
+   "son": [
+    "son / sa / ses",
+    "his, her, its"
+   ],
+   "site": [
+    "un site",
+    "a website"
+   ],
+   "parle": [
+    "parler de",
+    "to talk about"
+   ],
+   "ailleurs": [
+    "d'ailleurs",
+    "incidentally, what's more (ailleurs = elsewhere)"
+   ],
+   "coup": [
+    "un coup",
+    "a blow, a hit"
+   ],
+   "accidentel": [
+    "accidentel / accidentelle",
+    "accidental"
+   ],
+   "rejouer": [
+    "rejouer",
+    "to replay"
+   ],
+   "match": [
+    "un match",
+    "a match"
+   ],
+   "elle": [
+    "elle",
+    "it, she"
+   ],
+   "corriger": [
+    "corriger",
+    "to correct"
+   ],
+   "erreurs": [
+    "une erreur",
+    "a mistake"
+   ],
+   "évidentes": [
+    "évident / évidente",
+    "obvious, clear"
+   ],
+   "avait": [
+    "avoir",
+    "to have"
+   ],
+   "revu": [
+    "revoir",
+    "to watch again, to review"
+   ],
+   "chaque": [
+    "chaque",
+    "each, every"
+   ],
+   "duel": [
+    "un duel",
+    "a one-on-one challenge"
+   ],
+   "écran": [
+    "un écran",
+    "a screen"
+   ],
+   "soirée": [
+    "une soirée",
+    "an evening"
+   ],
+   "aurait": [
+    "avoir",
+    "to have (conditional)"
+   ],
+   "interminable": [
+    "interminable",
+    "endless"
+   ],
+   "peut": [
+    "pouvoir",
+    "can"
+   ],
+   "intention": [
+    "une intention",
+    "an intention"
+   ],
+   "soit": [
+    "être",
+    "to be (subjunctive)"
+   ],
+   "bon": [
+    "bon / bonne",
+    "good"
+   ],
+   "critère": [
+    "un critère",
+    "a criterion, a deciding factor"
+   ],
+   "involontaire": [
+    "involontaire",
+    "unintentional"
+   ],
+   "adversaire": [
+    "un adversaire",
+    "an opponent"
+   ],
+   "règlement": [
+    "un règlement",
+    "the rules, the laws of the game"
+   ],
+   "permet": [
+    "permettre de",
+    "to allow"
+   ],
+   "punir": [
+    "punir",
+    "to punish"
+   ],
+   "joueur": [
+    "un joueur / une joueuse",
+    "a player"
+   ],
+   "imprudent": [
+    "imprudent / imprudente",
+    "careless, reckless"
+   ],
+   "lui": [
+    "lui",
+    "him; here, \"Tarkowski, for his part\""
+   ],
+   "télévision": [
+    "la télévision",
+    "television"
+   ],
+   "chose": [
+    "une chose",
+    "a thing; la même chose = the same thing"
+   ],
+   "expulsé": [
+    "expulser",
+    "to send off"
+   ],
+   "concluront": [
+    "conclure",
+    "to conclude (here, future)"
+   ],
+   "vedettes": [
+    "une vedette",
+    "a star"
+   ],
+   "mieux": [
+    "mieux",
+    "better"
+   ],
+   "protégées": [
+    "protégé / protégée",
+    "protected"
+   ],
+   "défenseurs": [
+    "un défenseur",
+    "a defender"
+   ],
+   "pourtant": [
+    "pourtant",
+    "and yet, however"
+   ],
+   "drame": [
+    "un drame",
+    "a tragedy; en faire un drame = to make a big fuss about it"
+   ],
+   "face": [
+    "face à",
+    "against, faced with"
+   ],
+   "aussi": [
+    "aussi",
+    "also; before an adjective: so, such a"
+   ],
+   "fort": [
+    "fort / forte",
+    "strong"
+   ],
+   "rapide": [
+    "rapide",
+    "fast"
+   ],
+   "a-t-il": [
+    "avoir",
+    "a-t-il expliqué = he explained (inversion in reported speech)"
+   ],
+   "expliqué": [
+    "expliquer",
+    "to explain"
+   ],
+   "faut": [
+    "falloir",
+    "to be necessary; faut-il … ? = do you have to … ?"
+   ],
+   "simplement": [
+    "simplement",
+    "simply, only"
+   ],
+   "fin": [
+    "la fin",
+    "the end"
+   ],
+   "rôles": [
+    "un rôle",
+    "a role"
+   ],
+   "inversés": [
+    "s'inverser",
+    "to be reversed"
+   ],
+   "maillot": [
+    "un maillot",
+    "a shirt, a jersey"
+   ],
+   "déchiré": [
+    "déchirer",
+    "to tear"
+   ],
+   "après": [
+    "après",
+    "after"
+   ],
+   "réclamé": [
+    "réclamer",
+    "to demand, to call for"
+   ],
+   "penalty": [
+    "un penalty",
+    "a penalty"
+   ],
+   "classement": [
+    "le classement",
+    "the table, the standings"
+   ],
+   "trois": [
+    "trois",
+    "three"
+   ],
+   "points": [
+    "un point",
+    "a point"
+   ],
+   "avec": [
+    "avec",
+    "with"
+   ],
+   "question": [
+    "une question",
+    "a question"
+   ],
+   "supporters": [
+    "un supporter",
+    "a fan"
+   ],
+   "seront": [
+    "être",
+    "to be (here, future)"
+   ],
+   "sans": [
+    "sans",
+    "without; sans doute = probably"
+   ],
+   "doute": [
+    "sans doute",
+    "probably (literally: without doubt)"
+   ],
+   "jamais": [
+    "ne … jamais",
+    "never"
+   ],
+   "faut-il": [
+    "falloir",
+    "to be necessary; faut-il … ? = do we need … ?"
+   ],
+   "davantage": [
+    "davantage de",
+    "more"
+   ],
+   "crois": [
+    "croire",
+    "to believe"
+   ],
+   "technologie": [
+    "une technologie",
+    "a technology"
+   ],
+   "puisse": [
+    "pouvoir",
+    "can (subjunctive)"
+   ],
+   "régler": [
+    "régler un problème",
+    "to solve, to sort out a problem"
+   ],
+   "toujours": [
+    "toujours",
+    "always"
+   ],
+   "être": [
+    "un être humain",
+    "a human being"
+   ],
+   "humain": [
+    "humain / humaine",
+    "human"
+   ],
+   "interprète": [
+    "interpréter",
+    "to interpret"
+   ],
+   "image": [
+    "une image",
+    "an image; here, the footage"
+   ],
+   "revanche": [
+    "en revanche",
+    "on the other hand"
+   ],
+   "arbitres": [
+    "un arbitre",
+    "a referee"
+   ],
+   "pourraient": [
+    "pouvoir",
+    "could (conditional)"
+   ],
+   "expliquer": [
+    "expliquer",
+    "to explain"
+   ],
+   "leurs": [
+    "leur / leurs",
+    "their"
+   ],
+   "choix": [
+    "le choix",
+    "the choice"
+   ],
+   "public": [
+    "le public",
+    "the audience, the fans"
+   ],
+   "comprenne": [
+    "comprendre",
+    "to understand (subjunctive)"
+   ]
+  },
+  "questions": [
+   [
+    "Quel est le sujet principal de ce texte ?",
+    [
+     "La mauvaise saison d'Everton",
+     "Une décision d'arbitrage qui divise",
+     "La carrière d'Erling Haaland"
+    ],
+    1,
+    "« Ce n'est pas l'absence de buts qui fait débat, mais un geste d'Erling Haaland. » Le texte compare ensuite les arguments pour et contre la décision."
+   ],
+   [
+    "Pourquoi l'assistance vidéo n'est-elle pas intervenue ?",
+    [
+     "Parce que le geste n'a pas été considéré comme intentionnel",
+     "Parce que l'arbitre avait déjà sorti un carton jaune",
+     "Parce que Tarkowski avait repris le match"
+    ],
+    0,
+    "« Le geste n'a pas été jugé volontaire. » L'arbitre n'a sorti aucun carton, « pas même un jaune »."
+   ],
+   [
+    "Qu'est-ce que Tarkowski a laissé entendre à la télévision ?",
+    [
+     "Qu'il avait fait semblant d'avoir mal",
+     "Que Haaland devait lui demander pardon",
+     "Que l'arbitre aurait été plus sévère avec lui"
+    ],
+    2,
+    "« S'il avait fait la même chose, il aurait été expulsé » : pour le même geste, il aurait reçu un carton rouge."
+   ],
+   [
+    "Quel argument peut-on utiliser contre la décision de l'arbitre ?",
+    [
+     "Un geste involontaire peut quand même être dangereux.",
+     "La vidéo doit revoir chaque duel du match.",
+     "Les attaquants n'ont pas besoin de leurs bras."
+    ],
+    0,
+    "« Bien qu'un geste soit involontaire, il peut mettre en danger un adversaire. »"
+   ],
+   [
+    "Que pense l'auteur de la vidéo ?",
+    [
+     "Elle devrait remplacer les arbitres.",
+     "Il faudrait la supprimer.",
+     "Elle a des limites, et les arbitres devraient mieux expliquer leurs décisions."
+    ],
+    2,
+    "« Je ne crois pas que la technologie puisse tout régler » ; « les arbitres pourraient expliquer leurs choix »."
+   ]
+  ],
+  "production": {
+   "type": "oral",
+   "prompt": "Au football comme dans la vie quotidienne, on demande de plus en plus à la technologie de nous aider à prendre des décisions. Peut-on lui faire confiance pour être juste ? Présentez le problème, défendez votre point de vue avec des arguments et des exemples, puis concluez (environ 3 minutes).",
+   "phrases": [
+    [
+     "La question qui se pose est de savoir si …",
+     "The question is whether …"
+    ],
+    [
+     "Certes, … Il n'en reste pas moins que …",
+     "Admittedly, … The fact remains that …"
+    ],
+    [
+     "Je doute que + subjonctif",
+     "I doubt that …"
+    ],
+    [
+     "À l'inverse, on pourrait dire que …",
+     "Conversely, you could say that …"
+    ],
+    [
+     "Tout bien réfléchi, …",
+     "All things considered, …"
+    ]
+   ],
+   "model": "Mardi dernier, un arbitre anglais n'a pas sorti de carton après un coup de coude, et la vidéo n'est pas intervenue. Pourtant, on nous avait promis que la technologie rendrait le sport plus juste. La question qui se pose est donc de savoir si l'on peut lui faire confiance.\n\nCertes, la technologie a de vrais avantages. Elle ne se fatigue pas et elle voit des détails qui nous échappent. Au tennis, par exemple, une machine peut dire si la balle est sortie. Dans la vie quotidienne, c'est pareil : grâce à mon téléphone, je choisis le trajet le plus rapide sans me tromper.\n\nIl n'en reste pas moins que toutes les décisions ne se ressemblent pas. Dire si une balle est sortie, c'est un fait ; dire si un geste est volontaire, c'est un jugement. Je doute qu'une machine puisse comprendre une intention. Prenons aussi l'exemple du travail : si un logiciel refuse votre candidature, à qui pouvez-vous demander une explication ?\n\nÀ l'inverse, on pourrait dire que les humains se trompent souvent et qu'ils ont leurs préférences. C'est vrai, mais un être humain peut écouter, expliquer son choix et reconnaître son erreur.\n\nTout bien réfléchi, je pense que la technologie doit nous aider, mais pas décider à notre place. Il faudrait que chaque décision importante soit prise, ou au moins vérifiée, par une personne. Et pour que les gens l'acceptent, il faudrait surtout la leur expliquer. Je vous remercie de votre attention."
+  },
+  "enFr": [
+   [
+    "He demanded a refund, in vain.",
+    "Il a réclamé un remboursement, en vain."
+   ],
+   [
+    "She implied that she would cancel her subscription.",
+    "Elle a laissé entendre qu'elle annulerait son abonnement."
+   ],
+   [
+    "I doubt that this solution can solve the problem.",
+    "Je doute que cette solution puisse régler le problème."
+   ],
+   [
+    "If I had kept my balance, I wouldn't have fallen.",
+    "Si j'avais gardé l'équilibre, je ne serais pas tombé(e)."
+   ]
+  ],
+  "grammar": [
+   {
+    "title": "Si + plus-que-parfait: if that had happened …",
+    "quote": "==Si l'on avait revu== chaque duel à l'écran, la soirée ==aurait été== interminable",
+    "body": "To imagine a different past, use si + plus-que-parfait, then the past conditional: si on avait revu …, la soirée aurait été …. Never put the conditional straight after si. Tarkowski's hint works the same way: s'il avait fait la même chose, il aurait été expulsé. The l' in si l'on is only there for style.",
+    "point": "si-passe",
+    "drills": [
+     [
+      "Si j'___ mes gants, je n'aurais pas eu froid.",
+      "avais mis",
+      "mettre"
+     ],
+     [
+      "Si tu avais travaillé plus dur, tu ___ ton examen.",
+      "aurais réussi",
+      "réussir"
+     ],
+     [
+      "Si nous étions partis plus tôt, nous ___ le train.",
+      "n'aurions pas raté",
+      "ne pas rater"
+     ]
+    ]
+   },
+   {
+    "title": "Subjunctive after doubt and je ne crois pas que",
+    "quote": "==Je ne crois pas que== la technologie ==puisse== tout régler",
+    "body": "Je crois que and je pense que take the indicative, because you present the idea as true. In the negative (je ne crois pas que, je ne pense pas que) and after douter que, use the subjunctive: que la technologie puisse, que l'intention soit le bon critère. Feelings work the same way: je suis content que tu sois là.",
+    "point": "subjonctif-opinion",
+    "drills": [
+     [
+      "Je doute que le train ___ à l'heure ce matin.",
+      "soit",
+      "être"
+     ],
+     [
+      "Je ne pense pas que Paul ___ raison.",
+      "ait",
+      "avoir"
+     ],
+     [
+      "Je suis contente que tu ___ venir samedi.",
+      "puisses",
+      "pouvoir"
+     ]
+    ]
+   },
+   {
+    "title": "Bien que, pour que, avant que + subjunctive",
+    "quote": "==Bien qu'==un geste ==soit== involontaire, il peut mettre en danger un adversaire",
+    "body": "Bien que (although), pour que (so that) and avant que (before) are always followed by the subjunctive. The text also has pour que le public les comprenne. But même si (even if) takes the indicative: même s'il n'est pas convaincu. If both verbs have the same subject, use pour + infinitive: je travaille pour réussir.",
+    "point": "subjonctif-conjonctions",
+    "drills": [
+     [
+      "Bien qu'il ___ très froid, elle est sortie sans gants.",
+      "fasse",
+      "faire"
+     ],
+     [
+      "Parle plus lentement pour que je te ___.",
+      "comprenne",
+      "comprendre"
+     ],
+     [
+      "Range ta chambre avant que tes grands-parents ___.",
+      "arrivent",
+      "arriver"
+     ]
+    ]
+   },
+   {
+    "title": "Lequel, laquelle, auquel after a preposition",
+    "quote": "L'assistance vidéo, ==à laquelle== tout le monde pense · une question ==sur laquelle== les supporters ne seront sans doute jamais d'accord",
+    "body": "After a preposition, use lequel, laquelle, lesquels or lesquelles for a thing, and make it agree with the noun: une question sur laquelle, un sujet sur lequel. The preposition comes from the verb: penser à, être d'accord sur. With à, the forms join up except in the feminine singular: auquel, à laquelle, auxquels, auxquelles.",
+    "point": "relatifs-composes",
+    "drills": [
+     [
+      "La chaise sur ___ tu es assis est cassée.",
+      "laquelle",
+      "which (f. sing.)"
+     ],
+     [
+      "Le concert ___ nous avons assisté était magnifique.",
+      "auquel",
+      "à + which (assister à)"
+     ],
+     [
+      "Voici les outils avec ___ mon père répare son vélo.",
+      "lesquels",
+      "which (m. pl.)"
+     ]
+    ]
+   }
+  ]
+ }
+}
