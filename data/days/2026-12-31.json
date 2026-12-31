@@ -1,0 +1,867 @@
+{
+  "date": "2026-12-31",
+  "format": 2,
+  "lecture": {
+    "source": {
+      "headline": "« Ça les libère de la charge administrative » : l'arrivée de l'IA pendant les consultations médicales au CHU de Poitiers, une première en France",
+      "outlet": "France 3 Nouvelle-Aquitaine",
+      "date": "2026-12-25",
+      "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/vienne/poitiers/ca-les-libere-de-la-charge-administrative-l-arrivee-de-l-ia-pendant-les-consultations-medicales-au-chu-de-poitiers-une-premiere-en-france-3470873.html"
+    },
+    "title": "À l'hôpital, une IA prend des notes pour le médecin",
+    "topic": "ia",
+    "level": "B1",
+    "paragraphs": [
+      "Chez le médecin, vous parlez, mais il regarde son écran : il {prend des notes|notes}. Au CHU de Poitiers, un grand hôpital universitaire, cette scène pourrait devenir plus rare. Depuis septembre, un outil d'intelligence artificielle écoute la consultation et rédige {le compte rendu|compterendu} à la place du médecin. Selon l'hôpital, c'est une première pour un CHU en France.",
+      "Comment ça marche ? Pendant que le patient explique ses problèmes, la machine transforme la conversation en texte. Elle ne garde que les informations utiles pour les soins : si vous parlez aussi de vos vacances, cela ne devrait pas {figurer|figurer} dans le document. Ensuite, le médecin doit tout {relire|relire}. C'est lui qui corrige, qui signe et qui reste {responsable|responsable} du texte. Selon les premiers chiffres, seulement 3 % des comptes rendus auraient besoin d'une correction.",
+      "Les médecins {passent beaucoup de temps à|passer} écrire : en moyenne, {les tâches|tache} administratives prennent 40 % de leur temps de travail. Dans le service d'endocrinologie, il y avait beaucoup de {retard|retard}, et certains patients devaient attendre trois ou quatre semaines avant de recevoir leur document. Aujourd'hui, ils {repartent|repartir} souvent avec le compte rendu à la main. Les médecins, eux, peuvent mieux {se concentrer sur|concentrer} leurs patients. Thomas Systchenko, qui {soigne|soigner} les maladies du sang, explique qu'il regarde beaucoup moins son écran.",
+      "Tout n'a pas été simple. Les médecins ont d'abord dû faire un choix : les cinq outils qu'ils ont testés ont été comparés pendant plus d'un an. Ensuite, avec un micro ordinaire, le système marchait moins bien. L'hôpital doit donc acheter {du matériel|materiel} spécial. {Quant à|quant} {la vie privée|vieprivee}, l'entreprise française qui a créé l'outil promet de ne {conserver|conserver} ni la voix du patient ni celle du médecin.",
+      "Pour le moment, quatre services seulement utilisent cet assistant. D'ici la fin de 2027, les 1 000 médecins de l'hôpital devraient pouvoir s'en servir. Une étude américaine invite toutefois à rester prudent : l'outil n'y a réduit le temps d'écriture que de 9,5 %. La machine ne fera donc pas disparaître tout le travail administratif. Mais si elle {permet au médecin de|permettre} {lever les yeux|lever}, beaucoup de patients diront sans doute merci."
+    ],
+    "vocab": {
+      "notes": [
+        "prendre des notes",
+        "expression; here il prend des notes",
+        "to take notes",
+        "prendre note de quelque chose = to make a note of something."
+      ],
+      "compterendu": [
+        "un compte rendu",
+        "n.m.; plural des comptes rendus",
+        "a report, a written summary",
+        "le compte rendu d'une réunion = the minutes of a meeting."
+      ],
+      "figurer": [
+        "figurer dans",
+        "verb",
+        "to appear in, to be included in",
+        "Mon nom ne figure pas sur la liste = My name isn't on the list."
+      ],
+      "relire": [
+        "relire",
+        "verb",
+        "to read again, to check a text",
+        "Useful in an exam: relisez votre texte avant de le rendre."
+      ],
+      "responsable": [
+        "être responsable de",
+        "expression; here reste responsable du texte",
+        "to be responsible for",
+        "As a noun, un / une responsable = a person in charge."
+      ],
+      "passer": [
+        "passer du temps à + infinitif",
+        "expression; here passent beaucoup de temps à",
+        "to spend time doing",
+        "J'ai passé la soirée à lire. For money, use dépenser."
+      ],
+      "tache": [
+        "une tâche",
+        "n.f.",
+        "a task",
+        "With the accent: une tâche = a task. Without it, une tache = a stain."
+      ],
+      "retard": [
+        "du retard",
+        "n.m.",
+        "a delay, a backlog",
+        "avoir du retard = to be behind, to be delayed; être en retard = to be late."
+      ],
+      "repartir": [
+        "repartir",
+        "verb; here ils repartent",
+        "to leave again, to go away again",
+        "Takes être: elle est repartie à midi."
+      ],
+      "concentrer": [
+        "se concentrer sur",
+        "verb",
+        "to concentrate on",
+        "J'ai du mal à me concentrer = I find it hard to concentrate."
+      ],
+      "soigner": [
+        "soigner",
+        "verb; here soigne",
+        "to treat, to look after (medically)",
+        "les soins = medical care; un soignant = a care worker."
+      ],
+      "materiel": [
+        "du matériel",
+        "n.m., singular",
+        "equipment",
+        "Always singular for equipment in general: du matériel de sport = sports equipment."
+      ],
+      "quant": [
+        "quant à",
+        "preposition",
+        "as for, regarding",
+        "quant à moi = as for me. Quant au prix, il n'a pas changé. Not the same word as quand."
+      ],
+      "vieprivee": [
+        "la vie privée",
+        "n.f.",
+        "privacy, private life",
+        "respecter la vie privée de quelqu'un = to respect someone's privacy."
+      ],
+      "conserver": [
+        "conserver",
+        "verb",
+        "to keep, to store",
+        "À conserver au frais = keep refrigerated."
+      ],
+      "permettre": [
+        "permettre à quelqu'un de + infinitif",
+        "verb; here permet au médecin de",
+        "to allow someone to",
+        "Ce travail me permet de voyager. Past participle: permis."
+      ],
+      "lever": [
+        "lever les yeux",
+        "expression",
+        "to look up",
+        "The opposite is baisser les yeux = to look down."
+      ]
+    },
+    "gloss": {
+      "chez": [
+        "chez",
+        "at, to (someone's place)"
+      ],
+      "médecin": [
+        "un médecin",
+        "a doctor"
+      ],
+      "médecins": [
+        "un médecin",
+        "a doctor"
+      ],
+      "parlez": [
+        "parler",
+        "to talk"
+      ],
+      "regarde": [
+        "regarder",
+        "to look at"
+      ],
+      "écran": [
+        "un écran",
+        "a screen"
+      ],
+      "grand": [
+        "grand / grande",
+        "big"
+      ],
+      "hôpital": [
+        "un hôpital",
+        "a hospital"
+      ],
+      "universitaire": [
+        "universitaire",
+        "university (adjective)"
+      ],
+      "cette": [
+        "ce / cette",
+        "this, that"
+      ],
+      "scène": [
+        "une scène",
+        "a scene"
+      ],
+      "pourrait": [
+        "pouvoir",
+        "to be able to; conditional: could, might"
+      ],
+      "devenir": [
+        "devenir",
+        "to become"
+      ],
+      "rare": [
+        "rare",
+        "rare, uncommon"
+      ],
+      "depuis": [
+        "depuis",
+        "since, for"
+      ],
+      "septembre": [
+        "septembre",
+        "September"
+      ],
+      "outil": [
+        "un outil",
+        "a tool"
+      ],
+      "outils": [
+        "un outil",
+        "a tool"
+      ],
+      "intelligence": [
+        "l'intelligence artificielle (f.)",
+        "artificial intelligence"
+      ],
+      "artificielle": [
+        "artificiel / artificielle",
+        "artificial"
+      ],
+      "écoute": [
+        "écouter",
+        "to listen to"
+      ],
+      "consultation": [
+        "une consultation",
+        "a doctor's appointment"
+      ],
+      "rédige": [
+        "rédiger",
+        "to write, to draft"
+      ],
+      "place": [
+        "à la place de",
+        "instead of, in place of"
+      ],
+      "selon": [
+        "selon",
+        "according to"
+      ],
+      "première": [
+        "une première",
+        "a first, something never done before"
+      ],
+      "comment": [
+        "comment",
+        "how"
+      ],
+      "marche": [
+        "marcher",
+        "to walk; here, to work"
+      ],
+      "marchait": [
+        "marcher",
+        "to walk; here, to work"
+      ],
+      "pendant": [
+        "pendant (que)",
+        "during; pendant que = while"
+      ],
+      "patient": [
+        "un patient / une patiente",
+        "a patient"
+      ],
+      "patients": [
+        "un patient / une patiente",
+        "a patient"
+      ],
+      "explique": [
+        "expliquer",
+        "to explain"
+      ],
+      "problèmes": [
+        "un problème",
+        "a problem"
+      ],
+      "machine": [
+        "une machine",
+        "a machine"
+      ],
+      "transforme": [
+        "transformer en",
+        "to turn into"
+      ],
+      "conversation": [
+        "une conversation",
+        "a conversation"
+      ],
+      "texte": [
+        "un texte",
+        "a text"
+      ],
+      "garde": [
+        "garder",
+        "to keep"
+      ],
+      "informations": [
+        "une information",
+        "a piece of information"
+      ],
+      "utiles": [
+        "utile",
+        "useful"
+      ],
+      "soins": [
+        "les soins (m.)",
+        "medical care"
+      ],
+      "aussi": [
+        "aussi",
+        "also"
+      ],
+      "vacances": [
+        "les vacances (f.)",
+        "holidays"
+      ],
+      "cela": [
+        "cela",
+        "that, this"
+      ],
+      "devrait": [
+        "devoir",
+        "to have to; conditional: should"
+      ],
+      "devraient": [
+        "devoir",
+        "to have to; conditional: should"
+      ],
+      "document": [
+        "un document",
+        "a document"
+      ],
+      "ensuite": [
+        "ensuite",
+        "then, next"
+      ],
+      "doit": [
+        "devoir",
+        "to have to, must"
+      ],
+      "tout": [
+        "tout",
+        "everything; all"
+      ],
+      "corrige": [
+        "corriger",
+        "to correct"
+      ],
+      "signe": [
+        "signer",
+        "to sign"
+      ],
+      "reste": [
+        "rester",
+        "to stay, to remain"
+      ],
+      "premiers": [
+        "premier / première",
+        "first"
+      ],
+      "chiffres": [
+        "un chiffre",
+        "a figure, a number"
+      ],
+      "seulement": [
+        "seulement",
+        "only"
+      ],
+      "auraient": [
+        "avoir besoin de",
+        "to need; conditional: are said to need"
+      ],
+      "besoin": [
+        "avoir besoin de",
+        "to need"
+      ],
+      "correction": [
+        "une correction",
+        "a correction"
+      ],
+      "choix": [
+        "un choix",
+        "a choice"
+      ],
+      "beaucoup": [
+        "beaucoup (de)",
+        "a lot (of)"
+      ],
+      "écrire": [
+        "écrire",
+        "to write"
+      ],
+      "écriture": [
+        "l'écriture (f.)",
+        "writing"
+      ],
+      "moyenne": [
+        "en moyenne",
+        "on average"
+      ],
+      "administratives": [
+        "administratif / administrative",
+        "administrative"
+      ],
+      "administratif": [
+        "administratif / administrative",
+        "administrative"
+      ],
+      "prennent": [
+        "prendre",
+        "to take"
+      ],
+      "temps": [
+        "le temps",
+        "time"
+      ],
+      "travail": [
+        "le travail",
+        "work"
+      ],
+      "dans": [
+        "dans",
+        "in"
+      ],
+      "service": [
+        "un service",
+        "a department (of a hospital)"
+      ],
+      "services": [
+        "un service",
+        "a department (of a hospital)"
+      ],
+      "endocrinologie": [
+        "l'endocrinologie (f.)",
+        "endocrinology (hormones, diabetes)"
+      ],
+      "avait": [
+        "il y a",
+        "there is, there are; il y avait = there was"
+      ],
+      "certains": [
+        "certains / certaines",
+        "some"
+      ],
+      "devaient": [
+        "devoir",
+        "to have to; devaient = had to"
+      ],
+      "attendre": [
+        "attendre",
+        "to wait"
+      ],
+      "trois": [
+        "trois",
+        "three"
+      ],
+      "quatre": [
+        "quatre",
+        "four"
+      ],
+      "semaines": [
+        "une semaine",
+        "a week"
+      ],
+      "avant": [
+        "avant de + infinitif",
+        "before (doing)"
+      ],
+      "recevoir": [
+        "recevoir",
+        "to receive"
+      ],
+      "aujourd'hui": [
+        "aujourd'hui",
+        "today"
+      ],
+      "souvent": [
+        "souvent",
+        "often"
+      ],
+      "main": [
+        "à la main",
+        "in one's hand"
+      ],
+      "peuvent": [
+        "pouvoir",
+        "to be able to, can"
+      ],
+      "mieux": [
+        "mieux",
+        "better"
+      ],
+      "maladies": [
+        "une maladie",
+        "an illness"
+      ],
+      "sang": [
+        "le sang",
+        "blood"
+      ],
+      "moins": [
+        "moins",
+        "less"
+      ],
+      "simple": [
+        "simple",
+        "simple"
+      ],
+      "abord": [
+        "d'abord",
+        "first"
+      ],
+      "testés": [
+        "tester",
+        "to test"
+      ],
+      "cinq": [
+        "cinq",
+        "five"
+      ],
+      "ordinaire": [
+        "ordinaire",
+        "ordinary"
+      ],
+      "micro": [
+        "un micro",
+        "a microphone"
+      ],
+      "système": [
+        "un système",
+        "a system"
+      ],
+      "acheter": [
+        "acheter",
+        "to buy"
+      ],
+      "donc": [
+        "donc",
+        "so, therefore"
+      ],
+      "spécial": [
+        "spécial / spéciale",
+        "special"
+      ],
+      "entreprise": [
+        "une entreprise",
+        "a company"
+      ],
+      "française": [
+        "français / française",
+        "French"
+      ],
+      "créé": [
+        "créer",
+        "to create"
+      ],
+      "promet": [
+        "promettre de",
+        "to promise to"
+      ],
+      "voix": [
+        "une voix",
+        "a voice"
+      ],
+      "celle": [
+        "celui / celle",
+        "the one; celle du médecin = the doctor's"
+      ],
+      "moment": [
+        "pour le moment",
+        "for the moment"
+      ],
+      "utilisent": [
+        "utiliser",
+        "to use"
+      ],
+      "assistant": [
+        "un assistant / une assistante",
+        "an assistant"
+      ],
+      "ici": [
+        "d'ici",
+        "by (a date)"
+      ],
+      "servir": [
+        "se servir de",
+        "to use"
+      ],
+      "étude": [
+        "une étude",
+        "a study"
+      ],
+      "américaine": [
+        "américain / américaine",
+        "American"
+      ],
+      "invite": [
+        "inviter à",
+        "to invite to, to encourage to"
+      ],
+      "toutefois": [
+        "toutefois",
+        "however"
+      ],
+      "prudent": [
+        "prudent / prudente",
+        "careful, cautious"
+      ],
+      "rester": [
+        "rester",
+        "to stay, to remain"
+      ],
+      "réduit": [
+        "réduire",
+        "to reduce"
+      ],
+      "fera": [
+        "faire disparaître",
+        "to make something disappear"
+      ],
+      "disparaître": [
+        "disparaître",
+        "to disappear"
+      ],
+      "diront": [
+        "dire",
+        "to say"
+      ],
+      "sans": [
+        "sans doute",
+        "probably"
+      ],
+      "doute": [
+        "sans doute",
+        "probably"
+      ],
+      "merci": [
+        "merci",
+        "thank you"
+      ],
+      "mais": [
+        "mais",
+        "but"
+      ],
+      "pour": [
+        "pour",
+        "for; to, in order to"
+      ],
+      "plus": [
+        "plus",
+        "more"
+      ],
+      "comparés": [
+        "comparer",
+        "to compare"
+      ],
+      "bien": [
+        "bien",
+        "well; moins bien = less well"
+      ],
+      "pouvoir": [
+        "pouvoir",
+        "to be able to, can"
+      ],
+      "faire": [
+        "faire un choix",
+        "to make a choice"
+      ],
+      "comptes": [
+        "un compte rendu",
+        "a report, a written summary"
+      ],
+      "rendus": [
+        "un compte rendu",
+        "a report, a written summary"
+      ],
+      "avec": [
+        "avec",
+        "with"
+      ],
+      "leur": [
+        "leur / leurs",
+        "their"
+      ],
+      "leurs": [
+        "leur / leurs",
+        "their"
+      ]
+    },
+    "questions": [
+      [
+        "Quel est le sujet principal du texte ?",
+        [
+          "Un robot qui remplace les médecins dans un hôpital",
+          "Une étude sur la santé des médecins de Poitiers",
+          "Un outil qui écrit les documents médicaux à la place du médecin"
+        ],
+        2,
+        "« Un outil d'intelligence artificielle écoute la consultation et rédige le compte rendu à la place du médecin. » Le médecin, lui, est toujours là."
+      ],
+      [
+        "Que doit faire le médecin après la consultation ?",
+        [
+          "Vérifier le texte et le signer",
+          "Écrire lui-même le compte rendu",
+          "Envoyer la conversation à un autre service"
+        ],
+        0,
+        "« Le médecin doit tout relire. C'est lui qui corrige, qui signe et qui reste responsable du texte. »"
+      ],
+      [
+        "Quel problème y avait-il dans le service d'endocrinologie ?",
+        [
+          "Les patients ne comprenaient pas leur compte rendu.",
+          "Les patients recevaient leur compte rendu très tard.",
+          "Il n'y avait pas assez d'ordinateurs."
+        ],
+        1,
+        "« Certains patients devaient attendre trois ou quatre semaines avant de recevoir leur document. »"
+      ],
+      [
+        "Qu'est-ce qui change pour Thomas Systchenko ?",
+        [
+          "Il voit moins de patients.",
+          "Il finit son travail plus tôt.",
+          "Il passe moins de temps à regarder son écran."
+        ],
+        2,
+        "Il « explique qu'il regarde beaucoup moins son écran ». Le texte ne dit rien de ses horaires."
+      ],
+      [
+        "Que pense l'auteur de l'outil à la fin du texte ?",
+        [
+          "Il est utile, mais il ne réglera pas tout.",
+          "Il est dangereux et il faudrait l'arrêter.",
+          "Il va supprimer tout le travail administratif."
+        ],
+        0,
+        "« La machine ne fera donc pas disparaître tout le travail administratif. Mais si elle permet au médecin de lever les yeux, beaucoup de patients diront sans doute merci. »"
+      ]
+    ],
+    "production": {
+      "type": "écrit",
+      "prompt": "Votre médecin voudrait utiliser une intelligence artificielle pour rédiger ses comptes rendus. Il demande l'avis de ses patients. Écrivez-lui un message : dites si vous êtes d'accord, expliquez pourquoi et posez-lui une question (environ 160 mots).",
+      "phrases": [
+        [
+          "Merci de demander l'avis de vos patients.",
+          "Thank you for asking your patients for their opinion."
+        ],
+        [
+          "Je suis d'accord, à une condition : …",
+          "I agree, on one condition: …"
+        ],
+        [
+          "Ce qui m'inquiète un peu, c'est …",
+          "What worries me a little is …"
+        ],
+        [
+          "J'aimerais savoir si …",
+          "I would like to know whether …"
+        ],
+        [
+          "Je vous remercie d'avance pour votre réponse.",
+          "Thank you in advance for your reply."
+        ]
+      ],
+      "model": "Bonjour Docteur,\n\nMerci de demander l'avis de vos patients. Pour ma part, je suis d'accord pour essayer ce nouvel outil, à une condition : vous devez toujours relire le texte.\n\nD'abord, je pense que cela vous permettra de travailler dans de meilleures conditions. La dernière fois que je suis venue, vous avez passé beaucoup de temps à écrire sur votre ordinateur, et je n'ai pas osé poser toutes mes questions. Si une machine prend des notes, nous pourrons parler plus tranquillement.\n\nEnsuite, un compte rendu clair est très utile. Souvent, quand je rentre chez moi, j'ai déjà oublié la moitié de vos conseils !\n\nCe qui m'inquiète un peu, c'est la vie privée. Je vous raconte parfois des choses très personnelles, et je ne voudrais pas qu'une entreprise les conserve. J'aimerais donc savoir si un patient peut refuser l'outil ou demander de l'arrêter pendant la consultation.\n\nJe vous remercie d'avance pour votre réponse.\n\nBien cordialement,\n\nSophie Martin"
+    },
+    "enFr": [
+      [
+        "I spend too much time looking at my phone.",
+        "Je passe trop de temps à regarder mon téléphone."
+      ],
+      [
+        "This subscription allows me to watch all the matches.",
+        "Cet abonnement me permet de regarder tous les matchs."
+      ],
+      [
+        "He can't concentrate on his work because he needs some rest.",
+        "Il ne peut pas se concentrer sur son travail parce qu'il a besoin de repos."
+      ],
+      [
+        "As for the report, I read it again yesterday.",
+        "Quant au compte rendu, je l'ai relu hier."
+      ]
+    ],
+    "grammar": [
+      {
+        "title": "devoir and pouvoir: the tense changes the meaning",
+        "quote": "certains patients ==devaient== attendre · Les médecins ont d'abord ==dû== faire un choix · les 1 000 médecins ==devraient== pouvoir s'en servir",
+        "body": "Imperfect, a repeated or ongoing situation: ils devaient attendre = they had to wait. Passé composé, one event: ils ont dû choisir = they had to choose (and did); elle n'a pas pu répondre = she couldn't, it didn't happen. Conditional, advice or what is expected: ils devraient = they should.",
+        "point": "devoir-pouvoir",
+        "drills": [
+          [
+            "Tu ___ te reposer un peu : tu as l'air fatigué.",
+            "devrais",
+            "devoir: you should"
+          ],
+          [
+            "À l'école primaire, nous ___ porter un uniforme tous les jours.",
+            "devions",
+            "devoir: we had to, every day"
+          ],
+          [
+            "Hier soir, il y avait trop de bruit et je ___ dormir.",
+            "n'ai pas pu",
+            "pouvoir, négatif: I couldn't, and didn't"
+          ]
+        ]
+      },
+      {
+        "title": "du, de la, des become de after a quantity",
+        "quote": "beaucoup ==de== temps · beaucoup ==de== retard · acheter ==du== matériel spécial",
+        "body": "Use du, de la or de l' for some of something: du matériel. After a word of quantity (beaucoup, trop, peu, un kilo) use only de, or d' before a vowel: beaucoup de temps, trop d'écrans. The same happens after a negative: je n'ai pas de temps.",
+        "point": "articles",
+        "drills": [
+          [
+            "Je dois retirer ___ argent avant d'aller au marché.",
+            "de l'",
+            "some (l'argent)"
+          ],
+          [
+            "Pour la soupe, il faut un kilo ___ navets.",
+            "de",
+            "a kilo of"
+          ],
+          [
+            "Elle n'a plus ___ gants : elle a perdu sa dernière paire.",
+            "de",
+            "not any more (des gants)"
+          ]
+        ]
+      },
+      {
+        "title": "Past participle with avoir: it agrees with an object placed before",
+        "quote": "les cinq ==outils qu'ils ont testés==",
+        "body": "With avoir, the participle doesn't change when the object comes after: ils ont testé cinq outils. If the object comes before, usually as que, les, la or l', the participle agrees with it: les outils qu'ils ont testés, ils les ont testés.",
+        "point": "accord-avoir",
+        "drills": [
+          [
+            "Les chaussures que j'ai ___ hier sont trop petites.",
+            "achetées",
+            "acheter"
+          ],
+          [
+            "Où sont mes clés ? Je les ai ___ sur la table ce matin.",
+            "posées",
+            "poser"
+          ],
+          [
+            "Hier, Léa a ___ ses amies à dîner.",
+            "invité",
+            "inviter"
+          ]
+        ]
+      },
+      {
+        "title": "ne … que (only) and ne … ni … ni (neither … nor)",
+        "quote": "Elle ==ne== garde ==que== les informations utiles · ==ne== conserver ==ni== la voix du patient ==ni== celle du médecin",
+        "body": "ne … que means only, and que goes just before the thing you limit: elle ne garde que l'essentiel. ne … ni … ni excludes two things: il n'aime ni le thé ni le café. Neither one takes pas. Compare ne … plus = no longer.",
+        "point": "negation",
+        "drills": [
+          [
+            "Le dimanche, le magasin n'ouvre ___ le matin.",
+            "que",
+            "only"
+          ],
+          [
+            "Il ne boit ni thé ___ café.",
+            "ni",
+            "nor"
+          ],
+          [
+            "Mon frère ne fume ___ : il a arrêté l'an dernier.",
+            "plus",
+            "no longer"
+          ]
+        ]
+      }
+    ]
+  }
+}
