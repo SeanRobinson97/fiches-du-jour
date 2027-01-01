@@ -1,0 +1,1036 @@
+{
+ "date": "2027-01-01",
+ "format": 2,
+ "lecture": {
+  "source": {
+   "headline": "Dentiste, optique, médicaments... Ce qui va changer pour vos remboursements de santé en 2027",
+   "outlet": "MoneyVox",
+   "date": "2026-12-23",
+   "url": "https://www.moneyvox.fr/votre-argent/actualites/111858/dentiste-optique-medicaments-ce-qui-va-changer-pour-vos-remboursements-de-sante-en-2027"
+  },
+  "title": "Santé : qui paiera la différence ?",
+  "topic": "delf",
+  "theme": "sante",
+  "level": "B2",
+  "paragraphs": [
+   "En ce 1er janvier, les Français n'ont pas seulement changé de calendrier : ils ont aussi changé de {taux|taux} de remboursement. Depuis ce matin, la Sécurité sociale, qui paie une grande partie des dépenses de santé, rembourse moins bien les {soins|soins} dentaires, les lunettes, les transports en ambulance et certains médicaments. Les nouveaux taux ont été publiés au Journal officiel le 19 décembre.",
+   "Concrètement, la {prise en charge|charge} des soins dentaires passe de 60 à 50 % du {tarif|tarif} officiel. Pour un {détartrage|detartrage} à 28,92 euros, la Sécurité sociale versera donc près de trois euros de moins. La baisse est plus forte encore pour les médicaments dont l'{efficacité|efficacite} est jugée modérée ou faible : leur remboursement tombe de 30 à 15 % dans le premier cas, et de 15 à 5 % dans le second. Les médicaments les plus importants, eux, ne sont pas {concernés|concerne}, et les personnes qui ont droit à la complémentaire santé solidaire, réservée aux {revenus|revenu} modestes, restent protégées.",
+   "Pourquoi une telle mesure ? Le gouvernement veut réduire le déficit de la Sécurité sociale. Selon lui, il faut que l'argent public aille d'abord aux traitements les plus efficaces et aux patients les plus fragiles. L'argument se défend : vaut-il mieux financer un sachet contre les {maux de ventre|maux} ou un traitement contre le cancer ? Au total, environ 1,4 milliard d'euros de dépenses devraient passer de la Sécurité sociale aux {mutuelles|mutuelle}, ces assurances complémentaires que possèdent la plupart des Français.",
+   "C'est justement ce transfert qui inquiète. Pour Éric Chenut, président de la Mutualité française, un taux de 5 % « n'a absolument aucun sens ». Une fois que les mutuelles auront payé ces nouvelles dépenses, craignent les critiques, elles augmenteront leurs {cotisations|cotisation}. Un cabinet spécialisé prévoit d'ailleurs une hausse d'environ 8 % pour les contrats individuels en 2027. La ministre de la Santé, Stéphanie Rist, répond que la répercussion sur les prix « n'est pas automatique ». Quant à l'association de patients France Assos Santé, elle {redoutait|redouter} dès juillet des « renoncements aux soins ».",
+   "Qui a raison ? Chaque camp {marque un point|point}. Certes, la Sécurité sociale ne pourrait pas tout rembourser sans augmenter les {impôts|impot} ou la dette. Mais une dépense transférée n'est pas une dépense supprimée : il faudra bien que quelqu'un la paie. Un peu plus de 3 % des habitants n'ont pas de mutuelle ; pour eux, l'augmentation sera immédiate. Le risque serait alors qu'ils {repoussent|repousser} une visite chez le dentiste, {au point de|aupoint} devoir payer beaucoup plus cher ensuite. D'ici un an, on aura sans doute mesuré les premiers effets de la réforme. {En attendant|enattendant}, voici un conseil gratuit : se brosser les dents coûte toujours moins cher qu'un détartrage."
+  ],
+  "vocab": {
+   "taux": [
+    "un taux",
+    "n.m.",
+    "a rate (percentage)",
+    "Same form in the plural. le taux de chômage = the unemployment rate."
+   ],
+   "soins": [
+    "les soins",
+    "n.m. plural",
+    "care, treatment",
+    "soigner = to treat, to look after; un soignant = a healthcare worker."
+   ],
+   "charge": [
+    "la prise en charge",
+    "n.f.",
+    "coverage of costs; taking care of someone",
+    "From prendre en charge = to cover the cost of, to take responsibility for."
+   ],
+   "tarif": [
+    "un tarif",
+    "n.m.",
+    "a price, a rate (on a price list)",
+    "le tarif réduit = the reduced price; le plein tarif = full price."
+   ],
+   "detartrage": [
+    "un détartrage",
+    "n.m.",
+    "a scale and polish (at the dentist's)",
+    "le tartre = tartar; also limescale in a kettle."
+   ],
+   "efficacite": [
+    "l'efficacité",
+    "n.f.",
+    "effectiveness, efficiency",
+    "The adjective is efficace: un médicament efficace = a medicine that works."
+   ],
+   "concerne": [
+    "être concerné par",
+    "expression; here ne sont pas concernés",
+    "to be affected by, to be covered by",
+    "Not the same as concerned = worried, which is inquiet."
+   ],
+   "revenu": [
+    "un revenu",
+    "n.m.; here revenus",
+    "an income",
+    "l'impôt sur le revenu = income tax."
+   ],
+   "maux": [
+    "des maux de ventre",
+    "n.m. plural",
+    "stomach ache",
+    "un mal, des maux = an ache. In speech: j'ai mal au ventre = I have a stomach ache."
+   ],
+   "mutuelle": [
+    "une mutuelle",
+    "n.f.; here mutuelles",
+    "a top-up health insurer or policy",
+    "It pays all or part of what the Sécurité sociale doesn't refund."
+   ],
+   "cotisation": [
+    "une cotisation",
+    "n.f.; here cotisations",
+    "a contribution, a premium, a membership fee",
+    "cotiser = to pay in. Also used for a club's yearly fee."
+   ],
+   "redouter": [
+    "redouter",
+    "verb; here redoutait",
+    "to dread, to fear",
+    "Stronger than craindre. redouter de + infinitive = to dread doing."
+   ],
+   "point": [
+    "marquer un point",
+    "expression; here marque un point",
+    "to score a point",
+    "In sport and in a debate: là, tu marques un point."
+   ],
+   "impot": [
+    "un impôt",
+    "n.m.; here impôts",
+    "a tax",
+    "payer des impôts = to pay tax. une taxe is on a product or service."
+   ],
+   "repousser": [
+    "repousser",
+    "verb; here repoussent",
+    "to put off, to postpone; to push back",
+    "repousser un rendez-vous = to put back an appointment."
+   ],
+   "aupoint": [
+    "au point de",
+    "expression + infinitive",
+    "to the point of, so much that",
+    "Il a travaillé au point de tomber malade."
+   ],
+   "enattendant": [
+    "en attendant",
+    "expression",
+    "in the meantime, until then",
+    "en attendant le bus = while waiting for the bus."
+   ]
+  },
+  "gloss": {
+   "auront": [
+    "avoir",
+    "will have"
+   ],
+   "seulement": [
+    "seulement",
+    "only"
+   ],
+   "changé": [
+    "changer de",
+    "to change, to switch"
+   ],
+   "calendrier": [
+    "un calendrier",
+    "a calendar"
+   ],
+   "aussi": [
+    "aussi",
+    "also"
+   ],
+   "remboursement": [
+    "un remboursement",
+    "a refund, a reimbursement"
+   ],
+   "rembourse": [
+    "rembourser",
+    "to refund, to pay back"
+   ],
+   "rembourser": [
+    "rembourser",
+    "to refund, to pay back"
+   ],
+   "depuis": [
+    "depuis",
+    "since"
+   ],
+   "matin": [
+    "le matin",
+    "the morning; ce matin = this morning"
+   ],
+   "sociale": [
+    "la Sécurité sociale",
+    "the French public health insurance system"
+   ],
+   "paie": [
+    "payer",
+    "to pay"
+   ],
+   "payer": [
+    "payer",
+    "to pay"
+   ],
+   "payé": [
+    "payer",
+    "to pay"
+   ],
+   "grande": [
+    "grand / grande",
+    "big, large"
+   ],
+   "partie": [
+    "une partie de",
+    "part of"
+   ],
+   "dépenses": [
+    "une dépense",
+    "an expense, spending"
+   ],
+   "dépense": [
+    "une dépense",
+    "an expense, spending"
+   ],
+   "santé": [
+    "la santé",
+    "health"
+   ],
+   "moins": [
+    "moins",
+    "less"
+   ],
+   "dentaires": [
+    "dentaire",
+    "dental"
+   ],
+   "lunettes": [
+    "les lunettes (f.)",
+    "glasses"
+   ],
+   "transports": [
+    "un transport",
+    "transport"
+   ],
+   "ambulance": [
+    "une ambulance",
+    "an ambulance"
+   ],
+   "certains": [
+    "certains / certaines",
+    "some, certain"
+   ],
+   "médicaments": [
+    "un médicament",
+    "a medicine"
+   ],
+   "nouveaux": [
+    "nouveau / nouvelle",
+    "new"
+   ],
+   "nouvelles": [
+    "nouveau / nouvelle",
+    "new"
+   ],
+   "publiés": [
+    "publier",
+    "to publish"
+   ],
+   "officiel": [
+    "officiel / officielle",
+    "official; le Journal officiel = the French government gazette"
+   ],
+   "décembre": [
+    "décembre",
+    "December"
+   ],
+   "janvier": [
+    "janvier",
+    "January"
+   ],
+   "juillet": [
+    "juillet",
+    "July"
+   ],
+   "concrètement": [
+    "concrètement",
+    "in practice, in concrete terms"
+   ],
+   "passe": [
+    "passer de … à …",
+    "to go from … to …"
+   ],
+   "passer": [
+    "passer de … à …",
+    "to move from … to …"
+   ],
+   "euros": [
+    "un euro",
+    "a euro"
+   ],
+   "versera": [
+    "verser",
+    "to pay (out)"
+   ],
+   "donc": [
+    "donc",
+    "so, therefore"
+   ],
+   "près": [
+    "près de",
+    "nearly, close to"
+   ],
+   "trois": [
+    "trois",
+    "three"
+   ],
+   "baisse": [
+    "une baisse",
+    "a fall, a cut"
+   ],
+   "plus": [
+    "plus",
+    "more; le plus = the most"
+   ],
+   "forte": [
+    "fort / forte",
+    "strong; here, big"
+   ],
+   "encore": [
+    "encore",
+    "still; plus forte encore = bigger still"
+   ],
+   "dont": [
+    "dont",
+    "whose, of which"
+   ],
+   "jugée": [
+    "juger",
+    "to judge, to consider"
+   ],
+   "modérée": [
+    "modéré / modérée",
+    "moderate"
+   ],
+   "faible": [
+    "faible",
+    "weak, low"
+   ],
+   "leur": [
+    "leur / leurs",
+    "their"
+   ],
+   "leurs": [
+    "leur / leurs",
+    "their"
+   ],
+   "tombe": [
+    "tomber",
+    "to fall, to drop"
+   ],
+   "dans": [
+    "dans",
+    "in"
+   ],
+   "premier": [
+    "premier / première",
+    "first"
+   ],
+   "premiers": [
+    "premier / première",
+    "first"
+   ],
+   "second": [
+    "second / seconde",
+    "second"
+   ],
+   "importants": [
+    "important / importante",
+    "important"
+   ],
+   "sont": [
+    "être",
+    "to be"
+   ],
+   "personnes": [
+    "une personne",
+    "a person"
+   ],
+   "droit": [
+    "avoir droit à",
+    "to be entitled to"
+   ],
+   "complémentaire": [
+    "une complémentaire santé",
+    "top-up health cover"
+   ],
+   "complémentaires": [
+    "complémentaire",
+    "additional, top-up"
+   ],
+   "solidaire": [
+    "solidaire",
+    "based on solidarity; la complémentaire santé solidaire = free or cheap cover for people on low incomes"
+   ],
+   "réservée": [
+    "réserver à",
+    "to reserve for"
+   ],
+   "modestes": [
+    "modeste",
+    "modest, low"
+   ],
+   "restent": [
+    "rester",
+    "to remain, to stay"
+   ],
+   "protégées": [
+    "protéger",
+    "to protect"
+   ],
+   "pourquoi": [
+    "pourquoi",
+    "why"
+   ],
+   "telle": [
+    "tel / telle",
+    "such"
+   ],
+   "mesure": [
+    "une mesure",
+    "a measure"
+   ],
+   "mesuré": [
+    "mesurer",
+    "to measure"
+   ],
+   "gouvernement": [
+    "le gouvernement",
+    "the government"
+   ],
+   "veut": [
+    "vouloir",
+    "to want"
+   ],
+   "réduire": [
+    "réduire",
+    "to reduce"
+   ],
+   "déficit": [
+    "un déficit",
+    "a deficit, a shortfall"
+   ],
+   "selon": [
+    "selon",
+    "according to"
+   ],
+   "argent": [
+    "l'argent (m.)",
+    "money"
+   ],
+   "public": [
+    "public / publique",
+    "public"
+   ],
+   "aille": [
+    "aller",
+    "to go (subjunctive)"
+   ],
+   "abord": [
+    "d'abord",
+    "first"
+   ],
+   "traitements": [
+    "un traitement",
+    "a treatment"
+   ],
+   "traitement": [
+    "un traitement",
+    "a treatment"
+   ],
+   "efficaces": [
+    "efficace",
+    "effective"
+   ],
+   "patients": [
+    "un patient / une patiente",
+    "a patient"
+   ],
+   "fragiles": [
+    "fragile",
+    "vulnerable, fragile"
+   ],
+   "argument": [
+    "un argument",
+    "an argument, a point"
+   ],
+   "vaut-il": [
+    "il vaut mieux",
+    "it is better to; vaut-il mieux … ? = is it better to …?"
+   ],
+   "défend": [
+    "se défendre",
+    "to defend oneself; here, to be reasonable, to hold up"
+   ],
+   "taux": [
+    "un taux",
+    "a rate (percentage)"
+   ],
+   "soins": [
+    "les soins (m.)",
+    "care, treatment"
+   ],
+   "faut": [
+    "il faut que + subjonctif",
+    "it is necessary that, must"
+   ],
+   "mutuelle": [
+    "une mutuelle",
+    "a top-up health insurer or policy"
+   ],
+   "mutuelles": [
+    "une mutuelle",
+    "a top-up health insurer or policy"
+   ],
+   "détartrage": [
+    "un détartrage",
+    "a scale and polish (at the dentist's)"
+   ],
+   "mieux": [
+    "mieux",
+    "better"
+   ],
+   "financer": [
+    "financer",
+    "to fund"
+   ],
+   "sachet": [
+    "un sachet",
+    "a sachet"
+   ],
+   "contre": [
+    "contre",
+    "against, for (an illness)"
+   ],
+   "cancer": [
+    "un cancer",
+    "cancer"
+   ],
+   "total": [
+    "au total",
+    "in total"
+   ],
+   "environ": [
+    "environ",
+    "about, roughly"
+   ],
+   "milliard": [
+    "un milliard",
+    "a billion"
+   ],
+   "devraient": [
+    "devoir",
+    "should, are expected to (conditional)"
+   ],
+   "assurances": [
+    "une assurance",
+    "insurance"
+   ],
+   "possèdent": [
+    "posséder",
+    "to own, to have"
+   ],
+   "plupart": [
+    "la plupart de",
+    "most"
+   ],
+   "justement": [
+    "justement",
+    "precisely, exactly"
+   ],
+   "transfert": [
+    "un transfert",
+    "a transfer"
+   ],
+   "transférée": [
+    "transférer",
+    "to transfer, to shift"
+   ],
+   "inquiète": [
+    "inquiéter",
+    "to worry (someone)"
+   ],
+   "président": [
+    "un président / une présidente",
+    "a president, a chair"
+   ],
+   "absolument": [
+    "absolument",
+    "absolutely"
+   ],
+   "aucun": [
+    "aucun / aucune",
+    "no, not any"
+   ],
+   "sens": [
+    "le sens",
+    "meaning, sense; avoir du sens = to make sense"
+   ],
+   "fois": [
+    "une fois que",
+    "once"
+   ],
+   "craignent": [
+    "craindre",
+    "to fear"
+   ],
+   "critiques": [
+    "un / une critique",
+    "a critic"
+   ],
+   "elles": [
+    "elles",
+    "they"
+   ],
+   "augmenteront": [
+    "augmenter",
+    "to increase, to raise"
+   ],
+   "augmenter": [
+    "augmenter",
+    "to increase, to raise"
+   ],
+   "augmentation": [
+    "une augmentation",
+    "an increase"
+   ],
+   "cabinet": [
+    "un cabinet",
+    "a (consulting) firm; also a surgery or practice"
+   ],
+   "spécialisé": [
+    "spécialisé / spécialisée",
+    "specialist"
+   ],
+   "prévoit": [
+    "prévoir",
+    "to forecast, to plan"
+   ],
+   "ailleurs": [
+    "d'ailleurs",
+    "indeed, what is more"
+   ],
+   "hausse": [
+    "une hausse",
+    "a rise, an increase"
+   ],
+   "contrats": [
+    "un contrat",
+    "a contract, a policy"
+   ],
+   "individuels": [
+    "individuel / individuelle",
+    "individual"
+   ],
+   "ministre": [
+    "un / une ministre",
+    "a minister"
+   ],
+   "répond": [
+    "répondre",
+    "to answer, to reply"
+   ],
+   "répercussion": [
+    "une répercussion",
+    "a knock-on effect"
+   ],
+   "prix": [
+    "un prix",
+    "a price"
+   ],
+   "automatique": [
+    "automatique",
+    "automatic"
+   ],
+   "quant": [
+    "quant à",
+    "as for"
+   ],
+   "association": [
+    "une association",
+    "an association, a charity"
+   ],
+   "elle": [
+    "elle",
+    "it, she"
+   ],
+   "dès": [
+    "dès",
+    "as early as, from"
+   ],
+   "renoncements": [
+    "un renoncement",
+    "giving something up; here, going without care"
+   ],
+   "raison": [
+    "avoir raison",
+    "to be right"
+   ],
+   "chaque": [
+    "chaque",
+    "each, every"
+   ],
+   "camp": [
+    "un camp",
+    "a side, a camp"
+   ],
+   "certes": [
+    "certes … mais",
+    "admittedly … but"
+   ],
+   "pourrait": [
+    "pouvoir",
+    "could (conditional)"
+   ],
+   "tout": [
+    "tout",
+    "everything"
+   ],
+   "sans": [
+    "sans + infinitif",
+    "without doing"
+   ],
+   "dette": [
+    "une dette",
+    "a debt"
+   ],
+   "mais": [
+    "mais",
+    "but"
+   ],
+   "supprimée": [
+    "supprimer",
+    "to remove, to abolish"
+   ],
+   "faudra": [
+    "il faudra que + subjonctif",
+    "it will be necessary that; someone will have to"
+   ],
+   "bien": [
+    "bien",
+    "well; il faudra bien = one way or another, it will have to"
+   ],
+   "quelqu'un": [
+    "quelqu'un",
+    "someone"
+   ],
+   "habitants": [
+    "un habitant / une habitante",
+    "an inhabitant, a resident"
+   ],
+   "sera": [
+    "être",
+    "will be"
+   ],
+   "immédiate": [
+    "immédiat / immédiate",
+    "immediate"
+   ],
+   "risque": [
+    "un risque",
+    "a risk"
+   ],
+   "serait": [
+    "être",
+    "would be (conditional)"
+   ],
+   "alors": [
+    "alors",
+    "then, in that case"
+   ],
+   "visite": [
+    "une visite",
+    "a visit"
+   ],
+   "chez": [
+    "chez",
+    "at, to (someone's place)"
+   ],
+   "dentiste": [
+    "un / une dentiste",
+    "a dentist"
+   ],
+   "devoir": [
+    "devoir",
+    "to have to"
+   ],
+   "beaucoup": [
+    "beaucoup",
+    "much, a lot"
+   ],
+   "cher": [
+    "coûter cher, payer cher",
+    "to be expensive, to pay a lot"
+   ],
+   "ensuite": [
+    "ensuite",
+    "afterwards, then"
+   ],
+   "ici": [
+    "d'ici un an",
+    "within a year, a year from now"
+   ],
+   "aura": [
+    "avoir",
+    "will have"
+   ],
+   "doute": [
+    "sans doute",
+    "probably (not without a doubt)"
+   ],
+   "effets": [
+    "un effet",
+    "an effect"
+   ],
+   "réforme": [
+    "une réforme",
+    "a reform"
+   ],
+   "voici": [
+    "voici",
+    "here is"
+   ],
+   "conseil": [
+    "un conseil",
+    "a piece of advice"
+   ],
+   "gratuit": [
+    "gratuit / gratuite",
+    "free (of charge)"
+   ],
+   "brosser": [
+    "se brosser les dents",
+    "to brush your teeth"
+   ],
+   "dents": [
+    "une dent",
+    "a tooth"
+   ],
+   "coûte": [
+    "coûter",
+    "to cost"
+   ],
+   "toujours": [
+    "toujours",
+    "always; still"
+   ],
+   "pour": [
+    "pour",
+    "for"
+   ],
+   "peu": [
+    "un peu",
+    "a little; un peu plus de = slightly more than"
+   ],
+   "française": [
+    "français / française",
+    "French"
+   ]
+  },
+  "questions": [
+   [
+    "Quel est le sujet principal de cet article ?",
+    [
+     "Le manque de dentistes dans certaines régions.",
+     "Une réforme qui réduit certains remboursements et le débat qu'elle provoque.",
+     "La disparition des mutuelles en France."
+    ],
+    1,
+    "Le texte présente les nouveaux taux, puis oppose le gouvernement à ceux que « ce transfert » inquiète."
+   ],
+   [
+    "Quel médicament sera désormais remboursé à 5 % ?",
+    [
+     "Un médicament très important, contre le cancer par exemple.",
+     "Un médicament dont l'efficacité est jugée modérée.",
+     "Un médicament dont l'efficacité est jugée faible."
+    ],
+    2,
+    "« De 30 à 15 % dans le premier cas » (efficacité modérée), « et de 15 à 5 % dans le second » (efficacité faible)."
+   ],
+   [
+    "Que répond la ministre de la Santé aux critiques ?",
+    [
+     "Les mutuelles ne vont pas forcément augmenter leurs prix.",
+     "Les mutuelles n'auront pas le droit d'augmenter leurs prix.",
+     "La hausse des prix est nécessaire pour la Sécurité sociale."
+    ],
+    0,
+    "Selon elle, la répercussion sur les prix « n'est pas automatique » : elle n'est donc pas certaine, mais elle n'est pas exclue non plus."
+   ],
+   [
+    "Quelle est l'opinion de l'auteur ?",
+    [
+     "Il soutient entièrement la réforme.",
+     "Il comprend les deux camps, mais rappelle que la dépense ne disparaît pas.",
+     "Il pense que la Sécurité sociale devrait tout rembourser."
+    ],
+    1,
+    "« Chaque camp marque un point », mais « une dépense transférée n'est pas une dépense supprimée »."
+   ],
+   [
+    "Que peut-on déduire de la situation des personnes sans mutuelle ?",
+    [
+     "Attendre pour se soigner pourrait finalement leur coûter plus cher.",
+     "Elles seront remboursées à 100 % par la Sécurité sociale.",
+     "Elles vont plus souvent chez le dentiste que les autres."
+    ],
+    0,
+    "L'auteur craint « qu'ils repoussent une visite chez le dentiste, au point de devoir payer beaucoup plus cher ensuite »."
+   ]
+  ],
+  "production": {
+   "type": "oral",
+   "prompt": "Exposé (épreuve orale du DELF B2) : « Faut-il que les soins dentaires soient entièrement gratuits pour tous ? » Présentez le problème, défendez votre point de vue avec des arguments et des exemples, puis répondez à une objection (3 à 4 minutes, environ 250 mots).",
+   "phrases": [
+    [
+     "Il est vrai que …, mais …",
+     "It is true that …, but …"
+    ],
+    [
+     "Il faudrait que + subjonctif",
+     "… ought to …, it would be necessary for … to …"
+    ],
+    [
+     "On pourrait me répondre que …",
+     "Someone might answer that …"
+    ],
+    [
+     "À mes yeux, …",
+     "In my view, …"
+    ],
+    [
+     "C'est pourquoi je pense que …",
+     "That is why I think that …"
+    ]
+   ],
+   "model": "Bonjour. Je vais vous parler d'un sujet qui nous concerne tous : faut-il que les soins dentaires soient entièrement gratuits ? Je présenterai d'abord les raisons d'y être favorable, puis les limites de cette idée. Tout d'abord, la santé des dents a des effets sur tout le reste. Une personne qui a mal mange mal, dort mal et travaille moins bien. Or, le prix des soins décourage beaucoup de gens. Je pense par exemple à un ami étudiant qui a repoussé un rendez-vous pendant un an. Résultat : il a fini par payer trois fois plus cher. S'il avait pu consulter gratuitement, il y serait allé tout de suite. Ensuite, la prévention permet de faire des économies. Un simple contrôle coûte beaucoup moins cher qu'une opération. Il est vrai que la gratuité totale aurait un prix, mais quelqu'un paie toujours : aujourd'hui, ce sont souvent les patients. On pourrait me répondre que les impôts sont déjà trop élevés et que certains soins servent surtout à avoir un plus beau sourire. C'est une objection sérieuse. À mes yeux, il faudrait donc que l'État fasse un choix clair : la prévention et les soins nécessaires seraient gratuits, tandis que les soins esthétiques resteraient payants. Pour conclure, je ne suis pas favorable à la gratuité de tout, mais je suis convaincu que personne ne devrait souffrir faute d'argent. C'est pourquoi je pense que nous devons commencer par les enfants et les personnes aux revenus modestes. Quand nous aurons fait ce premier pas, nous pourrons aller plus loin. Je vous remercie de votre attention et je suis prêt à répondre à vos questions."
+  },
+  "enFr": [
+   [
+    "I'm going to put off my dentist's appointment.",
+    "Je vais repousser mon rendez-vous chez le dentiste."
+   ],
+   [
+    "Once I have paid my taxes, I won't have much money left.",
+    "Une fois que j'aurai payé mes impôts, il ne me restera plus beaucoup d'argent."
+   ],
+   [
+    "You need to go to the doctor's if you have a stomach ache.",
+    "Il faut que tu ailles chez le médecin si tu as mal au ventre."
+   ],
+   [
+    "In the meantime, could you give me the price of the subscription?",
+    "En attendant, pourriez-vous me donner le tarif de l'abonnement ?"
+   ]
+  ],
+  "grammar": [
+   {
+    "title": "Futur antérieur: will have done",
+    "quote": "Une fois que les mutuelles ==auront payé== ces nouvelles dépenses, elles augmenteront leurs cotisations.",
+    "body": "avoir or être in the future + past participle. It marks what will be finished before another future event, or by a given time: d'ici un an, on aura mesuré les effets. After quand, dès que and une fois que, French uses it where English says once they have paid.",
+    "point": "futur-anterieur",
+    "drills": [
+     [
+      "Dès que tu ___ tes devoirs, on ira au parc.",
+      "auras fini",
+      "finir: as soon as you have finished"
+     ],
+     [
+      "Demain à midi, nos amis ___ en Écosse.",
+      "seront arrivés",
+      "arriver: will have arrived"
+     ],
+     [
+      "Quand elle ___ de son cours, nous dînerons.",
+      "sera rentrée",
+      "rentrer: when she has got home (takes être)"
+     ]
+    ]
+   },
+   {
+    "title": "Nominalisation: turning a verb into a noun",
+    "quote": "La ==baisse== est plus forte encore pour les médicaments … leur ==remboursement== tombe de 30 à 15 %.",
+    "body": "Newspapers and DELF B2 essays like nouns where speech uses verbs: baisser → une baisse, rembourser → un remboursement, augmenter → une augmentation. Nouns in -tion are feminine; nouns in -ment are almost always masculine. Link what follows with de: la baisse des prix.",
+    "point": "nominalisation",
+    "drills": [
+     [
+      "Le club a annoncé la ___ du stade pendant deux mois.",
+      "fermeture",
+      "noun from fermer"
+     ],
+     [
+      "Les voisins ont fêté l'___ de la nouvelle piscine.",
+      "ouverture",
+      "noun from ouvrir"
+     ],
+     [
+      "Le ___ de la cuisine nous a pris toute la matinée.",
+      "nettoyage",
+      "noun from nettoyer: cleaning"
+     ]
+    ]
+   },
+   {
+    "title": "Il faut que + subjunctive",
+    "quote": "==Il faut que== l'argent public ==aille== d'abord aux traitements les plus efficaces.",
+    "body": "il faut que and vouloir que need the subjunctive. Take the ils form of the present, drop -ent and add -e, -es, -e, -ions, -iez, -ent. Learn the irregular ones: aille (aller), fasse (faire), soit (être), ait (avoir), puisse (pouvoir). It works in the future too: il faudra que quelqu'un paie.",
+    "point": "subjonctif-base",
+    "drills": [
+     [
+      "Il faut que je ___ les courses avant 18 heures.",
+      "fasse",
+      "faire"
+     ],
+     [
+      "Ma mère veut que nous ___ à l'heure pour le dîner.",
+      "soyons",
+      "être"
+     ],
+     [
+      "Il faudra que tu ___ le bus : la voiture est en panne.",
+      "prennes",
+      "prendre"
+     ]
+    ]
+   },
+   {
+    "title": "Conditional: what could or would happen",
+    "quote": "La Sécurité sociale ne ==pourrait== pas tout rembourser … Le risque ==serait== alors qu'ils repoussent une visite.",
+    "body": "Future stem + imperfect endings: pourr- + -ait, ser- + -ait. Here it presents a possible result, not a certain one. The same form makes a request polite (pourriez-vous … ?), expresses a wish (j'aimerais …) and gives advice (tu devrais …).",
+    "point": "conditionnel",
+    "drills": [
+     [
+      "Tu as l'air fatigué : tu ___ te reposer ce week-end.",
+      "devrais",
+      "devoir: you should"
+     ],
+     [
+      "Bonjour madame, ___-vous m'indiquer la gare, s'il vous plaît ?",
+      "pourriez",
+      "pouvoir: polite request"
+     ],
+     [
+      "J'___ apprendre à cuisiner, mais je n'ai pas le temps.",
+      "aimerais",
+      "aimer: I would like"
+     ]
+    ]
+   }
+  ]
+ }
+}
