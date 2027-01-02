@@ -1,0 +1,835 @@
+{
+ "date": "2027-01-02",
+ "format": 2,
+ "lecture": {
+  "source": {
+   "headline": "Preston plummet from highs of six-goal win to lose by six",
+   "outlet": "The Independent",
+   "date": "2027-01-01",
+   "url": "https://www.independent.co.uk/sport/football/preston-middlesbrough-goals-result-championship-b3111144.html"
+  },
+  "title": "Preston : de l'exploit à la gifle en trois jours",
+  "topic": "football",
+  "level": "B1",
+  "paragraphs": [
+   "Au football, tout peut {basculer|basculer} très vite. Mardi 29 décembre, Preston était dernier du Championship, la deuxième division anglaise. Pourtant, ses joueurs ont réalisé {un exploit|exploit} : ils ont {écrasé|ecraser} West Bromwich 6-0, {à l'extérieur|exterieur}, avec six buteurs différents. Trois jours plus tard, le 1er janvier, ils ont perdu 7-1 à Middlesbrough.",
+   "Au début du match, rien n'annonçait une telle {gifle|gifle}. Dès la deuxième minute, Jusef Erabi {a failli|faillir} marquer pour Preston, mais le gardien a arrêté le ballon avec les jambes. Le score était encore de zéro à zéro quand, à la 16e minute, Lee Nicholls, le gardien de Preston, a laissé passer un tir qui semblait facile. En marquant trois autres buts avant la pause, Middlesbrough {a fait la différence|difference}. Preston n'a {sauvé l'honneur|honneur} qu'à la 90e minute, et sans vraiment marquer : c'est un défenseur adverse, Alfie Jones, qui a envoyé le ballon dans son propre but.",
+   "Comment expliquer cette chute ? D'abord, Preston {disputait|disputer} son troisième match en six jours. Ensuite, plusieurs joueurs étaient malades. Andrew Hughes n'a donc pas pu jouer, et Ed Nolan, un jeune défenseur, a débuté un match pour la première fois. À cause de ces absences, quatre jeunes étaient sur le banc. Enfin, Middlesbrough, premier du championnat, était plus fort. Pour Graham Alexander, l'entraîneur de Preston, c'était sans doute un match {de trop|trop}. Il regrette que ses joueurs aient été un peu trop « respectueux ».",
+   "Une telle semaine est très rare. Selon la radio talkSPORT, aucun club de la Football League n'avait gagné un match avec six buts {d'écart|ecart}, puis perdu le suivant avec le même écart, depuis Norwich en mars 1963.",
+   "Alexander {garde la tête froide|tete}. Après avoir gagné 6-0, a-t-il expliqué, son équipe ne {se prenait pas pour|prendre} la championne du monde ; elle ne va donc pas se croire la pire du monde. Il veut {tirer des leçons de|lecon} cette défaite, sans oublier les bons matchs. Preston reste dernier, avec 19 points, mais {rien n'est perdu|rien} : le premier club sauvé n'en a que trois de plus. Avant de repartir au combat, ses joueurs ont surtout besoin de repos."
+  ],
+  "vocab": {
+   "basculer": [
+    "basculer",
+    "verb",
+    "to change suddenly, to swing",
+    "Tout a basculé = everything changed in a moment. Literally, to tip over."
+   ],
+   "exploit": [
+    "un exploit",
+    "noun, masculine",
+    "a feat, a great achievement",
+    "réaliser un exploit = to pull off a feat."
+   ],
+   "ecraser": [
+    "écraser quelqu'un",
+    "verb; here ont écrasé",
+    "to crush, to thrash",
+    "Literally, to squash: écraser une tomate."
+   ],
+   "exterieur": [
+    "à l'extérieur",
+    "expression",
+    "away (from home); outside",
+    "The opposite is à domicile = at home (in sport)."
+   ],
+   "gifle": [
+    "une gifle",
+    "noun, feminine",
+    "a slap (in the face); here, a humiliating defeat",
+    "donner une gifle à quelqu'un = to slap someone."
+   ],
+   "faillir": [
+    "faillir + infinitif",
+    "verb; here a failli marquer",
+    "to nearly do something",
+    "Used mostly in the passé composé: j'ai failli tomber = I nearly fell. No preposition."
+   ],
+   "difference": [
+    "faire la différence",
+    "expression; here a fait la différence",
+    "to make the difference, to settle it",
+    "Also outside sport: un petit geste peut faire la différence."
+   ],
+   "honneur": [
+    "sauver l'honneur",
+    "expression; here n'a sauvé l'honneur qu'à …",
+    "to save face; in sport, to score a consolation goal",
+    "le but de l'honneur = a consolation goal."
+   ],
+   "disputer": [
+    "disputer un match",
+    "verb; here disputait",
+    "to play a match",
+    "Take care: se disputer = to argue."
+   ],
+   "trop": [
+    "de trop",
+    "expression",
+    "too many, one too many",
+    "un verre de trop = one drink too many. se sentir de trop = to feel in the way."
+   ],
+   "ecart": [
+    "un écart",
+    "noun, masculine; here d'écart",
+    "a gap, a margin",
+    "avec deux buts d'écart = by two goals. un écart d'âge = an age gap."
+   ],
+   "tete": [
+    "garder la tête froide",
+    "expression; here garde",
+    "to keep a cool head",
+    "The opposite is perdre la tête = to lose your head."
+   ],
+   "prendre": [
+    "se prendre pour quelqu'un",
+    "expression; here ne se prenait pas pour",
+    "to think you are someone",
+    "Often critical: il se prend pour qui ? = who does he think he is?"
+   ],
+   "lecon": [
+    "tirer des leçons de quelque chose",
+    "expression",
+    "to learn lessons from something",
+    "Also in the singular: tirer la leçon de ses erreurs."
+   ],
+   "rien": [
+    "rien n'est perdu",
+    "expression",
+    "all is not lost",
+    "rien as the subject still needs ne: rien ne change."
+   ]
+  },
+  "gloss": {
+   "football": [
+    "le football",
+    "football"
+   ],
+   "tout": [
+    "tout",
+    "everything"
+   ],
+   "peut": [
+    "pouvoir",
+    "can, may"
+   ],
+   "vite": [
+    "vite",
+    "quickly"
+   ],
+   "jours": [
+    "un jour",
+    "a day"
+   ],
+   "mardi": [
+    "mardi",
+    "Tuesday"
+   ],
+   "décembre": [
+    "décembre",
+    "December"
+   ],
+   "était": [
+    "être",
+    "to be"
+   ],
+   "étaient": [
+    "être",
+    "to be"
+   ],
+   "dernier": [
+    "dernier / dernière",
+    "last"
+   ],
+   "deuxième": [
+    "deuxième",
+    "second"
+   ],
+   "division": [
+    "une division",
+    "a division"
+   ],
+   "anglaise": [
+    "anglais / anglaise",
+    "English"
+   ],
+   "pourtant": [
+    "pourtant",
+    "yet, however"
+   ],
+   "joueurs": [
+    "un joueur / une joueuse",
+    "a player"
+   ],
+   "ont": [
+    "avoir",
+    "to have"
+   ],
+   "réalisé": [
+    "réaliser",
+    "to achieve, to carry out"
+   ],
+   "avec": [
+    "avec",
+    "with"
+   ],
+   "buteurs": [
+    "un buteur / une buteuse",
+    "a goalscorer"
+   ],
+   "différents": [
+    "différent / différente",
+    "different"
+   ],
+   "trois": [
+    "trois",
+    "three"
+   ],
+   "plus": [
+    "plus",
+    "more; plus tard = later"
+   ],
+   "tard": [
+    "tard",
+    "late"
+   ],
+   "janvier": [
+    "janvier",
+    "January"
+   ],
+   "perdu": [
+    "perdre",
+    "to lose"
+   ],
+   "début": [
+    "le début",
+    "the beginning"
+   ],
+   "match": [
+    "un match",
+    "a match"
+   ],
+   "matchs": [
+    "un match",
+    "a match"
+   ],
+   "rien": [
+    "rien",
+    "nothing"
+   ],
+   "annonçait": [
+    "annoncer",
+    "to announce; here, to be a sign of"
+   ],
+   "telle": [
+    "tel / telle",
+    "such; une telle semaine = such a week"
+   ],
+   "dès": [
+    "dès",
+    "as early as, from"
+   ],
+   "minute": [
+    "une minute",
+    "a minute"
+   ],
+   "marquer": [
+    "marquer",
+    "to score"
+   ],
+   "marquant": [
+    "marquer",
+    "to score; en marquant = by scoring"
+   ],
+   "pour": [
+    "pour",
+    "for; here also in the opinion of"
+   ],
+   "mais": [
+    "mais",
+    "but"
+   ],
+   "gardien": [
+    "un gardien / une gardienne",
+    "a goalkeeper"
+   ],
+   "arrêté": [
+    "arrêter",
+    "to stop"
+   ],
+   "ballon": [
+    "le ballon",
+    "the ball"
+   ],
+   "jambes": [
+    "une jambe",
+    "a leg"
+   ],
+   "score": [
+    "le score",
+    "the score"
+   ],
+   "encore": [
+    "encore",
+    "still"
+   ],
+   "zéro": [
+    "zéro",
+    "zero, nil"
+   ],
+   "quand": [
+    "quand",
+    "when"
+   ],
+   "laissé": [
+    "laisser",
+    "to let; laisser passer = to let through"
+   ],
+   "passer": [
+    "passer",
+    "to pass, to go through"
+   ],
+   "semblait": [
+    "sembler",
+    "to seem"
+   ],
+   "facile": [
+    "facile",
+    "easy"
+   ],
+   "autres": [
+    "autre",
+    "other"
+   ],
+   "buts": [
+    "un but",
+    "a goal"
+   ],
+   "but": [
+    "un but",
+    "a goal; here, the net"
+   ],
+   "avant": [
+    "avant",
+    "before"
+   ],
+   "pause": [
+    "la pause",
+    "the break; here, half-time"
+   ],
+   "sans": [
+    "sans",
+    "without"
+   ],
+   "vraiment": [
+    "vraiment",
+    "really"
+   ],
+   "défenseur": [
+    "un défenseur / une défenseuse",
+    "a defender"
+   ],
+   "adverse": [
+    "adverse",
+    "opposing"
+   ],
+   "envoyé": [
+    "envoyer",
+    "to send"
+   ],
+   "dans": [
+    "dans",
+    "in, into"
+   ],
+   "propre": [
+    "propre",
+    "own (before the noun); clean (after it)"
+   ],
+   "comment": [
+    "comment",
+    "how"
+   ],
+   "expliquer": [
+    "expliquer",
+    "to explain"
+   ],
+   "expliqué": [
+    "expliquer",
+    "to explain"
+   ],
+   "cette": [
+    "ce / cette",
+    "this, that"
+   ],
+   "chute": [
+    "une chute",
+    "a fall"
+   ],
+   "abord": [
+    "d'abord",
+    "first of all"
+   ],
+   "troisième": [
+    "troisième",
+    "third"
+   ],
+   "ensuite": [
+    "ensuite",
+    "then, next"
+   ],
+   "plusieurs": [
+    "plusieurs",
+    "several"
+   ],
+   "malades": [
+    "malade",
+    "ill"
+   ],
+   "donc": [
+    "donc",
+    "so, therefore"
+   ],
+   "pu": [
+    "pouvoir",
+    "to be able to; n'a pas pu = couldn't"
+   ],
+   "jouer": [
+    "jouer",
+    "to play"
+   ],
+   "jeune": [
+    "jeune",
+    "young"
+   ],
+   "jeunes": [
+    "un jeune",
+    "a young person; here, a young player"
+   ],
+   "débuté": [
+    "débuter",
+    "to begin; débuter un match = to be in the starting line-up"
+   ],
+   "première": [
+    "premier / première",
+    "first"
+   ],
+   "premier": [
+    "premier / première",
+    "first"
+   ],
+   "fois": [
+    "une fois",
+    "a time"
+   ],
+   "cause": [
+    "à cause de",
+    "because of"
+   ],
+   "ces": [
+    "ce / cette / ces",
+    "these, those"
+   ],
+   "absences": [
+    "une absence",
+    "an absence"
+   ],
+   "quatre": [
+    "quatre",
+    "four"
+   ],
+   "banc": [
+    "le banc",
+    "the bench"
+   ],
+   "enfin": [
+    "enfin",
+    "finally, lastly"
+   ],
+   "championnat": [
+    "un championnat",
+    "a championship, a league"
+   ],
+   "fort": [
+    "fort / forte",
+    "strong"
+   ],
+   "entraîneur": [
+    "un entraîneur / une entraîneuse",
+    "a coach, a manager"
+   ],
+   "doute": [
+    "sans doute",
+    "probably (not \"without doubt\")"
+   ],
+   "regrette": [
+    "regretter que + subjonctif",
+    "to be sorry that"
+   ],
+   "que": [
+    "que",
+    "that"
+   ],
+   "aient": [
+    "avoir",
+    "to have; subjunctive after regretter que"
+   ],
+   "trop": [
+    "trop",
+    "too; un peu trop = a bit too"
+   ],
+   "peu": [
+    "un peu",
+    "a little, a bit"
+   ],
+   "respectueux": [
+    "respectueux / respectueuse",
+    "respectful"
+   ],
+   "semaine": [
+    "une semaine",
+    "a week"
+   ],
+   "très": [
+    "très",
+    "very"
+   ],
+   "rare": [
+    "rare",
+    "rare"
+   ],
+   "selon": [
+    "selon",
+    "according to"
+   ],
+   "radio": [
+    "une radio",
+    "a radio station"
+   ],
+   "aucun": [
+    "aucun / aucune",
+    "no, not one"
+   ],
+   "club": [
+    "un club",
+    "a club"
+   ],
+   "avait": [
+    "avoir",
+    "to have"
+   ],
+   "gagné": [
+    "gagner",
+    "to win"
+   ],
+   "puis": [
+    "puis",
+    "then"
+   ],
+   "suivant": [
+    "le suivant / la suivante",
+    "the next one"
+   ],
+   "même": [
+    "le même / la même",
+    "the same"
+   ],
+   "écart": [
+    "un écart",
+    "a gap, a margin"
+   ],
+   "depuis": [
+    "depuis",
+    "since"
+   ],
+   "mars": [
+    "mars",
+    "March"
+   ],
+   "après": [
+    "après",
+    "after"
+   ],
+   "équipe": [
+    "une équipe",
+    "a team"
+   ],
+   "avoir": [
+    "avoir",
+    "to have; après avoir gagné = after winning"
+   ],
+   "a-t-il": [
+    "avoir",
+    "to have; a-t-il expliqué = he explained"
+   ],
+   "championne": [
+    "un champion / une championne",
+    "a champion"
+   ],
+   "monde": [
+    "le monde",
+    "the world"
+   ],
+   "elle": [
+    "elle",
+    "it; here, l'équipe"
+   ],
+   "pire": [
+    "le pire / la pire",
+    "the worst"
+   ],
+   "croire": [
+    "se croire",
+    "to think you are"
+   ],
+   "veut": [
+    "vouloir",
+    "to want"
+   ],
+   "défaite": [
+    "une défaite",
+    "a defeat"
+   ],
+   "oublier": [
+    "oublier",
+    "to forget"
+   ],
+   "bons": [
+    "bon / bonne",
+    "good"
+   ],
+   "reste": [
+    "rester",
+    "to stay, to remain"
+   ],
+   "points": [
+    "un point",
+    "a point"
+   ],
+   "sauvé": [
+    "sauvé / sauvée",
+    "safe, saved (from relegation)"
+   ],
+   "repartir": [
+    "repartir",
+    "to set off again"
+   ],
+   "combat": [
+    "un combat",
+    "a fight"
+   ],
+   "surtout": [
+    "surtout",
+    "above all"
+   ],
+   "besoin": [
+    "avoir besoin de",
+    "to need"
+   ],
+   "repos": [
+    "le repos",
+    "rest"
+   ]
+  },
+  "questions": [
+   [
+    "Quel est le sujet principal de ce texte ?",
+    [
+     "Le départ de l'entraîneur de Preston",
+     "La victoire de West Bromwich sur Preston",
+     "Les deux résultats opposés de Preston en trois jours"
+    ],
+    2,
+    "« Ils ont écrasé West Bromwich 6-0 […]. Trois jours plus tard, le 1er janvier, ils ont perdu 7-1. »"
+   ],
+   [
+    "Que s'est-il passé à la deuxième minute du match ?",
+    [
+     "Preston a presque marqué.",
+     "Middlesbrough a ouvert le score.",
+     "Le gardien de Preston s'est blessé."
+    ],
+    0,
+    "« Jusef Erabi a failli marquer pour Preston. » Faillir + infinitif : il a presque marqué, mais le gardien a arrêté le ballon."
+   ],
+   [
+    "Qui a marqué le but de Preston ?",
+    [
+     "Ed Nolan, un jeune défenseur",
+     "Un joueur de Middlesbrough, contre son camp",
+     "Jusef Erabi, avec les jambes"
+    ],
+    1,
+    "« C'est un défenseur adverse, Alfie Jones, qui a envoyé le ballon dans son propre but. »"
+   ],
+   [
+    "Quelle raison le texte donne-t-il pour expliquer la défaite ?",
+    [
+     "Les joueurs avaient eu trop de repos.",
+     "L'arbitre avait été trop sévère.",
+     "L'équipe était fatiguée et des joueurs étaient malades."
+    ],
+    2,
+    "« Preston disputait son troisième match en six jours. Ensuite, plusieurs joueurs étaient malades. »"
+   ],
+   [
+    "Comment Graham Alexander réagit-il après ce match ?",
+    [
+     "Il reste calme et pense à la suite.",
+     "Il pense que son équipe est la pire du monde.",
+     "Il veut oublier cette défaite le plus vite possible."
+    ],
+    0,
+    "Il « garde la tête froide » et veut « tirer des leçons de cette défaite, sans oublier les bons matchs »."
+   ]
+  ],
+  "production": {
+   "type": "écrit",
+   "prompt": "Votre ami français Hugo vient de rater un examen important et il veut tout abandonner. Vous lui écrivez un message : vous le consolez, vous racontez un échec que vous avez vécu, vous dites ce que vous en avez appris et vous lui donnez des conseils (160 mots environ).",
+   "phrases": [
+    [
+     "Je suis désolé(e) d'apprendre que …",
+     "I'm sorry to hear that …"
+    ],
+    [
+     "Je comprends ce que tu ressens, car …",
+     "I understand how you feel, because …"
+    ],
+    [
+     "Ce qui m'a aidé(e), c'est de …",
+     "What helped me was …"
+    ],
+    [
+     "À ta place, je + conditionnel",
+     "If I were you, I would …"
+    ],
+    [
+     "Ne te décourage pas !",
+     "Don't lose heart!"
+    ]
+   ],
+   "model": "Salut Hugo,\n\nJe suis désolé d'apprendre que tu as raté ton examen. Je comprends ce que tu ressens, car j'ai vécu la même chose il y a deux ans.\n\nJe voulais avoir mon permis de conduire. J'avais beaucoup travaillé et je me croyais prêt. Mais le jour de l'examen, il pleuvait, j'étais stressé et j'ai failli passer au rouge. Évidemment, je n'ai pas eu mon permis. En rentrant chez moi, j'ai dit à tout le monde que je ne conduirais jamais !\n\nCe qui m'a aidé, c'est de parler avec mon moniteur. Après avoir compris mes erreurs, j'ai repris des leçons, et trois mois plus tard, j'ai réussi.\n\nÀ ta place, je me reposerais d'abord quelques jours. Ensuite, je demanderais à un professeur ce qui n'a pas marché. Essaie aussi de dormir davantage avant le prochain examen, parce qu'on se concentre mieux quand on n'est pas fatigué.\n\nNe te décourage pas ! Un échec ne veut pas dire que tu es mauvais. Si tu veux, on peut réviser ensemble samedi.\n\nÀ bientôt,\nSam"
+  },
+  "enFr": [
+   [
+    "I nearly forgot my gloves.",
+    "J'ai failli oublier mes gants."
+   ],
+   [
+    "He keeps a cool head, even when everything goes wrong.",
+    "Il garde la tête froide, même quand tout va mal."
+   ],
+   [
+    "After losing three matches, they learned lessons from their mistakes.",
+    "Après avoir perdu trois matchs, ils ont tiré des leçons de leurs erreurs."
+   ],
+   [
+    "She thinks she's a star!",
+    "Elle se prend pour une star !"
+   ]
+  ],
+  "grammar": [
+   {
+    "title": "Imparfait for the scene, passé composé for what happened",
+    "quote": "Le score ==était== encore de zéro à zéro quand, à la 16e minute, Lee Nicholls […] ==a laissé passer== un tir qui ==semblait== facile",
+    "body": "The imparfait describes the situation: the score was still 0-0, the shot looked easy. The passé composé gives the event that moves the story on: he let it through. A useful test: if you could say “was doing” or “used to do” in English, you need the imparfait. Quand often links the two: a scene in the imparfait, then an event in the passé composé.",
+    "point": "pc-imparfait",
+    "drills": [
+     [
+      "Je ___ tranquillement dans mon lit quand, soudain, quelqu'un a crié.",
+      "lisais",
+      "lire: I was reading"
+     ],
+     [
+      "Hier matin, avant de sortir, j'___ mes gants et mon bonnet.",
+      "ai mis",
+      "mettre: one finished action"
+     ],
+     [
+      "Quand j'étais petit, nous ___ du sport tous les mercredis.",
+      "faisions",
+      "faire: a habit"
+     ]
+    ]
+   },
+   {
+    "title": "En + -ant: how something is done",
+    "quote": "==En marquant== trois autres buts avant la pause, Middlesbrough a fait la différence",
+    "body": "En + -ant says how or when something happens: by scoring, while scoring. Take the nous form of the present, drop -ons and add -ant: nous marquons → marquant, nous finissons → finissant. Three are irregular: étant, ayant, sachant. The person doing both actions must be the same: here, Middlesbrough scored and Middlesbrough made the difference.",
+    "point": "gerondif",
+    "drills": [
+     [
+      "On dépense moins en ___ ses repas à la maison.",
+      "préparant",
+      "préparer"
+     ],
+     [
+      "Elle s'est fait mal au dos en ___ un sac trop lourd.",
+      "portant",
+      "porter"
+     ],
+     [
+      "Ne téléphone jamais en ___ !",
+      "conduisant",
+      "conduire"
+     ]
+    ]
+   },
+   {
+    "title": "Après avoir, avant de, sans + infinitive",
+    "quote": "==Après avoir gagné== 6-0 · ==sans oublier== les bons matchs · ==Avant de repartir== au combat",
+    "body": "Where English uses -ing (after winning, without forgetting, before setting off), French uses an infinitive. Avant de and sans take the simple infinitive. Après needs the past infinitive: avoir or être + past participle. Verbs that take être keep it: après être arrivé(e)(s), après s'être reposé(e)(s). Both actions must have the same subject.",
+    "point": "infinitif",
+    "drills": [
+     [
+      "Après ___ leurs études, ils sont partis vivre en Écosse.",
+      "avoir fini",
+      "finir: after finishing"
+     ],
+     [
+      "Lisez bien les conditions avant de ___ un abonnement.",
+      "prendre",
+      "prendre"
+     ],
+     [
+      "Après ___ tout le week-end, Marie se sentait beaucoup mieux.",
+      "s'être reposée",
+      "se reposer: after resting"
+     ]
+    ]
+   },
+   {
+    "title": "À cause de, grâce à, donc: cause and result",
+    "quote": "==À cause de== ces absences, quatre jeunes étaient sur le banc · Andrew Hughes n'a ==donc== pas pu jouer",
+    "body": "À cause de + noun gives a cause, usually a bad one. For a good cause, use grâce à. Before a whole sentence, use parce que or car instead. Donc introduces the result; in the passé composé it usually comes after the auxiliary: il n'a donc pas pu jouer. Remember de + le = du and à + le = au: à cause du froid, grâce au gardien.",
+    "point": "cause-consequence",
+    "drills": [
+     [
+      "J'ai mal dormi ___ bruit dans la rue.",
+      "à cause du",
+      "because of the"
+     ],
+     [
+      "Elle a trouvé un appartement ___ ses amis, qui connaissaient le propriétaire.",
+      "grâce à",
+      "thanks to"
+     ],
+     [
+      "Il n'y avait plus de bus, ___ je suis rentré à pied.",
+      "donc / alors",
+      "so"
+     ]
+    ]
+   }
+  ]
+ }
+}
